@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-05
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-06
 
 ## 1. What this is & how it's updated
 
@@ -542,6 +542,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 
 | 2026-12-05 | 6b0723162ef99f33d3ee "Buying a gift? Ask for the gift receipt — it's proof for them too." (carousel, The proof kit) | IG n/a (Facebook-only post) · FB reach/likes/comments/shares all null (metricsUpdatedAt null — collect-metrics has never run on it; fresh by-id Appwrite read today) · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | NO-DATA | none — re-check next run; collect-metrics has never run on this post (published 2026-11-25T18:16Z, so it is inside the 7–13d review window; the 12-04 run's window (11-21 → 11-27) included it but did not log it) |
 | 2026-12-05 | NO-OP run: §7 review window (published 7–13d ago, 2026-11-22 → 11-28) — the five posts in it (6b0481a4 11-23, 6b05d744 11-24, 6b072316 11-25, 6b08787a 11-26, 6b09c61f 11-27): four are already logged in §8 as NO-DATA (Nov 30 / Dec 3 / Dec 4 runs) and the one new post (6b072316, published 2026-11-25T18:16Z, fresh by-id Appwrite read today: all metrics null) is logged as NO-DATA in this run | funnel 7d (Nov 28 → Dec 5): 0 social landings / 0 store taps (site totals 0 pageviews, 0 visitors, 0 visits; prev 3/3/3); `marketing-post schedule` shows no `failed` post (the single `publishing` doc is the stale 69d0d274, inert) | — | No due row: the first `queued` row is Dec 14 #1 (carousel, The proof kit), whose week starts 2026-12-14 (9 days out) — outside the 7-day due window; it becomes due on Dec 7. `plan_prune.py`: nothing to remove. Nothing built tonight. |
+| 2026-12-06 | NO-OP run: §7 review window (published 7–13d ago, 2026-11-23 → 11-29) — the five posts in it (6b0481a4 11-23, 6b05d744 11-24, 6b072316 11-25, 6b08787a 11-26, 6b09c61f 11-27) are all already logged in §8 as NO-DATA (Nov 30 / Dec 3 / Dec 4 / Dec 5 runs), so no new §7 rows; the next review candidate 6b0dc0f3 (published 2026-11-30T18:45Z) is 6 days old and enters the 7–13d window tomorrow (Dec 7) | funnel 7d (Nov 29 → Dec 6): 0 social landings / 0 store taps (site totals 0 pageviews, 0 visitors, 0 visits; prev 3/3/3); `marketing-post schedule` shows no `failed` post (the single `publishing` doc is the stale 69d0d274, inert) and the last published post is 6b11ad96 at 2026-12-03T18:00:52Z | — | No due row: the first `queued` row is Dec 14 #1 (carousel, The proof kit), whose week starts 2026-12-14 (8 days out) — outside the 7-day due window; it becomes due on Dec 7. `plan_prune.py`: nothing to remove. Nothing built tonight. |
 
 ## 9. Open questions & watch items
 
