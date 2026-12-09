@@ -314,15 +314,15 @@ problem — a moment alone is the banned seasonal opener (§3).
 | **Singles' Day** (global online sale) | Wed Nov 11, 2026 | Nov 10 | an online order: the confirmation is the proof | Nov 2 #3, Nov 9 #2 |
 | **Black Friday** | Fri Nov 27, 2026 | Nov 26 | before: the protection plan at the till; after: what to keep from each deal | Nov 9 #1, Nov 16 #3, Nov 23 #1–#4 |
 | **Cyber Monday** | Mon Nov 30, 2026 | Nov 29 | online orders, delivery week, log it on arrival | Nov 23 #5, Nov 30 #1–#2 |
-| **Holiday gifts** | all of December | Dec 20 | gift receipts; give the proof with the gift | Nov 30 #3, Dec 7 #1, Dec 14 #1, Dec 21 #2 |
+| **Holiday gifts** | all of December | Dec 20 | gift receipts; give the proof with the gift | Nov 30 #3, Dec 7 #1, Dec 14 #1, Dec 14 #5, Dec 21 #2 |
 | **Christmas / unwrapping day** | Fri Dec 25, 2026 | Dec 24 | log it before the box goes in the recycling | Dec 21 #1 |
 | **Boxing Day sales** (UK, IE, CA, AU) | Sat Dec 26, 2026 | Dec 24 | the big TV and the plan offered at the till | Dec 21 #3 |
 | **New year, organising** | Fri Jan 1, 2027 → all January | Jan 15 | the receipt drawer, a home inventory, fewer subscriptions | Dec 28 #1, #3, Jan 4 #1–#2, Jan 11 #2 |
-| **Gift returns & new kit** (pattern, Jan) | no fixed date | — | Christmas gadgets: set the reminder now | Jan 18 #1 |
+| **Gift returns & new kit** (pattern, Jan) | no fixed date | — | Christmas gadgets: set the reminder now | Jan 11 #5, Jan 18 #1, #5 |
 | **Valentine's Day** | Sun Feb 14, 2027 | Feb 10 | a watch or jewellery gift: keep the paperwork with it | Feb 1 #4, Feb 8 #2 |
 | **Presidents' Day sales** (US) | Mon Feb 15, 2027 | Feb 12 | appliance deals: four questions before you pay | Feb 8 #1, #4 |
-| Winter wear and tear (pattern) | Dec–Feb | — | heating, dryers, dishwashers and boilers under load | Nov 30 #4, Dec 14 #4, Jan 18 #3 |
-| Spring appliance season, tax-refund buys | Mar–Apr 2027 | next plan | the app record's spring spike | Feb 15 #2 (lead-in) |
+| Winter wear and tear (pattern) | Dec–Feb | — | heating, dryers, dishwashers and boilers under load | Nov 30 #4, Dec 14 #4, Dec 21 #5, Jan 4 #5, Jan 18 #3, Feb 1 #5 |
+| Spring appliance season, tax-refund buys | Mar–Apr 2027 | next plan | the app record's spring spike | Feb 15 #2, #5 (lead-in) |
 
 Not planned, on purpose: **Halloween** and **Thanksgiving** (no warranty
 angle), **Super Bowl TV sales** (the NFL date was tentative; the TV angle is
@@ -340,45 +340,55 @@ November).
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Dec 14 | 4 | Reel | Still covered? | Expiry reminders (Premium) | "The dishwasher has run every night this month. When does its cover end?" | `editorial` · kitchen after dinner, dishwasher open with steam, low warm light | built 2026-12-09 postiz:cmxggja3l001juw7rpef2rpbt |
+| Dec 14 | 5 | Carousel | The proof kit | Gift shopping: every receipt in one place (receipts & proof) | "Six gifts bought, six receipts in six places. Gather them before Christmas." | Exhibit: spare-room bed as a wrapping station, gifts in plain paper, a folded receipt beside each, flat overcast window light, linen and eucalyptus, amber tape dispenser | queued |
 | Dec 21 | 1 | Reel | The proof kit | Add an item in seconds | "Unwrapping day: log it before the box goes in the recycling." | `clean` · morning living room, torn wrapping paper, hands only, pale winter sun | queued |
 | Dec 21 | 2 | Carousel | The proof kit | A gift with no receipt: what can still count (blog: proof of purchase) | "Got a gift with no receipt? It may still be provable." | gift tags and ribbon, a box under a tree (no faces), fairy-light bokeh, green and gold | queued |
 | Dec 21 | 3 | Reel | Before the counter | Boxing Day: the plan at the till | "Boxing Day sale, a big TV, and the plan at the till. Decide now." | `bold` · snowy high street at dusk, shop windows blurred (no readable signs) | queued |
 | Dec 21 | 4 | Carousel | Still covered? | Warranty vs statutory rights (blog: consumer rights) | "The warranty ended. In many countries the seller may still owe you something." | quiet desk with paperwork face-down, flat between-holidays light, blue-grey | queued |
+| Dec 21 | 5 | Carousel | Make it last | Food processor care (generic) | "Christmas week is the food processor's busiest. Three habits that help it last." | kitchen the morning after, food-processor parts drying on a rack, grey winter daylight, white tile and a sage tea towel, one brass tap | queued |
 | Dec 28 | 1 | Carousel | The proof kit | Clear the receipt drawer | "The receipt drawer: 15 minutes before New Year's Eve." | overhead: a drawer stuffed with paper, then the same items sorted (knolling), crisp daylight | queued |
 | Dec 28 | 2 | Reel | Three weeks too late | Expiry reminders (Premium) | "Last Christmas's stand mixer. One year on, it's making a noise." | `editorial` · pantry, flour dust, cold early light, mixer bowl, amber spatula | queued |
 | Dec 28 | 3 | Carousel | Pay once | One-time purchase (new-year budgets) | "New year, fewer subscriptions. Start with the receipts app." | calm desk, blank paper budget notebook, green pen, low sun | queued |
 | Dec 28 | 4 | Reel | Still covered? | Widgets: what's expiring next | "Which of your things runs out of warranty in 2027?" | `clean` · loft with boxes, a skylight, dust in the light | queued |
+| Dec 28 | 5 | Carousel | Fine print | Cover starts at purchase, not at unwrapping (blog: warranty gotchas) | "The electric toothbrush was bought in October, unwrapped on the 25th. When did its cover start?" | bathroom shelf, opened toothbrush box, cold steamy morning light, white tile and eucalyptus, amber soap bar | queued |
 | Jan 4 | 1 | Carousel | The proof kit | Home inventory, one room at a time (blog: home inventory) | "A home inventory, one room at a time. Start with the kitchen." | kitchen counters cleared, appliances in a row, bright January daylight, white and sage | queued |
 | Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | queued |
 | Jan 4 | 3 | Carousel | Fine print | Why the serial number matters (blog: proof of purchase / claims) | "Why the serial number matters more than the box." | macro: the edge of a serial plate on the back of an appliance (unreadable), steel, cold light | queued |
 | Jan 4 | 4 | Reel | Three weeks too late | Receipts attached | "The new-year treadmill stopped on day nine. The receipt is in last year's inbox." | `editorial` · home gym in a garage, rubber floor, cold LED + amber heater glow | queued |
+| Jan 4 | 5 | Carousel | Make it last | Air fryer care (generic) | "The air fryer ran every day of the holidays. Clean it the way the manual says." | small-flat kitchen, air-fryer basket drying on a concrete counter, flat white January overcast, eucalyptus sprig, mustard oven glove | queued |
 | Jan 11 | 1 | Carousel | Still covered? | Repair, replace or claim (blog: repair or replace) | "The dryer needs a repair. Fix it, replace it, or claim it?" | laundry, dryer drum open, overcast, white and green | queued |
 | Jan 11 | 2 | Reel | The proof kit | PDF export (Premium) for insurance | "The insurer wants a list of what you own. Hand them one PDF." | `clean` · home office, blank printer paper, an envelope, morning light | queued |
 | Jan 11 | 3 | Carousel | Make it last | Earbuds care (generic) | "Your earbuds go everywhere. Five habits that help them last." | Exhibit: gym-bag contents on a rubber mat, top-down, cool light, amber towel | queued |
 | Jan 11 | 4 | Reel | Before the counter | A warranty as a signal (blog: which brands last) | "Choosing a new washer? Read the warranty before the price tag." | `editorial` · utility room, two washers with doors open, softbox light, no logos | queued |
+| Jan 11 | 5 | Carousel | Pay once | iCloud sync (Premium), no account | "New iPad from Christmas? The same warranty list as your iPhone, and no account to make." | breakfast bar in snow light, iPad in a closed bottle-green folio, phone face-down, white walls, birch stools, amber marmalade jar | queued |
 | Jan 18 | 1 | Reel | Still covered? | Expiry reminders (Premium) | "A Christmas laptop, three weeks old. Set the reminder now, not in 11 months." | `clean` · student desk, snow outside, closed laptop, cool light + amber lamp | queued |
 | Jan 18 | 2 | Carousel | The proof kit | Small business kit needs records too | "Running a business from home? The kit needs a paper trail too." | workshop bench, power tools, sawdust, warm side light | queued |
 | Jan 18 | 3 | Reel | Three weeks too late | Receipts attached | "The boiler failed in January. The installer's paperwork is somewhere in the loft." | `editorial` · loft hatch, torch beam, insulation, cold | queued |
 | Jan 18 | 4 | Carousel | Fine print | The long cover you never registered (blog: register a product) | "The long motor warranty you never registered." | under-stairs cupboard, vacuum and boxes, dim warm bulb | queued |
+| Jan 18 | 5 | Carousel | Before the counter | Swapping a gift: decide on the plan, keep the new receipt | "Swapping a Christmas blender for a bigger one? The plan question comes back at the till." | kitchen table, a blender box re-taped for return, a paper returns bag, cold January window light, white oak and sage, an amber scarf on the chair | queued |
 | Jan 25 | 1 | Carousel | Before the counter | New TV: what the warranty covers and what it doesn't | "Upgrading the TV this winter? Read what the warranty leaves out." | living room at blue hour, TV off, green sofa, wool throw | queued |
 | Jan 25 | 2 | Reel | Pay once | One-time purchase | "Count your subscriptions. Now count the apps you paid for once." | `clean` · kitchen table, paper envelopes, hard flash look, black and amber | queued |
 | Jan 25 | 3 | Carousel | Make it last | Fridge care (generic) | "The fridge never gets a day off. Three checks each season." | kitchen at night, the fridge light the only glow, steel and sage | queued |
 | Jan 25 | 4 | Reel | The proof kit | Find any item fast (Spotlight, receipts one tap away) | "The engineer asks when you bought it. You know — to the day." | `editorial` · hallway, a toolbag and work boots on the floor (no face), daylight | queued |
+| Jan 25 | 5 | Carousel | Still covered? | Receipts & proof: the date, the proof, the seller | "The baby monitor is 20 months old and drops out every night. Still covered?" | nursery at dawn, empty cot edge, monitor unit on a shelf (screen off), pale blue-grey light, sage wall, mustard knitted blanket | queued |
 | Feb 1 | 1 | Reel | Three weeks too late | Expiry reminders (Premium) | "The camera lens started clicking at month 25." | `editorial` · photographer's desk, lens caps, overcast north light | queued |
 | Feb 1 | 2 | Carousel | Still covered? | EU 2-year minimum (named EU, hedged) | "Bought it in the EU 20 months ago? The seller may still owe you a fix." | balcony with an outdoor speaker, winter sun, terracotta pot, cool shadows | queued |
 | Feb 1 | 3 | Reel | Pay once | No account | "No account. Nothing to forget, nothing to breach." | `clean` · minimal desk, keyring, white and bottle green, raking side light | queued |
 | Feb 1 | 4 | Carousel | The proof kit | Valentine's gift: keep the paperwork | "Buying a watch for Valentine's Day? Keep these with it." | Exhibit: deep green velvet tray, closed watch box, folded receipt, low-key warm light | queued |
+| Feb 1 | 5 | Carousel | Make it last | Dehumidifier care (generic) | "Wet windows every morning and the dehumidifier never stops. Give it some care back." | bedroom window with condensation, grey February morning, white radiator, eucalyptus curtains, mustard towel on the sill | queued |
 | Feb 8 | 1 | Carousel | Before the counter | Presidents' Day appliance sale: four questions | "Presidents' Day washer deal? Four questions before you pay." | empty laundry space waiting for a washer, hoses, a tape measure, flat daylight | queued |
 | Feb 8 | 2 | Reel | The proof kit | Receipts one tap away | "The Valentine's gift didn't fit. The receipt is one tap away." | `clean` · bedroom dresser, gift box with tissue, soft grey morning | queued |
 | Feb 8 | 3 | Carousel | The proof kit | Self-employed: work kit purchase records (no tax advice) | "Self-employed? Your work kit's receipts belong in one place." | home office, printer, shelf of binders with blank spines, late afternoon | queued |
 | Feb 8 | 4 | Reel | Before the counter | Presidents' Day: the plan at the till | "Presidents' Day fridge deal. Decide on the plan before the till." | `bold` · kitchen with a new fridge still in plastic wrap, hard daylight | queued |
+| Feb 8 | 5 | Carousel | Fine print | Second-hand: a warranty may transfer, the proof must come too (blog: warranty gotchas) | "Buying a second-hand games console? Ask for the original receipt too." | Exhibit: used console, controller and a folded receipt in a clear sleeve on a grey wool blanket, overcast daylight, bottle green, one amber cable tie | queued |
 | Feb 15 | 1 | Reel | Make it last | Mattress care (generic; the manual says how often) | "The mattress is three years old. When did you last turn it?" | `editorial` · bedroom, linen stripped, morning sun stripes, oatmeal and sage | queued |
 | Feb 15 | 2 | Carousel | Still covered? | Spring lead-in: last year's garden kit | "Bought a lawnmower last spring? Check its cover before the first cut." | garden shed, mower, damp morning, moss green, amber gloves | queued |
 | Feb 15 | 3 | Reel | Three weeks too late | Protection you already pay for | "The microwave died at month 13. The extended plan was in the drawer all along." | `editorial` · office kitchenette, flickering strip light, mugs, cold palette | queued |
 | Feb 15 | 4 | Carousel | Pay once | Free tier: two items free | "Two warranties free. Start with the two you'd hate to lose." | Exhibit: headphones and a coffee grinder on linen, bright daylight, one amber note | queued |
+| Feb 15 | 5 | Carousel | The proof kit | Receipts & proof: the receipt, the box, the serial plate | "New pressure washer for the patio? Photograph three things before the first use." | Exhibit: wet patio slabs, pressure-washer kit laid out (lance, hose, nozzles, empty box, folded receipt), overcast spring morning, slate and moss, amber hose reel | queued |
 
-Plan totals: 71 posts — Oct 5, Nov 22, Dec 16, Jan 16, Feb 12 (by week-of
-month); carousels 36, reels 35.
+Plan totals: 81 posts — Oct 5, Nov 22, Dec 19, Jan 20, Feb 15 (by week-of
+month); carousels 46, reels 35.
 
 - Every post ends with "Download free today" (§3 lists the allowed swaps).
 - The Look column is a starting point, not a script: the nightly job still checks
@@ -387,16 +397,19 @@ month); carousels 36, reels 35.
 - Hooks may be tightened; the product + problem must stay. Hooks name dates only
   from the calendar hooks table. Ages and counts in hooks are scenarios, never
   claims about users.
-- Rows that touch rights or coverage (Oct 19 #1, Dec 21 #4, Feb 1 #2, all
+- Rows that touch rights or coverage (Oct 19 #1, Dec 21 #4, Dec 28 #5, Feb 1 #2, Feb 8 #5, all
   Still covered? rows) follow the §3 consumer-law rules word for word.
 - The nightly job may swap a row only per a §7 verdict, and must log it in §8.
 - **Status** (spark#136): `queued` → `built <date> <postId>` (created, scheduled)
   → removed by `plan_prune.py` once the platform has published it. The nightly job
-  builds the first `queued` row whose week starts within 7 days, one row per
-  night, and writes its status here.
+  builds the first `queued` row whose week has started (Week of <= today), one row
+  per night, within §4's Feed posts per week over any 7 days (spark#255), and
+  writes its status here.
 - Extend the plan by ~4 weeks when fewer than 4 weeks of `queued` rows remain
   (next: Feb 22 – Apr 2027 — spring appliance season, tax-refund buys, Easter
   Sun Mar 28, 2027), using the calendar hooks table; log it in §8.
+- Every planned week holds §4's `Feed posts per week` rows (fewer only where §4's
+  ramp sets a lower week), in §4's format mix; extend with that many rows per week.
 
 ## 7. 7-day review procedure
 
