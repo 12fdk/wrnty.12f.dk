@@ -207,6 +207,21 @@ Rules for the claim sheet:
 
 ## 4. Cadence
 
+- **Feed posts per week: 5** — Robert, 2026-12-09: the steady rate from the week of
+  Dec 14, 3 carousels + 2 reels — carousel-led, per the audience note below. The ramp
+  below sets lower weeks, never higher.
+- **Why 5** (research 2026-12-09, spark#255): Buffer's study of 2.1M Instagram feed
+  posts from 102K accounts, each account compared with itself: 3–5 posts/week is the
+  sweet spot — reach per post +12% and follower growth 2.2x against 1–2/week. 6–9/week
+  adds less per step (+18% reach) and asks for a new look every night, which §3/§5 make
+  the costly part. Facebook's "1–2 a day" advice is not measured; Socialinsider's FB data
+  has Reels leading engagement and link posts near zero. Every post goes to both IG and
+  FB, so 5 is the top of the measured sweet spot on IG and enough on FB.
+- **How it is enforced:** `marketing-post` refuses a 6th feed post in any 7 days
+  (rolling, not a calendar week), and the nightly job only takes a row whose week has
+  started. Weeks already planned with 4 rows: the next §7 review adds a 5th row to each
+  week from Dec 14 on, and new weeks get 5.
+
 - Set 2026-10-15 for spark#140. wrnty's audience is 30–55 and heavy on Facebook,
   and the app record ranks carousels first (saves) and reels second (reach), so
   wrnty is **carousel-led**, unlike the reel-led sister apps.
@@ -218,7 +233,8 @@ Rules for the claim sheet:
   | Oct 26 | 3 |
   | Nov 2 – Nov 16 | 4/week (2 carousels + 2 reels) |
   | Nov 23, Nov 30 | 5/week — Black Friday / Cyber Monday, the biggest purchase weeks |
-  | From Dec 7 | steady 4/week (2 carousels + 2 reels) |
+  | Dec 7 | 4/week (2 carousels + 2 reels) |
+  | From Dec 14 | steady 5/week (3 carousels + 2 reels) |
 
 - Floor: never below 3/week from Nov 2. Consistency beats bursts: if a week
   can't be filled, spread posts out instead of batching.
