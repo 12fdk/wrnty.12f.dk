@@ -47,11 +47,20 @@ Practical advice on warranties, receipts and buying smart, published at https://
 - [How to make a warranty claim (and what to do when it's refused)](https://wrnty.12f.dk/blog/how-to-make-a-warranty-claim/) — warranty-tips, 2026-07-30. A warranty only pays out if you know how to use it.
 - [How long is the warranty on common things — a plain reference](https://wrnty.12f.dk/blog/how-long-is-the-warranty-on-common-things/) — warranty-tips, 2026-07-30. Most products carry a standard one-year manufacturer warranty, but some categories vary widely — large appliances often two to five years, tyres are covered by tread-wear programs, and mattresses carry anything from two to twenty depending on the brand.
 
+## Free tools
+
+Free browser tools at https://wrnty.12f.dk/tools/ — no sign-up, and nothing typed into them leaves the browser.
+
+- [Is it still under warranty?](https://wrnty.12f.dk/tools/warranty-checker/) — purchase date and warranty length in; covered-until date, days left and, for the EU and UK, the separate legal-guarantee dates against the seller (EU: at least two years from delivery; UK: 30-day right to reject, six-month presumption, six-year limit in England, Wales and Northern Ireland, five in Scotland). Cites the statutes.
+- [Warranty claim letter generator](https://wrnty.12f.dk/tools/claim-letter/) — writes a claim letter to the manufacturer under its warranty, or to the seller under Directive (EU) 2019/771 or the UK Consumer Rights Act 2015, with a copy button. Not legal advice.
+- [Printable warranty log](https://wrnty.12f.dk/tools/warranty-log/) — a one-page landscape sheet for recording purchases, serial numbers, warranty end dates and where each receipt is kept.
+
 ## Links
 
 - [Home](https://wrnty.12f.dk/)
 - [About — who builds wrnty and how these posts are written](https://wrnty.12f.dk/about.html)
 - [Contact](https://wrnty.12f.dk/contact.html)
+- [Free warranty tools](https://wrnty.12f.dk/tools/)
 - [Privacy Policy](https://wrnty.12f.dk/privacy-policy.html)
 - [App Store](https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961)
 - [Developer — 12F ApS](https://12f.dk/)

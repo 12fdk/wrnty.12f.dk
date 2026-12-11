@@ -93,7 +93,7 @@ Three caveats, though:
 A simple decision, before you call anyone:
 
 1. **What is the fault, and when did it start?** Write it down. "Stopped heating on Tuesday, error code 41 on the display" beats "it's been acting up a bit" every time.
-2. **Is it inside the warranty period?** Check the card, the receipt, or your records. If yes → **manufacturer** first.
+2. **Is it inside the warranty period?** Check the card, the receipt, or your records — or put the dates into our free [warranty checker](/tools/warranty-checker/), which also shows the EU and UK legal-guarantee dates. If yes → **manufacturer** first.
 3. **Is it outside the warranty, or the fault was not covered?** Think about the statutory right against the **seller**. Still within the local time limit, and the fault is a genuine fault rather than wear or damage? → retailer first.
 4. **Was it damaged or misused by you?** Then you are mostly on your own, unless you bought cover — extended warranty or contents insurance — that picks that up.
 5. **Both could apply?** You usually may choose, but not always — the rules differ, and the remedy available can depend on which route you take. This is the one point where the local details really matter.

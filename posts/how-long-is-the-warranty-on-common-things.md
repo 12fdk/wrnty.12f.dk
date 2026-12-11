@@ -119,7 +119,7 @@ Put the product in your hand, open the box, and check three things:
 2. **When did you buy it?** That is your start date — the warranty almost never backdates.
 3. **Do you still have proof of purchase?** Receipt, order confirmation, bank statement — pick the one that will survive longest.
 
-Record those three facts. Set a reminder before expiry. Move on. You do not need a perfect system; you need a reliable one.
+Record those three facts — our free [warranty checker](/tools/warranty-checker/) turns the first two into an exact end date. Set a reminder before expiry. Move on. You do not need a perfect system; you need a reliable one.
 
 ![A hand placing a warranty card and a receipt next to a product box on a kitchen counter, warm natural light](/images/blog/how-long-is-the-warranty-on-common-things-1.png "A warranty card and receipt beside a product box on a kitchen counter")
 

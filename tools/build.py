@@ -59,7 +59,8 @@ WORDS_PER_MINUTE = 200
 # nothing in the build catches it because the repo is correct. Stamping a hash
 # of the file's own contents into the URL gives each version its own cache key,
 # so a changed asset is fetched immediately and an unchanged one stays cached.
-ASSETS = ("/css/style.css", "/js/main.js")
+ASSETS = ("/css/style.css", "/js/main.js", "/css/tools.css",
+          "/js/tools/dates.js", "/js/tools/checker.js", "/js/tools/letter.js")
 
 
 def asset_version(url: str) -> str:
@@ -1069,7 +1070,9 @@ def main() -> int:
               args.check, changed)
         # The hand-written pages are not generated, but they reference the
         # same assets and so need the same stamp.
-        for rel in ("about.html", "contact.html", "privacy-policy.html", "404.html"):
+        for rel in ("about.html", "contact.html", "privacy-policy.html", "404.html",
+                    "tools/index.html", "tools/warranty-checker/index.html",
+                    "tools/claim-letter/index.html", "tools/warranty-log/index.html"):
             page = ROOT / rel
             if page.exists():
                 write(page, page.read_text(encoding="utf-8"), args.check, changed)

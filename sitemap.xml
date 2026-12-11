@@ -105,6 +105,30 @@
   </url>
   <!-- BLOG:URLS:END -->
   <url>
+    <loc>https://wrnty.12f.dk/tools/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wrnty.12f.dk/tools/warranty-checker/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wrnty.12f.dk/tools/claim-letter/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wrnty.12f.dk/tools/warranty-log/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://wrnty.12f.dk/about.html</loc>
     <lastmod>2026-08-27</lastmod>
     <changefreq>yearly</changefreq>

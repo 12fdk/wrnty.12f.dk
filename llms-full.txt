@@ -101,6 +101,14 @@ A warranty only pays out if you know how to use it. This post walks through the 
 https://wrnty.12f.dk/blog/how-long-is-the-warranty-on-common-things/
 Most products carry a standard one-year manufacturer warranty, but some categories vary widely — large appliances often two to five years, tyres are covered by tread-wear programs, and mattresses carry anything from two to twenty depending on the brand. This post walks through the most common categories and reminds you that statutory rights against the seller often stack on top of any manufacturer warranty, giving you extra cover in many countries.
 
+## Free tools
+
+Free browser tools at https://wrnty.12f.dk/tools/. No sign-up; nothing typed into them leaves the browser. Each cites its primary sources and says it is not legal advice.
+
+- Is it still under warranty? — https://wrnty.12f.dk/tools/warranty-checker/ — from a purchase date and a warranty length, gives the covered-until date (the anniversary, counted in calendar months, with a "safest to claim by" date one day earlier) and the days left. Optionally adds the separate statutory dates against the seller: EU (Directive (EU) 2019/771) — fault presumed present at delivery for one year, legal guarantee at least two years from delivery, longer in some member states; UK (Consumer Rights Act 2015) — 30-day short-term right to reject, six-month presumption, and a six-year limit for court claims in England, Wales and Northern Ireland (five in Scotland); US — no general federal minimum, Magnuson–Moss governs written warranties, implied warranties under state law.
+- Warranty claim letter generator — https://wrnty.12f.dk/tools/claim-letter/ — writes a firm, polite letter asking for repair, replacement or refund: to the manufacturer under its own warranty terms (no statute cited), to an EU seller under Directive (EU) 2019/771 Articles 10–16, or to a UK retailer under Consumer Rights Act 2015 sections 9 and 19–24. Asks for repair or replacement before a refund where the law requires it.
+- Printable warranty log — https://wrnty.12f.dk/tools/warranty-log/ — a landscape print sheet with columns for item, model/serial, seller, purchase or delivery date, price, warranty length, warranty end date, where the receipt is kept, and claim notes.
+
 ## Links
 
 - [Home](https://wrnty.12f.dk/)

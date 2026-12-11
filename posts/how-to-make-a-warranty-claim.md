@@ -92,6 +92,8 @@ Your claim letter or email needs three things:
 
 Attach the proof: receipt, warranty card, serial number photo. Keep it under 500 words. Claims handlers read hundreds of these. They want the facts, not the story.
 
+If you would rather not start from a blank page, our free [claim letter generator](/tools/claim-letter/) builds exactly this letter from a short form — to the manufacturer under its warranty, or to the seller under EU or UK consumer law.
+
 ## Keep a paper trail
 
 From this point on, every communication matters. If they call you, write down the date, time, and what was said. If they email, save everything. If you send documents, keep copies.
