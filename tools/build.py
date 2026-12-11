@@ -908,6 +908,16 @@ def build_sitemap_region(posts: list[Post]) -> str:
     return "".join(rows)
 
 
+def bump_hub_lastmod(text: str, posts: list[Post]) -> str:
+    """Set <lastmod> of / and /blog/ to the newest post: both list the posts, so they change with each one."""
+    newest = max(p.modified for p in posts).isoformat()
+    for loc in (f"{SITE}/", f"{SITE}/blog/"):
+        text, n = re.subn(rf"(<loc>{re.escape(loc)}</loc>\s*<lastmod>)[^<]*", rf"\g<1>{newest}", text)
+        if n != 1:
+            raise BuildError(f"sitemap.xml: expected one <url> for {loc}, found {n}")
+    return text
+
+
 LLMS_BLOG_INTRO = (
     "\nPractical advice on warranties, receipts and buying smart, published at {SITE}/blog/ "
     "(RSS: {SITE}/feed.xml).\n\n")
@@ -1048,7 +1058,8 @@ def main() -> int:
               replace_region(ROOT / "index.html", "TEASER", build_teaser_region(posts)),
               args.check, changed)
         write(ROOT / "sitemap.xml",
-              replace_region(ROOT / "sitemap.xml", "URLS", build_sitemap_region(posts)),
+              bump_hub_lastmod(replace_region(ROOT / "sitemap.xml", "URLS",
+                                              build_sitemap_region(posts)), posts),
               args.check, changed)
         write(ROOT / "llms.txt",
               replace_section(ROOT / "llms.txt", "## Blog", build_llms_region(posts)),
