@@ -35,10 +35,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 APP_ID = "6747742961"
 
-# The store's screenshot file names (…_01-MainList_framed.png) → the site's names.
-NAMES = {"01-MainList": "01-list", "02-Notification": "04-reminder", "03-AddItem": "03-add",
-         "04-PremiumUpgrade": "06-premium", "05-Widget": "07-widget", "06-ItemDetail": "02-detail",
-         "07-Export": "05-export", "08-Privacy": "08-privacy"}
+# The store screenshot file names (NN_<id>_<n>-MainList_framed.png; the number differs
+# per locale, so match on the screen name) → the site names.
+NAMES = {"MainList": "01-list", "Notification": "04-reminder", "AddItem": "03-add",
+         "PremiumUpgrade": "06-premium", "Widget": "07-widget", "ItemDetail": "02-detail",
+         "Export": "05-export", "Privacy": "08-privacy"}
 
 # Site language code → Apple's badge locale.
 BADGE_LOCALE = {
@@ -122,9 +123,10 @@ def screenshots(locales: list[str], all_locales: bool) -> int:
             dst = ROOT / "images" / "screenshots" / locale
             dst.mkdir(parents=True, exist_ok=True)
             done = 0
+            seen: set[str] = set()
             for f in files:
                 key = next((k for k in NAMES if k in f.name), None)
-                if key is None:
+                if key is None or key in seen:
                     continue
                 im = Image.open(f).convert("RGB")
                 if im.size != (1320, 2868):
@@ -133,6 +135,7 @@ def screenshots(locales: list[str], all_locales: bool) -> int:
                 im = clean(im.crop(box).resize((640, 1391), Image.LANCZOS))
                 im.save(dst / f"{NAMES[key]}.webp", "WEBP", quality=82, method=6)
                 done += 1
+                seen.add(key)
             print(f"  {locale}: {done} screenshot(s) → {dst.relative_to(ROOT)}/")
             if done < len(NAMES):
                 failed += 1
