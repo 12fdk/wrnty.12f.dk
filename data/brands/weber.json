@@ -1,0 +1,213 @@
+{
+  "slug": "weber",
+  "name": "Weber",
+  "checked": "2026-12-11",
+  "intro": "Weber's limited warranty is written per grill and lists a different number of years for each part, so the length depends on your model. It covers defects in material and workmanship, not normal wear, and the remedy is repair or replacement of the part. It is for the original purchaser, and you claim by contacting Weber Customer Service.",
+  "products": "gas and charcoal grills (two example owner's manuals)",
+  "sources": {
+    "gas-manual": {
+      "title": "Weber gas grill Owner's Manual (document 8653602), Limited Warranty",
+      "publisher": "Weber-Stephen Products LLC",
+      "url": "https://digital-assets.weber.com/documents/8653602_102124.pdf?fm=pdf",
+      "checked": "2026-12-11"
+    },
+    "charcoal-guide": {
+      "title": "Weber charcoal grill Owner's Guide (document 8659405, enUS, 03/18/26), Limited Warranty",
+      "publisher": "Weber-Stephen Products LLC",
+      "url": "https://digital-assets.weber.com/documents/8659405_122225.pdf?fm=pdf",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Gas grill: cookbox and lid assembly",
+      "length": "15 years",
+      "region": "Not specified",
+      "note": "No rust through or burn through; paint is 2 years, excluding fading or discoloration",
+      "source": "gas-manual",
+      "evidence": "Cookbox: 15 years, no rust through/burn through (2 years paint excluding fading or discoloration)"
+    },
+    {
+      "product": "Gas grill: burners, stainless steel cooking grates, stainless steel Flavorizer bars",
+      "length": "10 years",
+      "region": "Not specified",
+      "note": "No rust through or burn through",
+      "source": "gas-manual",
+      "evidence": "Burners: 10 years, no rust through/burn through"
+    },
+    {
+      "product": "Gas grill: electronics and Weber Connect components",
+      "length": "3 years",
+      "region": "Not specified",
+      "note": "",
+      "source": "gas-manual",
+      "evidence": "Electronics and WEBER CONNECT Components: 3 years"
+    },
+    {
+      "product": "Gas grill: all remaining parts",
+      "length": "5 years",
+      "region": "Not specified",
+      "note": "Other Weber gas grill manuals list different periods, so check the manual for your model",
+      "source": "gas-manual",
+      "evidence": "All remaining parts: 5 years"
+    },
+    {
+      "product": "Charcoal grill: bowl and lid",
+      "length": "10 years",
+      "region": "US",
+      "note": "Rust through or burn through",
+      "source": "charcoal-guide",
+      "evidence": "Bowl and Lid: 10 years, rust through/burn through"
+    },
+    {
+      "product": "Charcoal grill: One-Touch cleaning system and stainless steel components",
+      "length": "5 years",
+      "region": "US",
+      "note": "Rust through or burn through",
+      "source": "charcoal-guide",
+      "evidence": "ONE-TOUCH cleaning system: 5 years, rust through/burn through"
+    },
+    {
+      "product": "Charcoal grill: plastic components",
+      "length": "5 years",
+      "region": "US",
+      "note": "Excluding fading or discoloration",
+      "source": "charcoal-guide",
+      "evidence": "Plastic components: 5 years, excluding fading or discoloration"
+    },
+    {
+      "product": "Charcoal grill: electrical components",
+      "length": "3 years",
+      "region": "US",
+      "note": "",
+      "source": "charcoal-guide",
+      "evidence": "Electrical components: 3 years"
+    },
+    {
+      "product": "Charcoal grill: all remaining parts",
+      "length": "2 years",
+      "region": "US",
+      "note": "",
+      "source": "charcoal-guide",
+      "evidence": "All remaining parts: 2 years"
+    }
+  ],
+  "covered": [
+    {
+      "text": "Defects in material and workmanship in the grill, for the periods listed for each part, when the grill is assembled and used as the manual says.",
+      "source": "gas-manual",
+      "evidence": "WEBER product is free from defects in material and workmanship for the period(s) of time specified below when assembled and operated in accordance with the accompanying Owner’s Manual"
+    },
+    {
+      "text": "Rust-through or burn-through of certain parts counts as a material defect, as does other damage that stops you using the grill safely or properly.",
+      "source": "gas-manual",
+      "evidence": "‘Material defect’ includes rust through or burn through of certain parts, or other damage or failure inhibiting your ability to safely / properly use your grill."
+    },
+    {
+      "text": "The remedy is repair or replacement of the defective part. If that is not possible, Weber may replace the whole grill with a new one of equal or greater value.",
+      "source": "gas-manual",
+      "evidence": "In the event that repair or replacement are not possible, WEBER may choose (at its option) to replace the grill in question with a new grill of equal or greater value."
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Normal wear and tear, such as surface rust, dents and scratches.",
+      "source": "gas-manual",
+      "evidence": "‘Normal wear and tear’ includes cosmetic and other immaterial deterioration that may come with ownership of your grill over time, such as surface rust, dents / scratches, etc."
+    },
+    {
+      "text": "Damage from abuse, misuse, alteration, improper assembly or installation, or not doing normal routine maintenance.",
+      "source": "gas-manual",
+      "evidence": "Abuse, misuse, alteration, modification, misapplication, vandalism, neglect, improper assembly or installation, and failure to properly perform normal and routine maintenance;"
+    },
+    {
+      "text": "Damage from insects and rodents, salt air or chlorine (pools, hot tubs), severe weather, and acid rain.",
+      "source": "gas-manual",
+      "evidence": "Exposure to salt air and/or chlorine sources such as swimming pools and hot tubs/spas;"
+    },
+    {
+      "text": "Parts that are not genuine Weber parts, and damage caused by fitting them. Using third-party parts does not void the warranty on the rest of the grill.",
+      "source": "gas-manual",
+      "evidence": "Using third party parts will not void this Warranty. However, any parts that are used and/or installed on your WEBER product that are not genuine WEBER parts are not covered by this Warranty."
+    },
+    {
+      "text": "A gas grill converted to another fuel without Weber's authorization voids the warranty.",
+      "source": "gas-manual",
+      "evidence": "Any conversion of a gas grill not authorized by WEBER and performed by a WEBER authorized service technician will void this Warranty."
+    }
+  ],
+  "registration": [
+    {
+      "text": "Registering the grill online is recommended but not required. Registering confirms your coverage and gives Weber a way to contact you.",
+      "source": "gas-manual",
+      "evidence": "it is important (but it is not required) that you register your WEBER product online at www.weber.com."
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "Keep your original sales receipt or invoice. When you call, have your name, address, serial number, purchase date, dealer and model ready.",
+      "source": "gas-manual",
+      "evidence": "Please also retain your original sales receipt and/or invoice."
+    },
+    {
+      "text": "The warranty only applies if you looked after the grill by following assembly, usage and maintenance instructions. Near the coast or a pool, that includes regular washing and rinsing of the outside.",
+      "source": "gas-manual",
+      "evidence": "If you live in a coastal area, or have your product located near a pool, maintenance includes regular washing and rinsing of the exterior surfaces"
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "Gather the details Weber asks for: name, address, phone, email, serial number, purchase date, dealer, model, colour and the main issue. The serial number is on the grill's data label.",
+      "source": "gas-manual",
+      "evidence": "Name – Address – Phone Number – Email – Serial Number – Purchase Date – Purchase Dealer – Model – Color – Primary Issue"
+    },
+    {
+      "text": "Contact Weber Customer Service using the contact details on weber.com (or the country-specific Weber site you are sent to).",
+      "source": "gas-manual",
+      "evidence": "please contact WEBER Customer Service using the contact information on our website (www.weber.com, or such country-specific website to which Owner may be redirected)."
+    },
+    {
+      "text": "Weber investigates, then repairs or replaces the covered part. It may ask you to send parts back for inspection, and you prepay that shipping.",
+      "source": "gas-manual",
+      "evidence": "WEBER may ask you to return parts for inspection, shipping charges to be pre-paid by owner."
+    }
+  ],
+  "contact": [
+    {
+      "label": "Weber Customer Service (via weber.com, pick your country)",
+      "url": "https://www.weber.com",
+      "source": "gas-manual",
+      "evidence": "contact WEBER Customer Service using the contact information on our website (www.weber.com, or such country-specific website to which Owner may be redirected)"
+    }
+  ],
+  "regional": [
+    {
+      "region": "EU / other statutory regimes",
+      "text": "Weber's warranty text says your statutory rights under local law stay in place and that the warranty gives you additional rights on top.",
+      "source": "gas-manual",
+      "evidence": "These and other statutory rights remain unaffected by this warranty provision. In fact, this warranty grants additional rights to the Owner that are independent from statutory warranty provisions."
+    }
+  ],
+  "extras": [
+    {
+      "text": "The warranty is for the original purchaser and does not pass to later owners, except where the grill was a gift or promotional item.",
+      "source": "gas-manual",
+      "evidence": "THIS WARRANTY IS EXTENDED ONLY TO THE ORIGINAL PURCHASER AND IS NOT TRANSFERABLE TO SUBSEQUENT OWNERS, EXCEPT IN THE CASE OF GIFTS AND PROMOTIONAL ITEMS"
+    },
+    {
+      "text": "Weber says no warranty applies after the listed periods, and that extended warranties sold by a dealer or retailer do not bind Weber.",
+      "source": "gas-manual",
+      "evidence": "NO WARRANTIES SHALL APPLY AFTER THE APPLICABLE PERIODS OF THIS WARRANTY."
+    }
+  ],
+  "related": [
+    "do-you-need-to-register-a-product",
+    "warranty-gotchas-fine-print",
+    "which-brands-actually-last"
+  ],
+  "rights": [
+    "us",
+    "uk",
+    "eu"
+  ]
+}

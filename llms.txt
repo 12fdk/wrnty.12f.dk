@@ -51,6 +51,27 @@ Practical advice on warranties, receipts and buying smart, published at https://
 - [How to make a warranty claim (and what to do when it's refused)](https://wrnty.12f.dk/blog/how-to-make-a-warranty-claim/) — warranty-tips, 2026-07-30. A warranty only pays out if you know how to use it.
 - [How long is the warranty on common things — a plain reference](https://wrnty.12f.dk/blog/how-long-is-the-warranty-on-common-things/) — warranty-tips, 2026-07-30. Most products carry a standard one-year manufacturer warranty, but some categories vary widely — large appliances often two to five years, tyres are covered by tread-wear programs, and mattresses carry anything from two to twenty depending on the brand.
 
+## Guides
+
+Reference pages built from primary sources: each brand page summarises the maker's own warranty terms by region, and each country page summarises the statutory rights, with the source and check date beside every fact.
+
+Brand warranties (https://wrnty.12f.dk/warranty/):
+- [Apple warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/apple/) — regions: US; checked 2026-12-11.
+- [Bosch warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/bosch/) — regions: US / Canada; checked 2026-12-11.
+- [LG warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/lg/) — regions: UK; checked 2026-12-11.
+- [Nintendo warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/nintendo/) — regions: US and Canada, UK, EEA (excluding Spain and Portugal), Switzerland; checked 2026-12-11.
+- [Philips warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/philips/) — regions: US; checked 2026-12-11.
+- [Samsung warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/samsung/) — regions: UK, US; checked 2026-12-11.
+- [Sonos warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/sonos/) — regions: US, UK, Ireland; checked 2026-12-11.
+- [Weber warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/weber/) — regions: Not specified, US; checked 2026-12-11.
+
+Consumer rights by country (https://wrnty.12f.dk/rights/):
+- [Your warranty rights in the EU: the 2-year legal guarantee](https://wrnty.12f.dk/rights/eu/) — checked 2026-12-11.
+- [Your warranty rights in the UK: the Consumer Rights Act](https://wrnty.12f.dk/rights/uk/) — checked 2026-12-11.
+- [Your warranty rights in Germany: Gewährleistung vs Garantie](https://wrnty.12f.dk/rights/germany/) — checked 2026-12-11.
+- [Your warranty rights in Denmark: reklamationsret explained](https://wrnty.12f.dk/rights/denmark/) — checked 2026-12-11.
+- [Your warranty rights in the US: Magnuson-Moss and state law](https://wrnty.12f.dk/rights/us/) — checked 2026-12-11.
+
 ## Deutsch
 
 German-language guides, written for German consumer law (BGB), published at https://wrnty.12f.dk/de/blog/ (RSS: https://wrnty.12f.dk/de/feed.xml). The German landing page is https://wrnty.12f.dk/de/.

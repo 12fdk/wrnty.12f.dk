@@ -1306,6 +1306,13 @@ def main() -> int:
         # are written (write() stamps them), changed regions or not.
         for rel, text in pending.items():
             write(ROOT / rel, text, args.check, changed)
+        # Brand-warranty and country-rights reference pages (data/ → warranty/, rights/).
+        # Self-contained in tools/build_guides.py; it validates its own data files. Runs
+        # after the hand-written files are written, since it edits sitemap.xml and llms*.txt.
+        import build_guides
+        guide_errors = build_guides.build(by_lang[DEFAULT_LANG], card, write, args.check, changed)
+        if guide_errors:
+            raise BuildError("\n       ".join(guide_errors))
     except BuildError as e:
         print(f"ERROR  {e}", file=sys.stderr)
         return 1

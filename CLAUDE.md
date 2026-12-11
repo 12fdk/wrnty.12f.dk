@@ -19,6 +19,16 @@ App repo: `12fdk/wrnty` (separate repo — this is the marketing site only).
 - `css/style.css` — the whole design system (CSS custom properties, light + dark)
 - `js/main.js` — scroll reveals, sticky-header state, mobile nav
 - `images/` — app icon, favicons, OG image, App Store badge, `screenshots/<locale>/`, `blog/<slug>.png`
+- `tools/build.py` — renders the blog and every file that lists posts
+- `data/brands/<slug>.json`, `data/rights/<slug>.json` — **source of truth for the guide pages**:
+  brand warranty terms (maker's own pages only) and country consumer rights (statutes and
+  regulators only). Every fact has a `source` id and a verbatim `evidence` excerpt; every source a
+  `checked:` date. Re-check by opening each source and bumping `checked:`.
+- `tools/build_guides.py` — called by `build.py`; renders `warranty/<slug>/`, `warranty/` hub,
+  `rights/<slug>/`, `rights/` hub, the `GUIDES:URLS` region of `sitemap.xml` and the `## Guides`
+  sections of the llms files. UI strings live in its `STRINGS` dict. A brand is only added when
+  its terms can be read on its own site — skip rather than guess.
+
 - `tools/build.py` — renders the blog and every file that lists posts, for every language
 - `tools/i18n.py` — the one table of languages (URL prefix, locale, store link, badge) and UI strings
 - `tools/templates/post.html` — the post page; UI text comes from `{{S_*}}` placeholders (i18n.py)

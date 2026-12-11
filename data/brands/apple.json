@@ -1,0 +1,179 @@
+{
+  "slug": "apple",
+  "name": "Apple",
+  "checked": "2026-12-11",
+  "intro": "Apple's standard hardware warranty in the US is a one-year limited warranty from the date of original retail purchase. It covers defects in materials and workmanship under normal use, not accidents, liquid damage or normal wear. Warranty service is by carry-in, mail-in or do-it-yourself parts, and Apple says the warranty sits alongside your legal rights.",
+  "products": "iPhone, iPad, iPod, Apple TV, HomePod, Apple Vision Pro, Mac",
+  "sources": {
+    "ios": {
+      "title": "Apple One (1) Year Limited Warranty - iPhone, iPad, iPod, Apple TV, HomePod, Apple Vision Pro (US)",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/legal/warranty/products/ios-warranty-document-us.html",
+      "checked": "2026-12-11"
+    },
+    "mac": {
+      "title": "Apple One (1) Year Limited Warranty - Mac (US)",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/legal/warranty/products/embedded-mac-warranty-us.html",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "iPhone",
+      "length": "1 year",
+      "region": "US",
+      "note": "From the date of original retail purchase by the end-user purchaser.",
+      "source": "ios",
+      "evidence": "for a period of ONE (1) YEAR from the date of original retail purchase by the end-user purchaser"
+    },
+    {
+      "product": "iPad",
+      "length": "1 year",
+      "region": "US",
+      "note": "From the date of original retail purchase by the end-user purchaser.",
+      "source": "ios",
+      "evidence": "for a period of ONE (1) YEAR from the date of original retail purchase by the end-user purchaser"
+    },
+    {
+      "product": "Apple TV and HomePod",
+      "length": "1 year",
+      "region": "US",
+      "note": "From the date of original retail purchase by the end-user purchaser.",
+      "source": "ios",
+      "evidence": "for a period of ONE (1) YEAR from the date of original retail purchase by the end-user purchaser"
+    },
+    {
+      "product": "Apple Vision Pro",
+      "length": "1 year",
+      "region": "US",
+      "note": "From the date of original retail purchase by the end-user purchaser.",
+      "source": "ios",
+      "evidence": "for a period of ONE (1) YEAR from the date of original retail purchase by the end-user purchaser"
+    },
+    {
+      "product": "Mac",
+      "length": "1 year",
+      "region": "US",
+      "note": "Applies to the Apple-branded Mac and Apple-branded accessories in the original packaging.",
+      "source": "mac",
+      "evidence": "for a period of ONE (1) YEAR from the date of original retail purchase by the end-user purchaser"
+    }
+  ],
+  "covered": [
+    {
+      "text": "Apple-branded iPhone, iPad, iPod, Apple TV, HomePod and Apple Vision Pro hardware is covered against defects in materials and workmanship when used normally.",
+      "source": "ios",
+      "evidence": "against defects in materials and workmanship when used normally"
+    },
+    {
+      "text": "Apple-branded Mac hardware and Apple-branded accessories in the original packaging are covered against the same kind of defects.",
+      "source": "mac",
+      "evidence": "warrants the Apple-branded hardware product and Apple-branded accessories contained in the original packaging"
+    },
+    {
+      "text": "Apple may repair the product with new or previously used genuine parts, replace it with the same model, or exchange it for a refund of your purchase price.",
+      "source": "mac",
+      "evidence": "exchange the Apple Product for a refund of your purchase price"
+    },
+    {
+      "text": "A repaired or replaced item takes the remaining warranty term or 90 days from the repair or replacement, whichever is longer for you.",
+      "source": "mac",
+      "evidence": "assumes the remaining term of the Warranty or ninety (90) days from the date of replacement or repair, whichever provides longer coverage for you"
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Batteries and protective coatings that wear out over time, unless the failure is a defect in materials or workmanship.",
+      "source": "ios",
+      "evidence": "to consumable parts, such as batteries or protective coatings that are designed to diminish over time"
+    },
+    {
+      "text": "Cosmetic damage such as scratches, dents and broken plastic on ports, unless caused by a defect.",
+      "source": "ios",
+      "evidence": "to cosmetic damage, including but not limited to scratches, dents and broken plastic on ports"
+    },
+    {
+      "text": "Damage from accident, abuse, misuse, fire, liquid contact, earthquake or other external causes.",
+      "source": "ios",
+      "evidence": "to damage caused by accident, abuse, misuse, fire, liquid contact, earthquake or other external cause"
+    },
+    {
+      "text": "Damage from repairs or upgrades done by anyone who is not a representative of Apple.",
+      "source": "ios",
+      "evidence": "damage caused by service (including upgrades and expansions) performed by anyone who is not a representative of Apple"
+    },
+    {
+      "text": "Normal wear and tear.",
+      "source": "ios",
+      "evidence": "defects caused by normal wear and tear or otherwise due to the normal aging of the Apple Product"
+    },
+    {
+      "text": "Non-Apple branded hardware and any software.",
+      "source": "ios",
+      "evidence": "This Warranty does not apply to any non-Apple branded hardware products or any software"
+    }
+  ],
+  "registration": [],
+  "proof_of_purchase": [
+    {
+      "text": "Apple may ask you for proof of purchase details before giving warranty service.",
+      "source": "ios",
+      "evidence": "Apple or its agents may require that you furnish proof of purchase details"
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "First use Apple's online help resources before asking for warranty service.",
+      "source": "ios",
+      "evidence": "Please access and review the online help resources described below before seeking warranty service."
+    },
+    {
+      "text": "If the product still does not work, contact Apple, an Apple Retail store or an Apple Authorized Service Provider (AASP), who will decide whether it needs service.",
+      "source": "mac",
+      "evidence": "An Apple representative or AASP will help determine whether your Apple Product requires service"
+    },
+    {
+      "text": "Carry-in: return the product to an Apple Retail or AASP location offering carry-in service.",
+      "source": "ios",
+      "evidence": "You may return your Apple Product to an Apple Retail or AASP location offering carry-in service."
+    },
+    {
+      "text": "Mail-in: if Apple finds the product eligible, it sends prepaid waybills and packing instructions.",
+      "source": "ios",
+      "evidence": "Apple will send you prepaid waybills and if applicable, packaging material and instructions"
+    },
+    {
+      "text": "Back up your data first, because Apple can wipe or replace storage during service.",
+      "source": "ios",
+      "evidence": "YOU SHOULD MAKE PERIODIC BACKUP COPIES OF THE INFORMATION CONTAINED ON THE APPLE PRODUCT STORAGE MEDIA"
+    }
+  ],
+  "contact": [
+    {
+      "label": "Apple Support and Service (phone contacts, US)",
+      "url": "https://www.apple.com/support/contact/phone_contacts.html",
+      "source": "ios",
+      "evidence": "Apple Support and Service www.apple.com/support/contact/phone_contacts.html"
+    }
+  ],
+  "regional": [
+    {
+      "region": "Outside the US",
+      "text": "Apple's US warranty text says you may have other rights that vary by state, country or province, and that Apple does not limit those rights. For iPhone, iPad, Apple TV, HomePod and Vision Pro, Apple may restrict warranty service to the country where the device was originally sold.",
+      "source": "ios",
+      "evidence": "Apple may restrict warranty service for iPhone, iPad, Apple TV, HomePod, and Apple Vision Pro to the country where Apple or its Authorized Distributors originally sold the device."
+    }
+  ],
+  "extras": [],
+  "related": [
+    "is-applecare-worth-it",
+    "how-to-make-a-warranty-claim",
+    "what-counts-as-proof-of-purchase"
+  ],
+  "rights": [
+    "us",
+    "eu",
+    "uk"
+  ]
+}

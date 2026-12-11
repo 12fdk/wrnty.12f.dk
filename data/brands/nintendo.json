@@ -1,0 +1,173 @@
+{
+  "slug": "nintendo",
+  "name": "Nintendo",
+  "checked": "2026-12-11",
+  "intro": "Nintendo's warranty on Switch consoles differs sharply by region: 12 months in the United States and Canada, and 24 months in the UK, the European Economic Area (except Spain and Portugal) and Switzerland. Both cover defects in materials and workmanship, not accidents, unauthorized repairs or commercial use. In the UK and EEA you must report the defect within the term and send the console in with proof of purchase.",
+  "products": "Nintendo Switch, Switch OLED, Switch Lite consoles",
+  "sources": {
+    "us-page": {
+      "title": "Warranty and Service Information (US and Canada)",
+      "publisher": "Nintendo",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/50404/~/warranty-and-service-information",
+      "checked": "2026-12-11"
+    },
+    "uk-pdf": {
+      "title": "24-month manufacturer's warranty, consoles in the Nintendo Switch family (UK and Ireland)",
+      "publisher": "Nintendo of Europe SE",
+      "url": "https://www.nintendo.com/eu/media/downloads/support_1/nintendoswitch/NSwitch_HardwareWarranty_EN.pdf",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Nintendo systems and accessories (standard terms)",
+      "length": "12 months",
+      "region": "US and Canada",
+      "note": "From the date of purchase; the page says this warranty is only valid in the US and Canada",
+      "source": "us-page",
+      "evidence": "free from defects in material and workmanship for twelve (12) months from the date of purchase"
+    },
+    {
+      "product": "Nintendo Switch, Switch OLED, Switch Lite consoles, included OS and bundled controllers",
+      "length": "24 months",
+      "region": "UK, EEA (excluding Spain and Portugal), Switzerland",
+      "note": "From the date of purchase by the original consumer",
+      "source": "uk-pdf",
+      "evidence": "for a period of 24 months from the date of the purchase of the Product by you, the Product will be free from defects in materials and workmanship."
+    }
+  ],
+  "covered": [
+    {
+      "text": "US and Canada: defects in material and workmanship for 12 months from purchase.",
+      "source": "us-page",
+      "evidence": "free from defects in material and workmanship for twelve (12) months from the date of purchase"
+    },
+    {
+      "text": "UK and EEA: the console, its built-in operating software and any controllers that came in the console box.",
+      "source": "uk-pdf",
+      "evidence": "including the original built-in software included with the respective Nintendo console at the time of purchase (the \"Nintendo Operating Software\") and any controllers included within the console packaging"
+    },
+    {
+      "text": "UK and EEA: if Nintendo accepts the console is defective it will repair or replace the faulty part, or replace the relevant element, at no charge.",
+      "source": "uk-pdf",
+      "evidence": "Nintendo will (at its sole discretion) either repair or replace the part causing the defect, or replace the relevant element of the Product without charge."
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Damage from unauthorized modifications or tampering (US and Canada terms).",
+      "source": "us-page",
+      "evidence": "IS DAMAGED BY ANY UNAUTHORIZED MODIFICATIONS OR TAMPERING"
+    },
+    {
+      "text": "UK and EEA: games and other software (apart from the built-in operating software), and accessories not made by or for Nintendo.",
+      "source": "uk-pdf",
+      "evidence": "software (other than the Nintendo Operating Software) or games (whether included with the Product at the time of purchase or not);"
+    },
+    {
+      "text": "UK and EEA: consoles that were resold, or used for rental or commercial purposes.",
+      "source": "uk-pdf",
+      "evidence": "the Product if it has been resold, or used for rental or commercial purposes;"
+    },
+    {
+      "text": "UK and EEA: damage from accidents, negligence, unreasonable use, modification or unlicensed accessories such as copier devices.",
+      "source": "uk-pdf",
+      "evidence": "defects in the Product that are caused by accidental damage, your and/or any third party's negligence, unreasonable use, modification"
+    },
+    {
+      "text": "UK and EEA: gradual loss of battery capacity over time is not treated as a defect.",
+      "source": "uk-pdf",
+      "evidence": "gradual decrease over time in the capacity and performance of batteries and battery packs for the Product"
+    },
+    {
+      "text": "UK and EEA: consoles opened or repaired by anyone other than Nintendo or its authorised partners, or with an altered or removed serial number.",
+      "source": "uk-pdf",
+      "evidence": "the Product if it has been opened, modified or repaired by any person or company other than Nintendo or its authorised partners, or if the Product has its serial number altered, defaced or removed;"
+    },
+    {
+      "text": "UK and EEA: loss of data, including from formatting memory or deleting the Nintendo Account linked to the console.",
+      "source": "uk-pdf",
+      "evidence": "loss of data or any other content as a result of deleting a Nintendo Account registered or linked to the Product."
+    }
+  ],
+  "registration": [],
+  "proof_of_purchase": [
+    {
+      "text": "UK and EEA: attach a copy of your proof of purchase that shows the purchase date when you send the console in.",
+      "source": "uk-pdf",
+      "evidence": "attach a copy of your proof of purchase, which indicates the date of purchase of the Product."
+    },
+    {
+      "text": "US and Canada: to be covered you need to be able to show the product was bought within the last 12 months.",
+      "source": "us-page",
+      "evidence": "the consumer can demonstrate, to Nintendo's satisfaction, that the product was purchased within the last 12 months"
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "US and Canada: contact Nintendo first, by phone or through its support site. Do not ship the console before you have been in touch.",
+      "source": "us-page",
+      "evidence": "Please do not send any products to Nintendo without contacting us first."
+    },
+    {
+      "text": "UK and EEA: tell Nintendo about the defect within 24 months of purchase, through Nintendo Customer Support at support.nintendo.com.",
+      "source": "uk-pdf",
+      "evidence": "notify Nintendo of the defect in the Product within 24 months of the date of the purchase of the Product by you,"
+    },
+    {
+      "text": "UK and EEA: return the console within 30 days of notifying Nintendo.",
+      "source": "uk-pdf",
+      "evidence": "return the Product to Nintendo within 30 days of notifying Nintendo of that defect."
+    },
+    {
+      "text": "UK and EEA: back up and remove your data first, use the original packaging where possible, describe the fault, and include your proof of purchase.",
+      "source": "uk-pdf",
+      "evidence": "Before sending the Product to Nintendo Customer Support, you should remove or delete any private or confidential files or data."
+    }
+  ],
+  "contact": [
+    {
+      "label": "Nintendo Consumer Assistance Hotline (US and Canada)",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/50404/~/warranty-and-service-information",
+      "source": "us-page",
+      "evidence": "call our Consumer Assistance Hotline at 1-800-255-3700"
+    },
+    {
+      "label": "Nintendo Customer Support (UK and EEA)",
+      "url": "https://support.nintendo.com",
+      "source": "uk-pdf",
+      "evidence": "To make a claim, please contact Nintendo Customer Support via support.nintendo.com"
+    }
+  ],
+  "regional": [
+    {
+      "region": "US and Canada",
+      "text": "The 12-month warranty applies only if you bought and use the product in these two countries.",
+      "source": "us-page",
+      "evidence": "This warranty is only valid in the United States and Canada."
+    },
+    {
+      "region": "UK / EEA",
+      "text": "Nintendo says its manufacturer's warranty sits alongside your statutory consumer rights and does not replace them.",
+      "source": "uk-pdf",
+      "evidence": "This manufacturer's warranty does not affect any statutory rights which you may have under consumer protection legislation as the purchaser of goods."
+    }
+  ],
+  "extras": [
+    {
+      "text": "UK and EEA: if the 24 months have passed or the fault is not covered, Nintendo may still repair or replace the part, and charges for that are given by Customer Support.",
+      "source": "uk-pdf",
+      "evidence": "Nintendo may still be prepared to repair or replace the part causing the defect or replace the relevant element of the Product (at its sole discretion)."
+    }
+  ],
+  "related": [
+    "what-counts-as-proof-of-purchase",
+    "how-to-make-a-warranty-claim",
+    "is-an-extended-warranty-worth-it"
+  ],
+  "rights": [
+    "us",
+    "uk",
+    "eu"
+  ]
+}

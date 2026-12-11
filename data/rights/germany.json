@@ -1,0 +1,80 @@
+{
+  "slug": "germany",
+  "name": "Germany",
+  "label": "Germany",
+  "title": "Your warranty rights in Germany: Gewährleistung vs Garantie",
+  "metaTitle": "Warranty rights in Germany: Gewährleistung | wrnty",
+  "description": "German consumer rights when something breaks: the 2-year Gewährleistung against the seller, the 1-year burden-of-proof rule, Nacherfüllung and the Garantie.",
+  "checked": "2026-12-11",
+  "scope": "German civil code (BGB) rules for consumers buying from a business (Verbrauchsgüterkauf). They implement the EU sale-of-goods directive.",
+  "answer": "In Germany your claim for a faulty item is against the seller, under the Gewährleistung in the civil code (BGB). Claims run for two years from delivery. A fault that appears within one year is presumed to have been there at delivery. You first ask for Nacherfüllung, repair or a new item at your choice, at the seller's cost. A maker's Garantie is a separate, voluntary extra.",
+  "sources": {
+    "bgb437": {"title": "BGB § 437 Rechte des Käufers bei Mängeln", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__437.html", "checked": "2026-12-11"},
+    "bgb438": {"title": "BGB § 438 Verjährung der Mängelansprüche", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__438.html", "checked": "2026-12-11"},
+    "bgb439": {"title": "BGB § 439 Nacherfüllung", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__439.html", "checked": "2026-12-11"},
+    "bgb443": {"title": "BGB § 443 Garantie", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__443.html", "checked": "2026-12-11"},
+    "bgb475d": {"title": "BGB § 475d Sonderbestimmungen für Rücktritt und Schadensersatz", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__475d.html", "checked": "2026-12-11"},
+    "bgb475e": {"title": "BGB § 475e Sonderbestimmungen für die Verjährung", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__475e.html", "checked": "2026-12-11"},
+    "bgb476": {"title": "BGB § 476 Abweichende Vereinbarungen", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__476.html", "checked": "2026-12-11"},
+    "bgb477": {"title": "BGB § 477 Beweislastumkehr", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__477.html", "checked": "2026-12-11"},
+    "bgb479": {"title": "BGB § 479 Sonderbestimmungen für Garantien", "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)", "url": "https://www.gesetze-im-internet.de/bgb/__479.html", "checked": "2026-12-11"},
+    "uss": {"title": "Universalschlichtungsstelle des Bundes", "publisher": "Zentrum für Schlichtung e.V.", "url": "https://www.universalschlichtungsstelle.de/", "checked": "2026-12-11"},
+    "youreurope": {"title": "Guarantees and returns (Your Europe)", "publisher": "European Commission", "url": "https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/index_en.htm", "checked": "2026-12-11"}
+  },
+  "glance": [
+    {"label": "Legal guarantee (Gewährleistung)", "value": "2 years from delivery", "source": "bgb438", "evidence": "3. im Übrigen in zwei Jahren. ... im Übrigen mit der Ablieferung der Sache."},
+    {"label": "Who you claim from", "value": "The seller (Verkäufer)", "source": "bgb437", "evidence": "Ist die Sache mangelhaft, kann der Käufer ... nach § 439 Nacherfüllung verlangen"},
+    {"label": "Burden of proof", "value": "Faults appearing within 1 year are presumed present at delivery", "source": "bgb477", "evidence": "Zeigt sich innerhalb eines Jahres seit Gefahrübergang ein von den Anforderungen nach § 434 oder § 475b abweichender Zustand"},
+    {"label": "First remedy", "value": "Nacherfüllung: repair or a new item, your choice, at the seller's cost", "source": "bgb439", "evidence": "Der Käufer kann als Nacherfüllung nach seiner Wahl die Beseitigung des Mangels oder die Lieferung einer mangelfreien Sache verlangen."},
+    {"label": "After a repair", "value": "The original limitation period is extended once by 12 months", "source": "bgb475e", "evidence": "Wird Nacherfüllung gemäß § 439 durch Nachbesserung geleistet, verlängert sich die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels einmalig um zwölf Monate."},
+    {"label": "Used goods", "value": "Can be shortened by agreement, but not below 1 year, and only if expressly agreed", "source": "bgb476", "evidence": "bei gebrauchten Waren von weniger als einem Jahr führt"}
+  ],
+  "sections": [
+    {
+      "heading": "Gewährleistung or Garantie: what is the difference?",
+      "points": [
+        {"text": "Gewährleistung is your legal right against the seller when an item was defective. It applies automatically and cannot be cut down by the shop's terms before you report a fault.", "source": "bgb476", "evidence": "Auf eine vor Mitteilung eines Mangels an den Unternehmer getroffene Vereinbarung, die zum Nachteil des Verbrauchers ... abweicht, kann der Unternehmer sich nicht berufen."},
+        {"text": "A Garantie is a voluntary extra promise, usually from the manufacturer. You get its rights in addition to your legal claims, against whoever gave it.", "source": "bgb443", "evidence": "stehen dem Käufer im Garantiefall unbeschadet der gesetzlichen Ansprüche die Rechte aus der Garantie gegenüber demjenigen zu, der die Garantie gegeben hat"},
+        {"text": "A Garantie statement must point out your legal rights, say that using them is free and not limited by the Garantie, and give the guarantor's name, address, the claim procedure, the duration and the territory. You must receive it on a durable medium by delivery at the latest.", "source": "bgb479", "evidence": "den Hinweis auf die gesetzlichen Rechte des Verbrauchers bei Mängeln, darauf, dass die Inanspruchnahme dieser Rechte unentgeltlich ist"},
+        {"text": "With a durability guarantee (Haltbarkeitsgarantie), a defect during its term is presumed to trigger the guarantee.", "source": "bgb443", "evidence": "wird vermutet, dass ein während ihrer Geltungsdauer auftretender Sachmangel die Rechte aus der Garantie begründet"}
+      ]
+    },
+    {
+      "heading": "What can you ask the seller for?",
+      "points": [
+        {"text": "First, Nacherfüllung: repair or a defect-free replacement, whichever you choose. The seller bears transport, travel, labour and material costs.", "source": "bgb439", "evidence": "Der Verkäufer hat die zum Zwecke der Nacherfüllung erforderlichen Aufwendungen, insbesondere Transport-, Wege-, Arbeits- und Materialkosten zu tragen."},
+        {"text": "The seller can refuse the type you chose if it is only possible at disproportionate cost, and then has to offer the other one.", "source": "bgb439", "evidence": "Der Anspruch des Käufers beschränkt sich in diesem Fall auf die andere Art der Nacherfüllung"},
+        {"text": "If that fails, you can withdraw from the contract (Rücktritt) or reduce the price (Minderung), and in some cases claim damages.", "source": "bgb437", "evidence": "von dem Vertrag zurücktreten oder nach § 441 den Kaufpreis mindern"},
+        {"text": "As a consumer you do not need to set a deadline first when the seller let a reasonable time pass after you reported the fault, the fault shows again despite the repair attempt, the fault is so serious that immediate withdrawal is justified, or the seller refused or clearly will not put it right.", "source": "bgb475d", "evidence": "sich trotz der vom Unternehmer versuchten Nacherfüllung ein Mangel zeigt"}
+      ]
+    },
+    {
+      "heading": "How do the time limits work?",
+      "points": [
+        {"text": "Claims for defects in movable goods expire two years after delivery.", "source": "bgb438", "evidence": "im Übrigen in zwei Jahren ... im Übrigen mit der Ablieferung der Sache"},
+        {"text": "If a defect shows up inside those two years, the claim does not expire until four months after it first appeared, so a fault found late in year two still leaves time to act.", "source": "bgb475e", "evidence": "so tritt die Verjährung nicht vor dem Ablauf von vier Monaten nach dem Zeitpunkt ein, in dem sich der Mangel erstmals gezeigt hat"},
+        {"text": "While the item is away for repair or a Garantie claim, the clock is effectively held: the claim for that defect does not expire until two months after you get the item back.", "source": "bgb475e", "evidence": "nicht vor dem Ablauf von zwei Monaten nach dem Zeitpunkt ein, in dem die nachgebesserte oder ersetzte Ware dem Verbraucher übergeben wurde"},
+        {"text": "If the seller fixes the defect by repair, the original period is extended once by twelve months.", "source": "bgb475e", "evidence": "verlängert sich die ursprüngliche Verjährungsfrist ... einmalig um zwölf Monate"}
+      ]
+    },
+    {
+      "heading": "Who has to prove the defect?",
+      "points": [
+        {"text": "If a defect appears within one year of the risk passing to you (normally delivery), it is presumed to have existed already. The seller has to prove otherwise.", "source": "bgb477", "evidence": "Zeigt sich innerhalb eines Jahres seit Gefahrübergang"},
+        {"text": "The presumption does not apply where it is incompatible with the nature of the item or of the defect. After the first year, the burden is on you.", "source": "bgb477", "evidence": "es sei denn, diese Vermutung ist mit der Art der Ware oder des mangelhaften Zustands unvereinbar"}
+      ]
+    }
+  ],
+  "complain": [
+    {"name": "The seller, in writing", "text": "Describe the defect, when it appeared, and ask for Nacherfüllung (repair or replacement, your choice) within a reasonable deadline.", "source": "bgb439", "evidence": "nach seiner Wahl die Beseitigung des Mangels oder die Lieferung einer mangelfreien Sache"},
+    {"name": "Universalschlichtungsstelle des Bundes", "text": "Federal out-of-court conciliation for consumer disputes, once a direct attempt to agree with the business has failed.", "url": "https://www.universalschlichtungsstelle.de/", "source": "uss", "evidence": "Wir werden immer dann aktiv, wenn ein erster Versuch einer direkten Einigung zwischen beiden Seiten erfolglos war."},
+    {"name": "European Consumer Centre Germany", "text": "Free help if you bought from a seller in another EU country.", "url": "https://www.evz.de/", "source": "youreurope", "evidence": "the European Consumer Centre in your country can help"}
+  ],
+  "faq": [
+    {"question": "How long is the Gewährleistung in Germany?", "answer": "Two years from delivery for new goods bought from a business. For used goods the seller may shorten it to one year, but only if you were told specifically and it was expressly agreed in the contract.", "source": "bgb476"},
+    {"question": "Is Gewährleistung the same as Garantie?", "answer": "No. Gewährleistung is your statutory claim against the seller. A Garantie is an optional promise, usually from the maker, that applies on top of it and on its own terms.", "source": "bgb443"},
+    {"question": "Who has to prove the defect after six months?", "answer": "Under current German law the presumption in your favour lasts one year from delivery, not six months. Within that year the seller must prove the item was fine; after it, you must show the defect was there.", "source": "bgb477"},
+    {"question": "Can I choose between repair and a new item?", "answer": "Yes, the choice of Nacherfüllung is yours. The seller can refuse your choice only if it would cost disproportionately more, and must then provide the other.", "source": "bgb439"}
+  ],
+  "related": ["consumer-rights-when-something-breaks", "how-to-make-a-warranty-claim", "do-you-need-to-register-a-product"]
+}
