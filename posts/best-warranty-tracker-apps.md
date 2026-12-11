@@ -68,7 +68,7 @@ The catch is the one with every DIY system: nothing reminds you unless you set a
 
 ![A modern kitchen with a white washing machine and dishwasher under light wood counters, morning light through the window](/images/blog/best-warranty-tracker-apps-2.png)
 
-wrnty is the on-device option: an iPhone and iPad app that keeps each product, brand, merchant, price, purchase and expiry date, serial number and receipt photo in one place, with no account and nothing uploaded to the developer. It syncs through your own iCloud if you turn it on. The reminders, widgets, iCloud sync and claim-ready PDF export are on the paid tier, which is a one-time purchase, not a subscription, and the free tier tracks two items.
+wrnty is the on-device option: an iPhone app that keeps each product, brand, merchant, price, purchase and expiry date, serial number and receipt photo in one place, with no account and nothing uploaded to the developer. It syncs through your own iCloud if you turn it on. Expiry reminders are free; choosing when each one arrives, the widgets, iCloud sync and the claim-ready PDF export are on the paid tier, which is a one-time purchase, not a subscription, and the free tier tracks two items.
 
 That is the honest shape of the comparison: the on-device tracker is what you pick when the records staying on your own device is the thing you will not compromise on, and you want the reminders and the PDF export that Notes does not give you for free. If the cloud backup matters more than the privacy, Warranty Keeper is the straightforward pick. If you will maintain a template without being prompted, Notes is the zero-cost pick.
 

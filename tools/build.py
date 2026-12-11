@@ -96,10 +96,28 @@ CONTACT_EMAIL = "wrnty@12f.dk"
 
 # Anchors the brand in the entity graph — without these, an AI engine has no way
 # to connect wrnty the site to wrnty the App Store listing.
-SAMEAS = [
+SAMEAS = [  # the canonical listing URL, untagged: an identity, not a click
     "https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961",
     "https://12f.dk/",
 ]
+
+# Every App Store *link* carries a `ct=` campaign token, so App Store Connect's
+# Campaign column can tell which page a download came from (issue #1). Tokens:
+# `site-wrnty` on the hand-written pages, `llms-wrnty` in llms*.txt,
+# `blog-<slug>` on a post, `social-<src>` from the /go/ hop. Max 40 chars.
+APP_ID = "6747742961"
+CT_MAX = 40
+
+
+def app_store_url(ct: str, storefront: str = "") -> str:
+    country = f"{storefront}/" if storefront else ""
+    return f"https://apps.apple.com/{country}app/id{APP_ID}?ct={ct[:CT_MAX]}&mt=8"
+
+def post_store_url(lang: str, slug: str) -> str:
+    """Per-post App Store link: ct=blog-<slug> (English) or blog-<lang>-<slug>."""
+    if lang == "en":
+        return app_store_url(f"blog-{slug}")
+    return app_store_url(f"blog-{lang}-{slug}", LANGS[lang].get("storefront", lang))
 
 # Slugs whose post was deleted but whose URL may already be indexed or linked.
 # main() writes a noindex meta-refresh stub pointing at the successor instead of
@@ -651,6 +669,9 @@ def validate_references(posts: list[Post], all_slugs: dict[str, set[str]] | None
                 problems.append(f"{p.where}: related lists the post itself")
         internal_links = 0
         for href in re.findall(r'href="([^"]*)"', p.body_html):
+            if "apps.apple.com" in href and "ct=" not in href:
+                problems.append(f"{p.where}: App Store link {href!r} has no ct= campaign token "
+                                f"— use {app_store_url('blog-' + p.slug)}")
             if href.startswith(("#", "mailto:", "https://", "http://")):
                 continue
             if not href.startswith("/"):
@@ -910,7 +931,7 @@ def render_post(p: Post, posts: list[Post], template: str,
         "HOME": f"{L['prefix']}/",
         "BLOG_URL": f"{L['prefix']}/blog/",
         "FEED": L["feed"],
-        "STORE_URL": attr(L["store"]),
+        "STORE_URL": attr(post_store_url(lang, p.slug)),
         "BADGE": L["badge"],
         "LANG_SWITCH": lang_switch(lang, alts),
         "JSON_CRUMB_HOME": json.dumps(S(lang, "crumb_home"), ensure_ascii=False),
@@ -935,6 +956,7 @@ def render_post(p: Post, posts: list[Post], template: str,
         "ORG_NAME": attr(ORG["name"]),
         "ORG_URL": ORG["url"],
         "CONTACT_EMAIL": CONTACT_EMAIL,
+        "APP_STORE_HREF": attr(app_store_url(f"blog-{p.slug}")),
         "COVER_ALT": attr(p.cover_alt),
         "COVER_WIDTH": str(cover_w),
         "COVER_HEIGHT": str(cover_h),

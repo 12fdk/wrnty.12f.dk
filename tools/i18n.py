@@ -31,7 +31,7 @@ LANGS = {
         "prefix": "",                      # / and /blog/
         "posts_dir": "posts",
         "feed": "/feed.xml",
-        "store": "https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961",
+        "store": "https://apps.apple.com/app/id6747742961?ct=site-wrnty&mt=8",
         "badge": "/images/app-store-badge.svg",
         "llms_heading": "## Blog",
     },
