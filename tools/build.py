@@ -41,6 +41,9 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from i18n import (DEFAULT_LANG, HANDWRITTEN, LANGS, PAGE_ALTERNATES, STRINGS, S,
+                  check_tables, date_long)
+
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "posts"
 BLOG_DIR = ROOT / "blog"
@@ -105,7 +108,7 @@ REDIRECTS = {
 }
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
-          "August", "September", "October", "November", "December"]
+          "August", "September", "October", "November", "December"]   # RFC 822 only
 WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
 
@@ -415,10 +418,11 @@ REQUIRED = ["title", "description", "lede", "excerpt", "tag", "date", "summary",
 
 
 class Post:
-    def __init__(self, path: Path):
+    def __init__(self, path: Path, lang: str = DEFAULT_LANG):
         self.path = path
+        self.lang = lang
         self.slug = path.stem
-        where = f"posts/{path.name}"
+        where = str(path.relative_to(ROOT))
         self.where = where
         meta, body_md = parse_frontmatter(path.read_text(encoding="utf-8"), where)
         self.meta = meta
@@ -453,6 +457,12 @@ class Post:
         self.sources = [s for s in (meta.get("sources") or []) if isinstance(s, dict)]
         self.howto = [s for s in (meta.get("howto") or []) if isinstance(s, dict)]
         self.howto_name = str(meta.get("howtoName", "")).strip()
+        # A post in another language that is the same article as an English one.
+        # Only then do the two pages carry hreflang to each other.
+        self.translation_of = str(meta.get("translationOf", "")).strip()
+        if self.translation_of and lang == DEFAULT_LANG:
+            raise BuildError(f"{where}: translationOf is for non-English posts — it names "
+                             f"the English slug this post translates")
 
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", self.slug):
             raise BuildError(f"{where}: filename must be a lowercase-kebab slug")
@@ -534,12 +544,24 @@ class Post:
         return f"/images/blog/{self.slug}.webp"
 
     @property
+    def path_url(self) -> str:
+        return f"{LANGS[self.lang]['prefix']}/blog/{self.slug}/"
+
+    @property
     def url(self) -> str:
-        return f"{SITE}/blog/{self.slug}/"
+        return f"{SITE}{self.path_url}"
 
     @property
     def date_long(self) -> str:
-        return f"{self.date.day} {MONTHS[self.date.month - 1]} {self.date.year}"
+        return date_long(self.lang, self.date)
+
+    @property
+    def tag_label(self) -> str:
+        return attr(S(self.lang, f"tag_{self.tag}"))
+
+    @property
+    def min_read(self) -> str:
+        return S(self.lang, "min_read").format(n=self.reading_time)
 
     # One date format everywhere. Cards used to read "30 Jul 2026" while the
     # article above them read "30 July 2026", which looked like two sites.
@@ -554,12 +576,17 @@ class Post:
         return f"{wd}, {d.day:02d} {MONTHS[d.month - 1][:3]} {d.year} 08:00:00 +0000"
 
 
-def load_posts() -> list[Post]:
-    if not POSTS_DIR.is_dir():
-        raise BuildError("posts/ directory not found")
-    posts = [Post(p) for p in sorted(POSTS_DIR.glob("*.md"))]
+def load_posts(lang: str = DEFAULT_LANG) -> list[Post]:
+    """The live posts of one language, newest first. English lives in posts/*.md,
+    every other language in posts/<lang>/*.md."""
+    pdir = ROOT / LANGS[lang]["posts_dir"]
+    if not pdir.is_dir():
+        if lang == DEFAULT_LANG:
+            raise BuildError("posts/ directory not found")
+        return []
+    posts = [Post(p, lang) for p in sorted(pdir.glob("*.md"))]
     live = [p for p in posts if not p.draft]
-    if not live:
+    if not live and lang == DEFAULT_LANG:
         raise BuildError("no publishable posts found in posts/")
     seen: dict[str, str] = {}
     for p in live:
@@ -571,10 +598,36 @@ def load_posts() -> list[Post]:
     return live
 
 
-def validate_references(posts: list[Post]) -> list[str]:
+def load_all() -> dict[str, list[Post]]:
+    by_lang = {lang: load_posts(lang) for lang in LANGS}
+    # Covers live flat in images/blog/<slug>.*, so a slug must be unique across
+    # languages, not just within one.
+    owner: dict[str, str] = {}
+    for posts in by_lang.values():
+        for p in posts:
+            if p.slug in owner:
+                raise BuildError(f"{p.where}: slug {p.slug!r} is already used by {owner[p.slug]} "
+                                 f"— covers share images/blog/, so slugs are unique site-wide")
+            owner[p.slug] = p.where
+    en = {p.slug for p in by_lang[DEFAULT_LANG]}
+    for posts in by_lang.values():
+        for p in posts:
+            if p.translation_of and p.translation_of not in en:
+                raise BuildError(f"{p.where}: translationOf {p.translation_of!r} is not a "
+                                 f"published English post")
+    return by_lang
+
+
+POST_LINK = re.compile(r"((?:/[a-z]{2})?)/blog/([a-z0-9-]+)/")
+
+
+def validate_references(posts: list[Post], all_slugs: dict[str, set[str]] | None = None) -> list[str]:
     """Cross-post checks: images on disk, related slugs, internal links."""
     problems: list[str] = []
     slugs = {p.slug for p in posts}
+    if all_slugs is None:
+        all_slugs = {DEFAULT_LANG: slugs}
+    prefix_lang = {LANGS[l]["prefix"]: l for l in LANGS}
     for p in posts:
         for derived, why in ((p.card_image, "on-page hero and cards"),
                              (p.cover, "og:image and schema image")):
@@ -604,16 +657,20 @@ def validate_references(posts: list[Post]) -> list[str]:
                 problems.append(f"{p.where}: link href {href!r} is neither an absolute in-site "
                                 f"path (/…) nor a full URL — likely a typo; use /blog/<slug>/")
                 continue
-            m = re.fullmatch(r"/blog/([a-z0-9-]+)/", href)
-            if m and m.group(1) not in slugs:
-                problems.append(f"{p.where}: links to /blog/{m.group(1)}/ which does not exist")
-            elif not m and href != "/" and not (ROOT / href.lstrip("/").split("#")[0]).exists():
+            m = POST_LINK.fullmatch(href)
+            target_lang = prefix_lang.get(m.group(1)) if m else None
+            exists = bool(m) and target_lang is not None and m.group(2) in all_slugs.get(target_lang, set())
+            local = ROOT / href.lstrip("/").split("#")[0]
+            if m and not exists:
+                problems.append(f"{p.where}: links to {href} which does not exist")
+            elif not m and href != "/" and not local.exists():
                 problems.append(f"{p.where}: links to {href} which is not a file in this site")
-            if m and m.group(1) in slugs and m.group(1) != p.slug:
+            if exists and href != p.path_url:
                 internal_links += 1
         if len(posts) > 1 and internal_links < 1:
             problems.append(f"{p.where}: no inline link to another post in the body — link to at "
-                            f"least one related /blog/<slug>/ where it's genuinely relevant")
+                            f"least one related {LANGS[p.lang]['prefix']}/blog/<slug>/ where it's "
+                            f"genuinely relevant")
         # The soft nudge has to exist: at least one natural in-body mention of the
         # app, and no more than two (the template already adds the CTA).
         mentions = len(re.findall(r"wrnty", re.sub(r"<[^>]+>", "", p.body_html), re.I))
@@ -672,15 +729,15 @@ def card(p: Post, heading: str, extra_class: str = "", excerpt: str | None = Non
         f'width="{w}" height="{h}" loading="lazy" decoding="async">',
         '  </div>',
         '  <div class="post-card-body">',
-        f'    <p class="post-meta"><span class="tag">{p.tag}</span>'
+        f'    <p class="post-meta"><span class="tag">{p.tag_label}</span>'
         f'<time datetime="{p.date.isoformat()}">{p.date_short}</time>'
-        f'<span class="dot" aria-hidden="true"></span>{p.reading_time} min read</p>',
+        f'<span class="dot" aria-hidden="true"></span>{p.min_read}</p>',
         f'    <{heading} class="post-card-title">'
-        f'<a href="/blog/{p.slug}/">{attr(p.title)}</a></{heading}>',
+        f'<a href="{p.path_url}">{attr(p.title)}</a></{heading}>',
         f'    <p class="post-card-excerpt">{attr(excerpt if excerpt is not None else p.excerpt)}</p>',
     ]
     if more:
-        body.append('    <span class="post-card-more">Read it →</span>')
+        body.append(f'    <span class="post-card-more">{S(p.lang, "read_it")}</span>')
     body += ['  </div>', '</article>']
     return "\n".join(body)
 
@@ -689,7 +746,7 @@ def faq_html(p: Post) -> str:
     if not p.faq:
         return ""
     rows = ["", '        <section class="post-faq">',
-            '          <h2>Common questions</h2>']
+            f'          <h2>{S(p.lang, "common_questions")}</h2>']
     for entry in p.faq:
         rows.append('          <details class="post-faq-item">')
         rows.append(f'            <summary>{attr(entry["question"])}</summary>')
@@ -737,7 +794,7 @@ def sources_html(p: Post) -> str:
     if not p.sources:
         return ""
     rows = ["", '        <section class="post-sources">',
-            "          <h2>Where this comes from</h2>",
+            f"          <h2>{S(p.lang, 'sources')}</h2>",
             "          <ul>"]
     for s in p.sources:
         rows.append(f'            <li><a href="{attr(str(s["url"]))}" '
@@ -765,7 +822,65 @@ def howto_jsonld(p: Post) -> str:
             + indent(body, 2) + "\n  </script>\n")
 
 
-def render_post(p: Post, posts: list[Post], template: str) -> str:
+# --- languages -------------------------------------------------------------
+
+def hreflang_block(alts: dict[str, str]) -> str:
+    """<link rel=alternate> for each language a page exists in, plus x-default.
+    Empty unless the page really has a translation."""
+    if len(alts) < 2:
+        return ""
+    lines = [f'<link rel="alternate" hreflang="{LANGS[l]["html_lang"]}" href="{SITE}{u}">'
+             for l, u in alts.items()]
+    default = alts.get(DEFAULT_LANG, next(iter(alts.values())))
+    lines.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}{default}">')
+    return "".join(f"  {ln}\n" for ln in lines)
+
+
+def og_alt_block(lang: str, alts: dict[str, str]) -> str:
+    return "".join(f'  <meta property="og:locale:alternate" content="{LANGS[l]["og_locale"]}">\n'
+                   for l in alts if l != lang)
+
+
+def lang_switch(lang: str, alts: dict[str, str]) -> str:
+    """Footer links to the other languages: the same page where it exists, else
+    that language's home. Links only — nothing redirects by IP or Accept-Language."""
+    items = []
+    for l in LANGS:
+        href = alts.get(l) or f"{LANGS[l]['prefix']}/"
+        current = ' aria-current="true"' if l == lang else ""
+        items.append(f'<a href="{href}" hreflang="{LANGS[l]["html_lang"]}" '
+                     f'lang="{LANGS[l]["html_lang"]}"{current}>{LANGS[l]["name"]}</a>')
+    return (f'<nav class="lang-switch" aria-label="{S(lang, "lang_switch")}">'
+            + "".join(items) + "</nav>")
+
+
+def page_alternates(path: str) -> dict[str, str]:
+    for group in PAGE_ALTERNATES:
+        if path in group.values():
+            return dict(group)
+    return {}
+
+
+def post_alternates(p: Post, by_lang: dict[str, list[Post]]) -> dict[str, str]:
+    """Languages this post exists in: an English post and every post that names
+    it in `translationOf:`."""
+    en_slug = p.slug if p.lang == DEFAULT_LANG else p.translation_of
+    if not en_slug:
+        return {}
+    alts: dict[str, str] = {}
+    for lang, posts in by_lang.items():
+        for q in posts:
+            if (lang == DEFAULT_LANG and q.slug == en_slug) or \
+                    (lang != DEFAULT_LANG and q.translation_of == en_slug):
+                alts[lang] = q.path_url
+    return alts if len(alts) > 1 else {}
+
+
+def render_post(p: Post, posts: list[Post], template: str,
+                alts: dict[str, str] | None = None) -> str:
+    alts = alts or {}
+    lang = p.lang
+    L = LANGS[lang]
     related = [q for q in posts if q.slug in p.related]
     if not related:                                   # default: the newest others
         related = [q for q in posts if q.slug != p.slug][:2]
@@ -786,6 +901,20 @@ def render_post(p: Post, posts: list[Post], template: str) -> str:
         "DATE_MODIFIED": p.modified.isoformat(),
         "DATE_LONG": p.date_long,
         "TAG": p.tag,
+        "TAG_LABEL": p.tag_label,
+        "MIN_READ": p.min_read,
+        "LANG": L["html_lang"],
+        "OG_LOCALE": L["og_locale"],
+        "HREFLANG": hreflang_block(alts),
+        "OG_LOCALE_ALT": og_alt_block(lang, alts),
+        "HOME": f"{L['prefix']}/",
+        "BLOG_URL": f"{L['prefix']}/blog/",
+        "FEED": L["feed"],
+        "STORE_URL": attr(L["store"]),
+        "BADGE": L["badge"],
+        "LANG_SWITCH": lang_switch(lang, alts),
+        "JSON_CRUMB_HOME": json.dumps(S(lang, "crumb_home"), ensure_ascii=False),
+        "JSON_CRUMB_BLOG": json.dumps(S(lang, "crumb_blog"), ensure_ascii=False),
         "TITLE": attr(p.title),
         "LEDE": inline(p.lede),
         "READING_TIME": str(p.reading_time),
@@ -817,6 +946,8 @@ def render_post(p: Post, posts: list[Post], template: str) -> str:
             [{"@type": "CreativeWork", "name": s["title"], "url": s["url"]}
              for s in p.sources], indent=2, ensure_ascii=False), 6).lstrip(),
     }
+    for key, value in STRINGS[lang].items():
+        values["S_" + key.upper().replace("-", "_")] = value
     out = template
     for key, value in values.items():
         out = out.replace("{{" + key + "}}", value)
@@ -828,8 +959,11 @@ def render_post(p: Post, posts: list[Post], template: str) -> str:
 
 # --- marker-delimited regions ---------------------------------------------
 
-def replace_region(path: Path, name: str, new_body: str) -> str:
-    text = path.read_text(encoding="utf-8")
+def replace_region(path: Path, name: str, new_body: str, text: str | None = None) -> str:
+    """Swap the body between BLOG:<name>:START / END. Pass `text` to chain several
+    regions of one file in memory before it is written."""
+    if text is None:
+        text = path.read_text(encoding="utf-8")
     start, end = f"BLOG:{name}:START", f"BLOG:{name}:END"
     pattern = re.compile(
         rf"(^[^\n]*{re.escape(start)}[^\n]*\n)(.*?)(^[^\n]*{re.escape(end)}[^\n]*$)",
@@ -840,9 +974,10 @@ def replace_region(path: Path, name: str, new_body: str) -> str:
     return text[:m.start(2)] + new_body + text[m.end(2):]
 
 
-def replace_section(path: Path, heading: str, new_body: str) -> str:
+def replace_section(path: Path, heading: str, new_body: str, text: str | None = None) -> str:
     """Replace everything under a markdown heading, up to the next same-level one."""
-    text = path.read_text(encoding="utf-8")
+    if text is None:
+        text = path.read_text(encoding="utf-8")
     level = len(heading) - len(heading.lstrip("#"))
     pattern = re.compile(rf"(^{re.escape(heading)}[^\n]*\n)(.*?)(?=^#{{1,{level}}} |\Z)",
                          re.S | re.M)
@@ -867,7 +1002,8 @@ def write(path: Path, content: str, check: bool, changed: list[str]) -> None:
 
 # --- the derived files -----------------------------------------------------
 
-def build_feed(posts: list[Post]) -> str:
+def build_feed(posts: list[Post], lang: str = DEFAULT_LANG) -> str:
+    L = LANGS[lang]
     items = []
     for p in posts:
         items.append(f"""    <item>
@@ -881,11 +1017,11 @@ def build_feed(posts: list[Post]) -> str:
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>wrnty Blog</title>
-    <link>{SITE}/blog/</link>
-    <description>Practical advice on warranties, receipts and buying smart — from the team behind wrnty.</description>
-    <language>en</language>
-    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+    <title>{attr(S(lang, "blog_name"))}</title>
+    <link>{SITE}{L['prefix']}/blog/</link>
+    <description>{attr(S(lang, "feed_desc"))}</description>
+    <language>{L['html_lang']}</language>
+    <atom:link href="{SITE}{L['feed']}" rel="self" type="application/rss+xml"/>
     <lastBuildDate>{posts[0].rfc822}</lastBuildDate>
 
 {chr(10).join(items)}
@@ -908,43 +1044,60 @@ def build_sitemap_region(posts: list[Post]) -> str:
     return "".join(rows)
 
 
-def bump_hub_lastmod(text: str, posts: list[Post]) -> str:
-    """Set <lastmod> of / and /blog/ to the newest post: both list the posts, so they change with each one."""
+def bump_hub_lastmod(text: str, posts: list[Post], lang: str = DEFAULT_LANG) -> str:
+    """Set <lastmod> of a language's home and blog index to its newest post: both
+    list the posts, so they change with each one."""
     newest = max(p.modified for p in posts).isoformat()
-    for loc in (f"{SITE}/", f"{SITE}/blog/"):
+    prefix = LANGS[lang]["prefix"]
+    for loc in (f"{SITE}{prefix}/", f"{SITE}{prefix}/blog/"):
         text, n = re.subn(rf"(<loc>{re.escape(loc)}</loc>\s*<lastmod>)[^<]*", rf"\g<1>{newest}", text)
         if n != 1:
             raise BuildError(f"sitemap.xml: expected one <url> for {loc}, found {n}")
     return text
 
 
-LLMS_BLOG_INTRO = (
-    "\nPractical advice on warranties, receipts and buying smart, published at {SITE}/blog/ "
-    "(RSS: {SITE}/feed.xml).\n\n")
-LLMS_FULL_BLOG_INTRO = (
-    "\nThe wrnty blog publishes practical advice on tracking warranties, organising receipts "
-    "and buying smart at {SITE}/blog/ (RSS feed: {SITE}/feed.xml). Posts are tagged "
-    "`warranty-tips`, `organizing` or `buying-guides`.\n\n")
+LLMS_BLOG_INTRO = {
+    "en": ("\nPractical advice on warranties, receipts and buying smart, published at {BLOG} "
+           "(RSS: {FEED}).\n\n"),
+    "de": ("\nGerman-language guides, written for German consumer law (BGB), published at {BLOG} "
+           "(RSS: {FEED}). The German landing page is {HOME}.\n\n"),
+}
+LLMS_FULL_BLOG_INTRO = {
+    "en": ("\nThe wrnty blog publishes practical advice on tracking warranties, organising receipts "
+           "and buying smart at {BLOG} (RSS feed: {FEED}). Posts are tagged "
+           "`warranty-tips`, `organizing` or `buying-guides`.\n\n"),
+    "de": ("\nThe German section ({HOME}) publishes guides in German at {BLOG} (RSS feed: {FEED}). "
+           "They are written for German law — the Bürgerliches Gesetzbuch (BGB) — and cite "
+           "gesetze-im-internet.de and the Verbraucherzentrale; they are not translations of the "
+           "English posts.\n\n"),
+}
 
 
-def build_llms_region(posts: list[Post]) -> str:
+def _llms_vars(lang: str) -> dict[str, str]:
+    L = LANGS[lang]
+    return {"BLOG": f"{SITE}{L['prefix']}/blog/", "FEED": f"{SITE}{L['feed']}",
+            "HOME": f"{SITE}{L['prefix']}/", "SITE": SITE}
+
+
+def build_llms_region(posts: list[Post], lang: str = DEFAULT_LANG) -> str:
     rows = [f"- [{p.title}]({p.url}) — {p.tag}, {p.date.isoformat()}. "
             f"{p.summary.split('. ')[0].rstrip('.')}."
             for p in posts]
-    return LLMS_BLOG_INTRO.format(SITE=SITE) + "\n".join(rows) + "\n\n"
+    return LLMS_BLOG_INTRO[lang].format(**_llms_vars(lang)) + "\n".join(rows) + "\n\n"
 
 
-def build_llms_full_region(posts: list[Post]) -> str:
+def build_llms_full_region(posts: list[Post], lang: str = DEFAULT_LANG) -> str:
     rows = [f"### {p.title} ({p.date.isoformat()}, {p.tag})\n{p.url}\n{p.summary}\n"
             for p in posts]
-    return LLMS_FULL_BLOG_INTRO.format(SITE=SITE) + "\n".join(rows) + "\n"
+    return LLMS_FULL_BLOG_INTRO[lang].format(**_llms_vars(lang)) + "\n".join(rows) + "\n"
 
 
 def build_blog_index_region(posts: list[Post]) -> str:
     return "\n\n".join(indent(card(p, "h2", "fade-in", more=True), 10) for p in posts) + "\n"
 
 
-def build_blog_schema_region(posts: list[Post]) -> str:
+def build_blog_schema_region(posts: list[Post], lang: str = DEFAULT_LANG) -> str:
+    L = LANGS[lang]
     items = ",\n".join(
         f"""      {{
         "@type": "BlogPosting",
@@ -955,13 +1108,18 @@ def build_blog_schema_region(posts: list[Post]) -> str:
         "image": "{SITE}{p.cover}"
       }}""" for p in posts)
     sameas = indent(json.dumps(SAMEAS, indent=2, ensure_ascii=False), 6).lstrip()
+    # English output stays byte-identical to the pre-i18n build; other languages
+    # also state their language.
+    in_language = "" if lang == DEFAULT_LANG else f'\n    "inLanguage": "{L["html_lang"]}",'
+    home = json.dumps(S(lang, "crumb_home"), ensure_ascii=False)
+    blog = json.dumps(S(lang, "crumb_blog"), ensure_ascii=False)
     return f"""  <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "wrnty Blog",
-    "description": "Practical advice on warranties, receipts and buying smart.",
-    "url": "{SITE}/blog/",
+    "name": {json.dumps(S(lang, "blog_name"), ensure_ascii=False)},
+    "description": {json.dumps(S(lang, "blog_desc"), ensure_ascii=False)},
+    "url": "{SITE}{L['prefix']}/blog/",{in_language}
     "publisher": {{
       "@type": "Organization",
       "name": "{ORG['name']}",
@@ -980,8 +1138,8 @@ def build_blog_schema_region(posts: list[Post]) -> str:
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      {{"@type": "ListItem", "position": 1, "name": "Home", "item": "{SITE}/"}},
-      {{"@type": "ListItem", "position": 2, "name": "Blog", "item": "{SITE}/blog/"}}
+      {{"@type": "ListItem", "position": 1, "name": {home}, "item": "{SITE}{L['prefix']}/"}},
+      {{"@type": "ListItem", "position": 2, "name": {blog}, "item": "{SITE}{L['prefix']}/blog/"}}
     ]
   }}
   </script>
@@ -1020,6 +1178,30 @@ def build_teaser_region(posts: list[Post]) -> str:
                        for p in posts[:3]) + "\n"
 
 
+def site_path(rel: str) -> str:
+    """index.html -> /, blog/index.html -> /blog/, about.html -> /about.html"""
+    if rel == "index.html":
+        return "/"
+    if rel.endswith("/index.html"):
+        return "/" + rel[:-len("index.html")]
+    return "/" + rel
+
+
+def handwritten_regions(rel: str, lang: str, text: str) -> str:
+    """The language switcher every hand-written page carries, and hreflang on the
+    ones that exist in more than one language."""
+    path = ROOT / rel
+    alts = page_alternates(site_path(rel))
+    text = replace_region(path, "LANGS", f"        {lang_switch(lang, alts)}\n", text)
+    if alts:
+        text = replace_region(path, "HREFLANG", hreflang_block(alts) + og_alt_block(lang, alts),
+                              text)
+    elif "BLOG:HREFLANG:START" in text:
+        raise BuildError(f"{rel}: has BLOG:HREFLANG markers but no entry in "
+                         f"tools/i18n.py PAGE_ALTERNATES")
+    return text
+
+
 # --- main ------------------------------------------------------------------
 
 def main() -> int:
@@ -1029,13 +1211,23 @@ def main() -> int:
                     help="validate and report what would change; write nothing")
     args = ap.parse_args()
 
+    table_problems = check_tables()
+    if table_problems:
+        for p in table_problems:
+            print(f"ERROR  {p}", file=sys.stderr)
+        return 1
+
     try:
-        posts = load_posts()
+        by_lang = load_all()
     except BuildError as e:
         print(f"ERROR  {e}", file=sys.stderr)
         return 1
+    posts = by_lang[DEFAULT_LANG]
+    all_slugs = {lang: {p.slug for p in ps} for lang, ps in by_lang.items()}
 
-    problems = validate_references(posts)
+    problems = []
+    for lang, ps in by_lang.items():
+        problems += validate_references(ps, all_slugs)
     if problems:
         for p in problems:
             print(f"ERROR  {p}", file=sys.stderr)
@@ -1043,36 +1235,55 @@ def main() -> int:
 
     template = TEMPLATE.read_text(encoding="utf-8")
     changed: list[str] = []
+    # Hand-written files are rewritten region by region in memory, then written once.
+    pending: dict[str, str] = {}
+
+    def text_of(rel: str) -> str:
+        if rel not in pending:
+            path = ROOT / rel
+            if not path.exists():
+                raise BuildError(f"{rel} does not exist")
+            pending[rel] = path.read_text(encoding="utf-8")
+        return pending[rel]
+
+    def region(rel: str, name: str, body: str) -> None:
+        pending[rel] = replace_region(ROOT / rel, name, body, text_of(rel))
+
+    def section(rel: str, heading: str, body: str) -> None:
+        pending[rel] = replace_section(ROOT / rel, heading, body, text_of(rel))
+
     try:
-        for p in posts:
-            write(BLOG_DIR / p.slug / "index.html", render_post(p, posts, template),
-                  args.check, changed)
-        write(ROOT / "feed.xml", build_feed(posts), args.check, changed)
-        write(BLOG_DIR / "index.html",
-              replace_region(BLOG_DIR / "index.html", "CARDS", build_blog_index_region(posts)),
-              args.check, changed)
-        write(BLOG_DIR / "index.html",
-              replace_region(BLOG_DIR / "index.html", "SCHEMA", build_blog_schema_region(posts)),
-              args.check, changed)
-        write(ROOT / "index.html",
-              replace_region(ROOT / "index.html", "TEASER", build_teaser_region(posts)),
-              args.check, changed)
-        write(ROOT / "sitemap.xml",
-              bump_hub_lastmod(replace_region(ROOT / "sitemap.xml", "URLS",
-                                              build_sitemap_region(posts)), posts),
-              args.check, changed)
-        write(ROOT / "llms.txt",
-              replace_section(ROOT / "llms.txt", "## Blog", build_llms_region(posts)),
-              args.check, changed)
-        write(ROOT / "llms-full.txt",
-              replace_section(ROOT / "llms-full.txt", "## Blog", build_llms_full_region(posts)),
-              args.check, changed)
-        # The hand-written pages are not generated, but they reference the
-        # same assets and so need the same stamp.
-        for rel in ("about.html", "contact.html", "privacy-policy.html", "404.html"):
-            page = ROOT / rel
-            if page.exists():
-                write(page, page.read_text(encoding="utf-8"), args.check, changed)
+        sitemap = "sitemap.xml"
+        region(sitemap, "URLS", build_sitemap_region(
+            [p for lang in LANGS for p in by_lang[lang]]))
+        for lang, lposts in by_lang.items():
+            L = LANGS[lang]
+            prefix = L["prefix"].lstrip("/")
+            blog_dir = ROOT / prefix / "blog" if prefix else BLOG_DIR
+            home_rel = f"{prefix}/index.html" if prefix else "index.html"
+            blog_rel = f"{prefix}/blog/index.html" if prefix else "blog/index.html"
+            if not lposts:
+                continue
+            for p in lposts:
+                write(blog_dir / p.slug / "index.html",
+                      render_post(p, lposts, template, post_alternates(p, by_lang)),
+                      args.check, changed)
+            write(ROOT / L["feed"].lstrip("/"), build_feed(lposts, lang), args.check, changed)
+            region(blog_rel, "CARDS", build_blog_index_region(lposts))
+            region(blog_rel, "SCHEMA", build_blog_schema_region(lposts, lang))
+            region(home_rel, "TEASER", build_teaser_region(lposts))
+            pending[sitemap] = bump_hub_lastmod(text_of(sitemap), lposts, lang)
+            section("llms.txt", L["llms_heading"], build_llms_region(lposts, lang))
+            section("llms-full.txt", L["llms_heading"], build_llms_full_region(lposts, lang))
+        for rel, lang in HANDWRITTEN.items():
+            if (ROOT / rel).exists():
+                pending[rel] = handwritten_regions(rel, lang, text_of(rel))
+            else:
+                raise BuildError(f"{rel} is listed in tools/i18n.py HANDWRITTEN but does not exist")
+        # Every hand-written page references the hashed assets, so all of them
+        # are written (write() stamps them), changed regions or not.
+        for rel, text in pending.items():
+            write(ROOT / rel, text, args.check, changed)
     except BuildError as e:
         print(f"ERROR  {e}", file=sys.stderr)
         return 1
@@ -1103,13 +1314,30 @@ def main() -> int:
                 shutil.rmtree(BLOG_DIR / slug)
             print(f"  {'would remove' if args.check else 'removed'}  blog/{slug}/ "
                   f"— no posts/{slug}.md (add it to REDIRECTS to keep the URL alive)")
+    # The same for the other languages' blog folders (no redirect stubs there yet).
+    for lang, L in LANGS.items():
+        if lang == DEFAULT_LANG:
+            continue
+        ldir = ROOT / L["prefix"].lstrip("/") / "blog"
+        if not ldir.is_dir():
+            continue
+        live = {p.slug for p in by_lang[lang]}
+        for d in sorted(x for x in ldir.iterdir() if x.is_dir() and x.name not in live):
+            rel = str(d.relative_to(ROOT))
+            changed.append(f"{rel}/ (removed)")
+            if not args.check:
+                shutil.rmtree(d)
+            print(f"  {'would remove' if args.check else 'removed'}  {rel}/ "
+                  f"— no {L['posts_dir']}/{d.name}.md")
 
     verb = "would change" if args.check else "wrote"
     changed = list(dict.fromkeys(changed))
     if changed:
         for rel in changed:
             print(f"  {verb}  {rel}")
-    print(f"BUILD OK — {len(posts)} post(s), {len(changed)} file(s) {verb}"
+    counts = ", ".join(f"{lang} {len(ps)}" for lang, ps in by_lang.items())
+    print(f"BUILD OK — {sum(len(ps) for ps in by_lang.values())} post(s) ({counts}), "
+          f"{len(changed)} file(s) {verb}"
           + (" (check only)" if args.check else ""))
     return 0
 

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>wrnty Ratgeber</title>
+    <link>https://wrnty.12f.dk/de/blog/</link>
+    <description>Ratgeber zu Gewährleistung, Garantie und Kassenbons nach deutschem Recht — vom Team hinter wrnty.</description>
+    <language>de</language>
+    <atom:link href="https://wrnty.12f.dk/de/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>Kassenbon verloren — was nun? Ihre Rechte ohne Beleg</title>
+      <link>https://wrnty.12f.dk/de/blog/kassenbon-verloren/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/de/blog/kassenbon-verloren/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>warranty-tips</category>
+      <description>Kassenbon weg oder verblasst? Für die Gewährleistung zählt jeder Kaufnachweis, etwa der Kontoauszug. Was bei Garantie und Umtausch gilt — nach deutschem Recht.</description>
+    </item>
+    <item>
+      <title>Gewährleistung oder Garantie — was gilt wann?</title>
+      <link>https://wrnty.12f.dk/de/blog/gewaehrleistung-oder-garantie/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/de/blog/gewaehrleistung-oder-garantie/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>warranty-tips</category>
+      <description>Gewährleistung und Garantie sind nicht dasselbe. Wer haftet, wie lange, wer muss was beweisen — nach BGB erklärt, mit der neuen Verlängerung bei Reparatur.</description>
+    </item>
+
+  </channel>
+</rss>
