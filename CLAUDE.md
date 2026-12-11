@@ -18,7 +18,13 @@ App repo: `12fdk/wrnty` (separate repo — this is the marketing site only).
 - `css/style.css` — the whole design system (CSS custom properties, light + dark)
 - `js/main.js` — scroll reveals, sticky-header state, mobile nav
 - `images/` — app icon, favicons, OG image, App Store badge, `screenshots/<locale>/`, `blog/<slug>.png`
-- `tools/build.py` — renders the blog and every file that lists posts
+- `tools/build.py` — renders the blog and every file that lists posts, for every language
+- `tools/i18n.py` — the one table of languages (URL prefix, locale, store link, badge) and UI strings
+- `tools/templates/post.html` — the post page; UI text comes from `{{S_*}}` placeholders (i18n.py)
+- `de/index.html`, `de/blog/index.html` — the German landing page and blog index (hand-written,
+  with generated regions); `posts/de/<slug>.md` → `de/blog/<slug>/`, `de/feed.xml`
+- `images/screenshots/de-DE/` — German screenshots (cut from the live de-DE App Store set; the
+  app repo keeps only the strings), `images/app-store-badge-de.svg` — Apple's German badge
 - `tools/make-cover.py` — branded gradient cover card (Pillow); the ComfyUI-down fallback
 - `tools/optimise-images.py` — PNG → WebP + og.jpg for `images/blog/` (Pillow)
 - `tools/reddit-topics.py` — what people are asking about warranties/receipts, ranked
@@ -91,6 +97,24 @@ Authorship: posts are drafted by the weekly job and reviewed before publishing, 
 schema names the Organization (12F ApS) as `author` and a Person (Robert Jensen) as
 `editor`. `ORG`, `EDITOR`, `CONTACT_EMAIL` and `SAMEAS` are constants at the top of
 `build.py`. `about.html` states the arrangement openly — keep the two in step.
+
+## Languages (`/de/` and later others)
+
+English lives at the root and its URLs never change; every other language is a subfolder
+(`/de/`), not a subdomain. `tools/i18n.py` holds the languages and all UI strings (nav,
+footer, labels, dates); its docstring lists the steps to add a language. `build.py`:
+
+- reads `posts/<slug>.md` (English) and `posts/<lang>/<slug>.md`, and renders per language
+  the posts, blog index, homepage teaser, feed, sitemap rows and `## <Language>` llms section;
+- writes the footer language switcher into every page (`BLOG:LANGS` region in hand-written
+  pages) — links only, no redirect by IP or Accept-Language;
+- writes `hreflang` + `x-default` + `og:locale:alternate` only where a page really exists in
+  another language: the hand-written pairs in `PAGE_ALTERNATES` (`BLOG:HREFLANG` region) and
+  posts that set `translationOf: <english-slug>`. German posts written for German law are not
+  translations and carry none.
+
+The German pages are written for Germany (BGB, Verbraucherzentrale, Sie-form), not translated
+from the English ones. `prompt.md` §7b is how the weekly job writes in another language.
 
 ## The weekly post writes itself
 
