@@ -141,6 +141,19 @@ prompt.md and follow it", so **change the strategy by editing `prompt.md` here, 
 git** — never by editing the job. Sister setups run the same pattern for
 snapdeck.12f.dk, home-stories.12f.dk, event-stories.12f.dk and meugrana.12f.dk.
 
+**The job is defined in the spark repo**, not in Hermes' UI:
+`rhjensen79/spark` › `modes/hermes/cron/jobs/wrnty-blog-post.md` (schedule,
+`enabled:`), rendered from the shared `modes/hermes/cron/templates/blog-post.md`,
+run in the `blogger` profile. **It has been paused since 2026-11-04**
+(rhjensen79/spark#201, because Google had indexed 0 of 21 sitemap URLs), so no post
+lands until the owner sets `enabled: true` there (and updates
+`test_unindexed_blog_jobs_stay_paused`), runs `make deploy` and
+`spark-hermes cron-sync --only wrnty-blog-post`. The spark's blog publish watchdog
+skips paused jobs, so the pause raises no alarm there; this repo's
+`.github/workflows/blog-stall.yml` does instead: every Friday it opens or comments on
+an issue titled "Blog stall: no new post in posts/" when no English post has been
+added to `posts/` for 10 days (#25).
+
 Topics come from live reader demand rather than invention:
 
 ```bash
