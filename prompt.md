@@ -33,23 +33,31 @@ if the app did not exist. Write for all of these, not just one stereotype:
 - Small households or sole traders who want a simple record of what they own
 
 **The app, factually (never claim more than this):**
-wrnty is an **iPhone and iPad app that keeps your product warranties and receipts
-in one place.** For each item you record what it is, the brand, the merchant, the
+wrnty is an **iPhone app that keeps your product warranties and receipts in one
+place.** For each item you record what it is, the brand, the merchant, the
 price, the purchase and expiry dates, the serial number and notes, and you attach
 photos of the receipt or documents (PDFs too). It reminds you before a warranty
 expires, shows what's expiring in Home- and Lock-Screen widgets, and lets you
 export a claim-ready PDF. It has Spotlight search, categories, a running total of
-the value you have under warranty, dark mode and VoiceOver, and is available in 28
-languages.
+the value you have under warranty, dark mode and VoiceOver, and is available in 46
+languages (the count Apple lists for the live version, checked 2026-12-11; the
+App Store listing itself has more storefront localisations, so never quote that
+number as the app's languages).
 
 It is **private by design**: no account, nothing uploaded to us, data stored on
 your device and synced only through your own iCloud if you turn it on. **Free to
-track up to 2 items**; a **one-time Premium purchase (not a subscription)** unlocks
-unlimited items, expiry alerts, iCloud sync, PDF export and share & print.
+track up to 2 items**, and expiry reminders are free for every item; a **one-time
+Premium purchase (not a subscription)** unlocks unlimited items, choosing when each
+reminder arrives, iCloud sync, PDF export and share & print. Never call reminders
+a Premium feature.
 
-It requires **iOS 17 or later, on iPhone or iPad** — say so if you mention
-requirements. Made by 12F ApS in Denmark. App Store:
-`https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961`
+It requires **iOS 17 or later, on iPhone** — say so if you mention requirements.
+There is no iPad version (an iPad can only run it as an iPhone app), so never
+say "iPhone and iPad". Made by 12F ApS in Denmark. App Store:
+`https://apps.apple.com/app/id6747742961?ct=blog-<slug>&mt=8`. Every App Store
+link carries a `ct=` campaign token (max 40 chars) so downloads can be traced to
+the page: `blog-<slug>` in a post (the build adds the CTA links itself and
+rejects an untagged one in the body).
 
 Do **not** invent features. There is **no Android app, no web app, no desktop app,
 no account, no automatic reading of a receipt's text, no barcode or product-database
@@ -274,8 +282,10 @@ number, so:
   Avoid `£`/`$`/`€` figures stated as if universal — say "a cheap item" or "an
   expensive one", or make clear a figure is only illustrative. (This pairs with the
   consumer-law rule above: the audience is international.)
-- Do not misrepresent what wrnty does (see §0). In particular: expiry **alerts,
-  iCloud sync and PDF export are Premium**; the free tier tracks up to two items;
+- Do not misrepresent what wrnty does (see §0). In particular: expiry
+  **reminders are free**; choosing when each reminder arrives, **iCloud sync and
+  PDF export are Premium**; the free tier tracks up to two items; it is an
+  **iPhone** app (never "iPhone and iPad");
   the app does **not** read or auto-fill a receipt's contents. Write about the
   *habit* of recording a purchase; do not imply the app captures it automatically.
 
@@ -570,8 +580,9 @@ one is a mistake this blog is specially prone to, and the build catches none of 
    one-year manufacturer warranty").
 4. **No universal currency figures.** No `£`/`$`/`€` amount that reads as everyone's
    price; figures are labelled illustrative or written around.
-5. **Premium is labelled, and the app does not read receipts.** Any mention of expiry
-   alerts, iCloud sync or PDF export says they are Premium; the free tier is two
+5. **Premium is labelled, and the app does not read receipts.** Any mention of
+   iCloud sync, PDF export or choosing when a reminder arrives says they are
+   Premium; expiry reminders themselves are free; the free tier is two
    items; nothing implies wrnty reads or auto-fills a receipt. Brand is lowercase
    `wrnty` everywhere, including at the start of a sentence.
 6. **Sources are vetted.** Every `sources:` URL is in the §3 table
@@ -582,6 +593,48 @@ one is a mistake this blog is specially prone to, and the build catches none of 
    exact syntax from §6 (the build does not catch a bracketed path). Each alt text
    describes what is actually in the photo, not the prompt, and never a screen's
    contents.
+
+---
+
+## 7b. Writing in another language (German: `posts/de/`)
+
+The site has a German section at `/de/` (landing page, `/de/blog/`, `/de/feed.xml`).
+Languages are configured in `tools/i18n.py`; English stays the default.
+
+**When.** A normal run writes **English**. Write German only when the run is
+explicitly asked to (the job prompt or an issue says *German* / `lang=de`). The
+owner turns on a regular German cadence by editing this paragraph.
+
+**How it differs from an English post:**
+
+- **File:** `posts/de/<slug>.md`, slug in lowercase ASCII German
+  (`kassenbon-verloren`, ue/ae/oe/ss for umlauts). Slugs must be unique across *all*
+  languages, because covers share `images/blog/`. The URL becomes `/de/blog/<slug>/`.
+- **Written for Germany, not translated.** Never translate an English post. The
+  English posts are written for an international reader; a German post is written
+  for German law and German shopping (Kassenbon, Händler, Verbraucherzentrale). Do
+  not port US-specific posts (AppleCare US terms, US state law). Only if a German
+  post genuinely is the same article as an English one, set
+  `translationOf: <english-slug>` — that alone adds hreflang between the two.
+- **Law.** Cite the statute by paragraph (§ 438 BGB …) and link the paragraph's page
+  on `https://www.gesetze-im-internet.de/` in `sources:`, plus the Verbraucherzentrale
+  where it explains the point. Fetch every source and read the paragraph before you
+  rely on it — the BGB changes (e.g. the 12-month extension after a repair, § 475e
+  Abs. 5, applies only to contracts from 31 July 2026, Art. 229 § 72 EGBGB). Say that
+  the post describes German law; Austria and Switzerland differ. Not legal advice.
+- **Language.** Native German, formal **Sie** throughout (never *du*), German
+  typography: „…“ quotes, en dash with spaces ( – ), dates as *11. Dezember 2026*,
+  euro amounts as *300 Euro* and only as clearly illustrative examples.
+- **Links.** Sibling links point at `/de/blog/<slug>/`; linking an English post is
+  allowed but does not replace a German sibling link when one exists.
+- **Frontmatter** is the same schema (§5), in German, except `summary:`, which stays
+  English (it feeds `llms.txt`). `tag:` uses the same three keys; the page shows a
+  German label for them. The `answer:` word count is the same 40–70.
+- **Facts about the app** are the same as §0 — check `llms-full.txt` for the current
+  list rather than translating feature names yourself.
+- **Build** is unchanged: `tools/build.py` renders the German post, `/de/blog/`, the
+  `/de/` teaser, `de/feed.xml`, the sitemap and the `## Deutsch` sections of the llms
+  files. Stage `posts/de/ de/` in addition to the usual paths.
 
 ---
 

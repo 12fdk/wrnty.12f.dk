@@ -114,6 +114,6 @@ If you want the full escalation walkthrough — the claim letter, the RMA, the p
 
 None of this needs the product to be special. It needs three things: the fault described, the purchase recorded, and the date remembered. The fault describes itself. The purchase and the date — that is the part that silently fails, because the moment you bought the thing you stopped thinking about it.
 
-The fix is a two-minute habit at the point of purchase: record what you bought, from whom, for how much, and when, and note the warranty expiry. A note in your phone, a labelled folder, a spreadsheet — any of them work. If you would rather have the expiry date nag you before it lapses, wrnty does exactly that for warranties and receipts on iPhone and iPad — it is one way to do it, and a note in your camera roll works just as well if that is your thing.
+The fix is a two-minute habit at the point of purchase: record what you bought, from whom, for how much, and when, and note the warranty expiry. A note in your phone, a labelled folder, a spreadsheet — any of them work. If you would rather have the expiry date nag you before it lapses, wrnty does exactly that for warranties and receipts on iPhone — it is one way to do it, and a note in your camera roll works just as well if that is your thing.
 
 The law gives you more than the warranty card does, in most places. The only reason it does you no good is usually that by the time something breaks, the date is already a mystery.

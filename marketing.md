@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (NO-OP: first open row Dec 21 #1; pruned Dec 14 #5 (published); fixed plan_prune Postiz date-range query)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (site PR: `/go/?src=` hop, `ct=` App Store tokens and bio links in §9; app languages 28 → 46 in §2/§9; §2 facts: iPhone-only, expiry reminders free (#40))
 
 ## 1. What this is & how it's updated
 
@@ -41,12 +41,13 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
   running total of the value under warranty, dark mode and VoiceOver.
   (Source: `llms-full.txt` "Features", read 2026-10-15; the live file and the repo
   copy are identical.)
-- Platforms: iPhone and iPad, iOS 17 or later. App in 28 languages; site in
+- Platforms: iPhone, iOS 17 or later (no iPad version; an iPad runs it only as an iPhone app). App in 46 languages; site in
   English. Made by 12F ApS, Denmark. (Homepage + `llms-full.txt` "Key Facts".)
 - Price model: free to download; **free tracks up to 2 warranty items**.
   **Premium is a one-time in-app purchase** — "No subscription, ever." — that
-  removes the item limit and adds expiry alerts, iCloud sync, PDF export, and
-  share & print. The site does not print a price ("the current price is shown in
+  removes the item limit and adds choosing when each expiry reminder arrives,
+  iCloud sync, PDF export, and share & print. Expiry reminders themselves are
+  free on every item. The site does not print a price ("the current price is shown in
   the App Store"), so **posts never quote a price**. (Homepage "Pricing" + FAQ.)
 - Privacy: no account, no sign-up; data stays on the device and syncs only
   through the user's own iCloud if they turn it on; no ads, no tracking, no data
@@ -589,12 +590,29 @@ Append-only. Newest at bottom. Never edit or delete rows.
   wrnty has IG + FB accounts connected to the marketing platform (and set the
   handle in the app record). Until then `publish-social` can fail and posts come
   back as `failed`.
-- **No `/go/?src=` hop on wrnty.12f.dk** (owner: *Robert*) — `/go/` answers 404,
-  so social visits show up only as referrers and a store tap cannot be tied to a
-  platform. Add the hop the sister sites use (Event Stories'
-  `docs/social-source-links.md`), then set the bio links.
-- **Bio link** (owner: *Robert*) — the bio points to `https://wrnty.12f.dk/` for
-  now; change it to the tracked `/go` link once the hop exists.
+- **`/go/?src=` hop** (added 2026-12-11, wrnty.12f.dk#28) — `go/index.html`, the
+  same pattern as Event Stories' `docs/social-source-links.md`. It is `noindex`,
+  fires the Umami event `social-landing` {`src`, `to`} and then goes **straight to
+  the App Store**, tagged `ct=social-<src>` (#1), so App Store Connect's Campaign
+  column shows downloads per platform. `&to=/blog/<slug>/` lands on a site page
+  instead (same-origin paths only, `?src=` kept). `src` is lowercase
+  `a-z0-9_-`, max 40 chars; anything else is recorded as `none` / `ct=social`.
+  Always use the trailing-slash form `/go/?` (no extra 301). Once this ships, the
+  "no `/go` hop" notes in §2 and §7 are out of date: read `social-landing` by
+  `src` in Umami and the Campaign column in App Store Connect.
+- **Bio links** (owner: *Robert*: set them in the profiles) — the bio still
+  points to `https://wrnty.12f.dk/`. Change it to:
+  - Instagram: `https://wrnty.12f.dk/go/?src=instagram`
+  - Facebook: `https://wrnty.12f.dk/go/?src=facebook`
+  - TikTok / Threads / X, if used: `…/go/?src=tiktok`, `?src=threads`, `?src=x`
+  - A link to one post (e.g. a story): `https://wrnty.12f.dk/go/?src=instagram-story&to=/blog/<slug>/`
+- **Campaign tokens** (`ct=`, wrnty.12f.dk#1) — every App Store link carries one:
+  `site-wrnty` (site pages), `blog-<slug>` (posts, cut to 40), `llms-wrnty`
+  (`llms.txt`, `llms-full.txt`), `social-<src>` (the `/go/` hop). An inline App
+  Store link in a caption should use `https://apps.apple.com/app/id6747742961?ct=social-<platform>&mt=8`.
+  If the Campaign column is still empty two days after the first tagged
+  download, add Apple's provider token as `&pt=<provider>` (App Store Connect →
+  App Analytics → Acquisition → Campaigns).
 - **Real app footage** (owner: *Robert*) — none in `12fdk/motion`. The app repo
   has a preview-video pipeline (`fastlane/previews/`, `make videos-all`; the
   `.mp4` files are git-ignored). Render the en-US walkthrough and copy it to
@@ -619,7 +637,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 - **Stories decision** (owner: *Robert*) — the app record wants daily stories
   (polls, quick tips); the pipeline is feed-only today.
 - **Audience markets** (owner: *Robert*) — the app record's audience is US
-  (income in $), while the site is international (28 app languages, built in
+  (income in $), while the site is international (46 app languages, built in
   Denmark). The plan mixes US deal days (Black Friday, Presidents' Day) with
   global and UK ones (Singles' Day, Boxing Day). Check the IG/FB audience by
   country after the first month and swap rows if needed.

@@ -2,30 +2,30 @@
 
 > Track every warranty and receipt, get reminded before they expire, and export a claim-ready PDF — one-time purchase, no subscription.
 
-wrnty is an iOS app for iPhone and iPad that keeps your product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. Your data stays on your device and syncs only through your own iCloud — there is no account and nothing is uploaded to the developer.
+wrnty is an iPhone app that keeps your product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. Your data stays on your device and syncs only through your own iCloud — there is no account and nothing is uploaded to the developer.
 
 ## Key Facts
 
-- Platform: iOS (iPhone and iPad, iOS 17+)
-- Pricing: Free to track up to 2 warranties; Premium is a one-time in-app purchase (no subscription) for unlimited items, expiry alerts, iCloud sync and PDF export
+- Platform: iPhone, iOS 17+ (no native iPad version; an iPad can run it as an iPhone app)
+- Pricing: Free to track up to 2 warranties, with expiry reminders; Premium is a one-time in-app purchase (no subscription) for unlimited items, choosing when each reminder arrives, iCloud sync and PDF export
 - Privacy: no account required; data stored on-device and in the user's own iCloud; no ads, no tracking, no data selling; optional anonymous analytics that can be turned off; GDPR compliant
 - Developer: 12F ApS, Denmark (https://12f.dk/)
 - Contact: wrnty@12f.dk
 - Editorial: posts are drafted by an automated process following a public brief and reviewed by Robert Jensen (12F ApS) before publishing; each post cites its primary sources
 - Website: https://wrnty.12f.dk/
-- App Store: https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961
+- App Store: https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8
 
 ## Features
 
 - Track warranties with product name, brand, merchant, price, purchase and expiry dates, serial number and notes
 - Store receipts and documents as photos and PDFs
-- Expiry reminders delivered to the Home and Lock Screen (Premium)
+- Expiry reminders delivered to the Home and Lock Screen (free; Premium lets you choose when each one arrives)
 - Home and Lock Screen widgets showing what's expiring next
 - Export warranties to PDF for insurance and warranty claims (Premium)
-- iCloud sync across iPhone and iPad (Premium)
+- iCloud sync across your devices (Premium)
 - Spotlight search to jump straight to a product from iOS search
 - Organise by category, brand and purchase date; running total of covered value
-- Dark mode, VoiceOver accessibility, and available in 28 languages
+- Dark mode, VoiceOver accessibility, and available in 46 languages
 
 ## Blog
 
@@ -51,11 +51,19 @@ Practical advice on warranties, receipts and buying smart, published at https://
 - [How to make a warranty claim (and what to do when it's refused)](https://wrnty.12f.dk/blog/how-to-make-a-warranty-claim/) — warranty-tips, 2026-07-30. A warranty only pays out if you know how to use it.
 - [How long is the warranty on common things — a plain reference](https://wrnty.12f.dk/blog/how-long-is-the-warranty-on-common-things/) — warranty-tips, 2026-07-30. Most products carry a standard one-year manufacturer warranty, but some categories vary widely — large appliances often two to five years, tyres are covered by tread-wear programs, and mattresses carry anything from two to twenty depending on the brand.
 
+## Deutsch
+
+German-language guides, written for German consumer law (BGB), published at https://wrnty.12f.dk/de/blog/ (RSS: https://wrnty.12f.dk/de/feed.xml). The German landing page is https://wrnty.12f.dk/de/.
+
+- [Kassenbon verloren – was nun? Ihre Rechte ohne Beleg](https://wrnty.12f.dk/de/blog/kassenbon-verloren/) — warranty-tips, 2026-12-11. A German-language guide to claiming without the till receipt under German law: a statutory Gewährleistung claim needs proof of the purchase but no particular form of it (bank statement, card statement, order confirmation, witnesses), a manufacturer's Garantie follows its own terms, and an exchange without a defect is goodwill.
+- [Gewährleistung oder Garantie – was gilt wann?](https://wrnty.12f.dk/de/blog/gewaehrleistung-oder-garantie/) — warranty-tips, 2026-12-11. A German-language explainer of the difference between statutory Gewährleistung (the seller's statutory liability for defects) and a voluntary Garantie (§ 443 BGB): the two-year limitation period from delivery, the one-year presumption that a defect existed at delivery (§ 477), the one-off 12-month extension after a repair for contracts from 31 July 2026 (§ 475e), what a guarantee statement must contain (§ 479), and when to go to the retailer rather than the manufacturer.
+
 ## Links
 
 - [Home](https://wrnty.12f.dk/)
+- [German home page (Deutsch)](https://wrnty.12f.dk/de/)
 - [About — who builds wrnty and how these posts are written](https://wrnty.12f.dk/about.html)
 - [Contact](https://wrnty.12f.dk/contact.html)
 - [Privacy Policy](https://wrnty.12f.dk/privacy-policy.html)
-- [App Store](https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961)
+- [App Store](https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8)
 - [Developer — 12F ApS](https://12f.dk/)
