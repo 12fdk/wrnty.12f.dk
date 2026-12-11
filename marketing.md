@@ -413,24 +413,25 @@ month); carousels 46, reels 35.
 
 ## 7. 7-day review procedure
 
-1. Every run, select posts with `status=published` published 7–13 days ago and
-   not yet in §8 (Appwrite `marketing`, app `wrnty`).
-2. For each post, read the metrics `collect-metrics` wrote into the post doc:
-   reach, likes, comments, saves, shares (IG and FB). Note the doc's
-   last-collected time.
+1. Every run, step 4 of the social job (`social_metrics.py report --app wrnty
+   --mark`) lists the posts whose 7-day Postiz results are not in §8 yet.
+   Judge each once, the night it appears.
+2. For each post, use the Postiz numbers the report gives (lifetime totals at
+   7 days): IG views/reach/likes/comments/saves/shares/reposts, FB
+   plays/reactions, and the post's reach vs the app's median.
 3. Read Umami (site `fbcd006e-5e3c-456b-ad83-5a495a84c308`) for the 7 days after
    publish: pageviews with an `instagram` / `facebook` referrer and the
    `appstore-click` events. Weekly context:
    `python3 /opt/data/scripts/social_funnel_report.py --app wrnty`.
    Funnel context only — not tied to a single post (there is no `/go` hop, §2).
-4. Compute **reach = IG reach + FB reach** and
-   **eng = likes + comments + saves + shares** (summed across both platforms).
+4. Use the report's **reach = IG reach + FB plays/views** and
+   **eng = likes + comments + saves + shares + reposts + reactions** (both platforms).
 5. Verdict:
    - **PASS**: reach ≥ 5, or saves ≥ 1, or shares ≥ 1.
    - **FAIL**: reach ≤ 1 and eng = 0.
    - **HOLD**: anything else.
-   - **NO-DATA**: metrics missing, or last-collected time > 24h old. Rerun next
-     run; do not judge the post.
+   - **NO-DATA**: the report shows no data for the post (missing in Postiz).
+     Do not judge the post.
 6. Actions:
    - PASS: keep the format + series; add one more post of that series (new
      product, new scene) to §6 within 2 weeks.
@@ -449,8 +450,11 @@ month); carousels 46, reels 35.
 8. Append one row per post to §8, using this template:
 
    ```
-   | YYYY-MM-DD | <post id> "<hook>" (<format>, <series>) | IG r/l/c/s/sh · FB r/l/c/s/sh · Umami 7d ig/fb referrers, appstore-click | PASS/HOLD/FAIL/NO-DATA | <change made, or "none"> |
+   | YYYY-MM-DD | <post id> "<hook>" (<format>, <series>) | reach/eng/saves/shares, x median · IG reach · FB plays · Umami 7d ig/fb referrers, appstore-click | PASS/HOLD/FAIL/NO-DATA | <change made, or "none"> |
    ```
+
+   Once a week Claude writes a dated "What works" block at the top of §8
+   (`<!-- what-works: DATE -->`); never edit or remove it by hand.
 
 ## 8. Learnings log
 
