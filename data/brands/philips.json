@@ -1,0 +1,190 @@
+{
+  "slug": "philips",
+  "name": "Philips",
+  "checked": "2026-12-11",
+  "intro": "This page covers Philips's US warranty policy for sound and vision products (TVs, monitors, audio and similar), household products, automotive and massagers. The general term is 12 months, with longer terms for some categories such as 48 months for monitors. Philips says the warranty is provided by its brand licence partner, and some product lines such as kitchen, vacuum and care products follow a separate policy.",
+  "products": "TVs, monitors, audio, communication, water care, smart security, automotive lighting, personal massagers",
+  "sources": {
+    "us-policy": {
+      "title": "Philips Warranty for Sound and Vision, Household Products, Automotive, Massagers (US)",
+      "publisher": "Philips",
+      "url": "https://www.usa.philips.com/c-f/XC000023739/philips-warranty-for-sound-and-vision-household-products-automotive-massagers",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Sound and vision, household, automotive (general)",
+      "length": "12 months",
+      "region": "US",
+      "note": "Applies unless an exception below applies.",
+      "source": "us-policy",
+      "evidence": "The general warranty period for the product categories mentioned in the heading is 12 months"
+    },
+    {
+      "product": "Monitors",
+      "length": "48 months (advance replacement)",
+      "region": "US",
+      "note": "",
+      "source": "us-policy",
+      "evidence": "Monitors 48 months advance replacement"
+    },
+    {
+      "product": "Refurbished monitors",
+      "length": "90 days (repair)",
+      "region": "US",
+      "note": "",
+      "source": "us-policy",
+      "evidence": "Refurbished monitors 90 days repair"
+    },
+    {
+      "product": "Water purification and filtration devices",
+      "length": "24 months",
+      "region": "US",
+      "note": "Excludes replacement filters.",
+      "source": "us-policy",
+      "evidence": "Water purification and filtration devices (excluding replacement filters) 24 months"
+    },
+    {
+      "product": "Water dispensers and beverage makers",
+      "length": "24 months",
+      "region": "US",
+      "note": "Excludes replacement CO2 cylinders.",
+      "source": "us-policy",
+      "evidence": "Water dispensers and beverage makers (excluding replacement CO2 cylinders) 24 months"
+    },
+    {
+      "product": "Smart security",
+      "length": "24 months",
+      "region": "US",
+      "note": "",
+      "source": "us-policy",
+      "evidence": "Smart security 24 months"
+    },
+    {
+      "product": "Personal massagers",
+      "length": "24 months",
+      "region": "US",
+      "note": "",
+      "source": "us-policy",
+      "evidence": "Personal massagers 24 months"
+    }
+  ],
+  "covered": [
+    {
+      "text": "Defective products are repaired or replaced free of charge within the warranty period.",
+      "source": "us-policy",
+      "evidence": "Products that have defects will be repaired or replaced free of charge within the warranty period."
+    },
+    {
+      "text": "If repair is impossible or disproportionately expensive, Philips replaces the product with a new or refurbished similar one, or may give a full or partial refund.",
+      "source": "us-policy",
+      "evidence": "your product will be replaced by a new or refurbished similar product, or a full or partial refund may be provided."
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Normal wear and tear, improper use, and network problems.",
+      "source": "us-policy",
+      "evidence": "the defect is caused by normal wear and tear; the defect results from improper use; the product does not function due to network problems;"
+    },
+    {
+      "text": "Defects caused by abnormal voltage, fire, transportation or water, unless the user manual says the product is designed to withstand them.",
+      "source": "us-policy",
+      "evidence": "the defect is caused by abnormal voltage, fire, transportation, or water, unless the user manual expressly states that the product is designed to withstand these conditions;"
+    },
+    {
+      "text": "Repairs or modifications by unskilled people or with non-conforming parts.",
+      "source": "us-policy",
+      "evidence": "repairs or product modifications have been performed by unskilled service organizations or persons, or using incompatible or non-conforming parts;"
+    },
+    {
+      "text": "Products where the proof of purchase, model number, serial number or production date code has been tampered with.",
+      "source": "us-policy",
+      "evidence": "the proof of purchase, model number, serial number, or production date code on the product has been tampered with."
+    },
+    {
+      "text": "Liability for indirect damages is excluded.",
+      "source": "us-policy",
+      "evidence": "Liability for indirect damages is excluded."
+    }
+  ],
+  "registration": [
+    {
+      "text": "The page does not say you must register the product for the warranty to apply. It only links to a MyPhilips product registration page.",
+      "source": "us-policy",
+      "evidence": "MyPhilips - register your product"
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "The warranty starts on the purchase date shown on your proof of purchase. With no proof, and where the production date is shown or can be worked out from the serial number, it starts three months after production.",
+      "source": "us-policy",
+      "evidence": "If no proof of purchase is available and the production date is shown or can be determined using the serial number, the warranty starts three months after the production date."
+    },
+    {
+      "text": "When you contact support you may need the proof of purchase plus the model and serial numbers.",
+      "source": "us-policy",
+      "evidence": "you may need to share the proof of purchase as well as the product’s model number and serial number."
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "Read the user manual and check the support section of Philips's website first.",
+      "source": "us-policy",
+      "evidence": "please first read the user manual and consult the support section of our website."
+    },
+    {
+      "text": "Contact Customer Support using the contact options on the website, with your proof of purchase, model number and serial number ready.",
+      "source": "us-policy",
+      "evidence": "To claim your warranty, contact Customer Support using the contact options on the website."
+    },
+    {
+      "text": "Back up any data stored on the product before sending it for repair.",
+      "source": "us-policy",
+      "evidence": "make sure to back up any user data stored in the product to prevent possible loss of data."
+    }
+  ],
+  "contact": [
+    {
+      "label": "Philips Support (US)",
+      "url": "https://www.usa.philips.com/c-f/XC000023739/philips-warranty-for-sound-and-vision-household-products-automotive-massagers",
+      "source": "us-policy",
+      "evidence": "contact Customer Support using the contact options on the website."
+    }
+  ],
+  "regional": [
+    {
+      "region": "Country of purchase",
+      "text": "The warranty applies only to products bought by consumers in the country the site covers, and service is only available there. Your statutory consumer rights are unaffected.",
+      "source": "us-policy",
+      "evidence": "This warranty applies only to products purchased by consumers in the country covered by this website."
+    },
+    {
+      "region": "All",
+      "text": "The warranty is provided by a Philips brand licence partner, and terms in the product documentation win over this online policy.",
+      "source": "us-policy",
+      "evidence": "Warranty terms in the product documentation shall prevail over this online warranty policy."
+    }
+  ],
+  "extras": [
+    {
+      "text": "After a repair or replacement the warranty period continues from the date of purchase rather than restarting.",
+      "source": "us-policy",
+      "evidence": "After a repair or replacement, the warranty period will continue from the date of purchase."
+    },
+    {
+      "text": "Kitchen, coffee, vacuum cleaners, irons, steamers, air care, garden care, pet series, voice recorders and hearing solutions follow a separate warranty policy not covered here.",
+      "source": "us-policy",
+      "evidence": "A separate warranty policy applies to the following products: Kitchen, Coffee, Vacuum Cleaners, Irons, Steamers, Air Care, Garden Care, Pet Series ; Voice Recorders ; Hearing Solutions ."
+    }
+  ],
+  "related": [
+    "how-long-is-the-warranty-on-common-things",
+    "how-to-make-a-warranty-claim",
+    "warranty-gotchas-fine-print"
+  ],
+  "rights": [
+    "us"
+  ]
+}

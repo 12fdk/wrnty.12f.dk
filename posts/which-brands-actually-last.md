@@ -134,7 +134,7 @@ These rights are separate from the brand's warranty and they differ by country. 
 
 All of this only helps if, when something does fail, you can find the purchase date, the serial number, the receipt and the manual. The free version of this is a labelled folder, a spreadsheet, or a photo of the receipt and the rating plate in your camera roll. Write down the purchase date, the expiry date, the serial number and where the manual is kept, at purchase, when it takes two minutes, not when the thing has died and the box is gone.
 
-A dedicated tracker such as wrnty, an iPhone and iPad app, keeps the item, the purchase and expiry dates, the serial number and a photo of the receipt together in one place, and can remind you before a warranty ends. Reminders are a Premium feature, and the free tier tracks up to two items. It is one honest way to keep the evidence, alongside the manual way above.
+A dedicated tracker such as wrnty, an iPhone app, keeps the item, the purchase and expiry dates, the serial number and a photo of the receipt together in one place, and can remind you before a warranty ends. Reminders are free, and the free tier tracks up to two items. It is one honest way to keep the evidence, alongside the manual way above.
 
 ## A short checklist before you buy
 

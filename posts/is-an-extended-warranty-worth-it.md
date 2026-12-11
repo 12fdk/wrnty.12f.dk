@@ -123,7 +123,7 @@ A year or three after you buy a product, the offer can arrive again — by phone
 
 A plan you cannot find is a plan you cannot use. The claim-ready kit is short: the **receipt** for the product and, if separate, for the plan; the **contract** with its start and end dates and exclusions; the **serial number** from the product's label; and a note of **who stands behind the cover** and how to reach them.
 
-A photo of the contract in your camera roll, a labelled folder, a note with the end date — any of these works. [How to organise receipts so you can actually find them](/blog/how-to-organise-receipts/) covers the general system. wrnty is one app that does the same job for warranties specifically: you record the product, the price and the plan's end date, and attach a photo of the contract — and on its Premium tier, a one-time purchase rather than a subscription, it can remind you before the cover expires. It is an iPhone and iPad app, free for two items, with your data on your device.
+A photo of the contract in your camera roll, a labelled folder, a note with the end date — any of these works. [How to organise receipts so you can actually find them](/blog/how-to-organise-receipts/) covers the general system. wrnty is one app that does the same job for warranties specifically: you record the product, the price and the plan's end date, and attach a photo of the contract, and it reminds you before the cover expires. It is an iPhone app, free for two items (more with a one-time Premium purchase rather than a subscription), with your data on your device.
 
 When the day comes, the same kit is what makes a claim go smoothly or stall — [how to make a warranty claim](/blog/how-to-make-a-warranty-claim/) has the step-by-step.
 

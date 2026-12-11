@@ -2,7 +2,7 @@
 
 > Track every warranty and receipt, get reminded before they expire, and export a claim-ready PDF — one-time purchase, no subscription.
 
-wrnty is an iOS app for iPhone and iPad that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
+wrnty is an iPhone app that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
 
 ## Why it exists
 
@@ -10,23 +10,23 @@ Most people lose money not because a product fails, but because it fails just af
 
 ## Key Facts
 
-- Platform: iOS (iPhone and iPad, iOS 17 or later)
-- Pricing model: free to track up to 2 warranties; Premium is a one-time in-app purchase (no subscription) that removes the item limit and adds expiry alerts, iCloud sync and PDF export
+- Platform: iPhone, iOS 17 or later (no native iPad version; an iPad can run it as an iPhone app)
+- Pricing model: free to track up to 2 warranties, with expiry reminders for every item; Premium is a one-time in-app purchase (no subscription) that removes the item limit, lets you choose when each reminder arrives, and adds iCloud sync and PDF export
 - Privacy: no account required; data stored on-device and in the user's own iCloud; no ads, no tracking, no data selling; optional anonymous analytics that can be turned off; GDPR compliant
-- Languages: available in 28 languages
+- Languages: the app is available in 46 languages (Chinese counted once; it ships in Simplified, Traditional and Hong Kong variants)
 - Developer: 12F ApS, Denmark (https://12f.dk/)
 - Contact: wrnty@12f.dk
 - Website: https://wrnty.12f.dk/
-- App Store: https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961
+- App Store: https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8
 
 ## Features
 
 - Track warranties with product name, brand, merchant, price, purchase and expiry dates, serial number and notes
 - Attach receipts and documents as photos and PDFs
-- Expiry reminders delivered to the Home and Lock Screen (Premium)
+- Expiry reminders delivered to the Home and Lock Screen (free; Premium lets you choose when each one arrives)
 - Home and Lock Screen widgets showing what's expiring next
 - Export warranties to PDF for insurance and warranty claims (Premium)
-- iCloud sync across iPhone and iPad, plus share & print (Premium)
+- iCloud sync across your devices, plus share & print (Premium)
 - Spotlight search to jump straight to a product from iOS search
 - Organise by category, brand and purchase date; a running total of the value you have under warranty
 - Dark mode and full VoiceOver accessibility
@@ -40,6 +40,22 @@ Most people lose money not because a product fails, but because it fails just af
 ## Blog
 
 The wrnty blog publishes practical advice on tracking warranties, organising receipts and buying smart at https://wrnty.12f.dk/blog/ (RSS feed: https://wrnty.12f.dk/feed.xml). Posts are tagged `warranty-tips`, `organizing` or `buying-guides`.
+
+### wrnty vs Warranty Keeper: cloud account or on-device tracker? (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/
+A side-by-side comparison of two iPhone warranty trackers, wrnty and Warranty Keeper, built only from each app's App Store listing as checked on 11 December 2026: pricing model, account requirement, where data is stored, privacy labels, reminders, export and platforms. It says where each one is the better choice.
+
+### wrnty vs Warranly: two private, pay-once warranty apps compared (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranly/
+Compares two on-device iPhone warranty trackers, wrnty and Warranly, using only each app's App Store listing as checked on 11 December 2026. Covers price model, free tier, fields, attachments, reminders, widgets, export formats, sync, privacy labels, languages and iPad support, and says where each is the better pick.
+
+### Gift receipts and holiday returns: store policy vs your legal rights (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/blog/gift-receipts-and-holiday-return-windows/
+Lists the 2026 holiday return deadlines published by Amazon (US and UK), Apple (US), Best Buy, Target, John Lewis and Argos, as checked on 11 December 2026, explains how gift receipts work at those retailers, and separates voluntary store return policies from statutory rights: the UK Consumer Rights Act and Consumer Contracts Regulations, the EU 14-day right of withdrawal, and FTC guidance in the US.
+
+### Apple Notes or a warranty app? Tracking warranties for free (2026-12-11, organizing)
+https://wrnty.12f.dk/blog/apple-notes-vs-warranty-app/
+Explains how to track product warranties for free on an iPhone with Apple Notes, the Files app and Reminders: a note template, scanning receipts into notes, folder and file naming, and early reminders before expiry. Compares this do-it-yourself setup with a dedicated warranty app and says when each is the better fit.
 
 ### Is an extended warranty worth it? Five checks before you pay (2026-10-29, buying-guides)
 https://wrnty.12f.dk/blog/is-an-extended-warranty-worth-it/
@@ -109,13 +125,49 @@ Free browser tools at https://wrnty.12f.dk/tools/. No sign-up; nothing typed int
 - Warranty claim letter generator — https://wrnty.12f.dk/tools/claim-letter/ — writes a firm, polite letter asking for repair, replacement or refund: to the manufacturer under its own warranty terms (no statute cited), to an EU seller under Directive (EU) 2019/771 Articles 10–16, or to a UK retailer under Consumer Rights Act 2015 sections 9 and 19–24. Asks for repair or replacement before a refund where the law requires it.
 - Printable warranty log — https://wrnty.12f.dk/tools/warranty-log/ — a landscape print sheet with columns for item, model/serial, seller, purchase or delivery date, price, warranty length, warranty end date, where the receipt is kept, and claim notes.
 
+## Guides
+
+Reference pages built from primary sources: each brand page summarises the maker's own warranty terms by region, and each country page summarises the statutory rights, with the source and check date beside every fact.
+
+Brand warranties (https://wrnty.12f.dk/warranty/):
+- [Apple warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/apple/) — regions: US; checked 2026-12-11. Apple's standard hardware warranty in the US is a one-year limited warranty from the date of original retail purchase. It covers defects in materials and workmanship under normal use, not accidents, liquid damage or normal wear. Warranty service is by carry-in, mail-in or do-it-yourself parts, and Apple says the warranty sits alongside your legal rights.
+- [Bosch warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/bosch/) — regions: US / Canada; checked 2026-12-11. This covers Bosch home appliances sold in the United States and Canada by BSH Home Appliances. Most appliances carry a 1 year parts and labor warranty, with longer parts-only cover on some parts, and you claim by calling Bosch Customer Service. Terms elsewhere (UK, EU) are different and are not covered here.
+- [LG warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/lg/) — regions: UK; checked 2026-12-11. LG's UK warranty page gives 12 months on TVs, 24 months on washers, dryers, fridge freezers and monitors, and 36 months on projectors, with some longer parts-only cover on specific components. The warranty is valid only with the original invoice or receipt and a readable serial number. Routine maintenance, wear and tear, misuse and transport costs are not covered.
+- [Nintendo warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/nintendo/) — regions: US and Canada, UK, EEA (excluding Spain and Portugal), Switzerland; checked 2026-12-11. Nintendo's warranty on Switch consoles differs sharply by region: 12 months in the United States and Canada, and 24 months in the UK, the European Economic Area (except Spain and Portugal) and Switzerland. Both cover defects in materials and workmanship, not accidents, unauthorized repairs or commercial use. In the UK and EEA you must report the defect within the term and send the console in with proof of purchase.
+- [Philips warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/philips/) — regions: US; checked 2026-12-11. This page covers Philips's US warranty policy for sound and vision products (TVs, monitors, audio and similar), household products, automotive and massagers. The general term is 12 months, with longer terms for some categories such as 48 months for monitors. Philips says the warranty is provided by its brand licence partner, and some product lines such as kitchen, vacuum and care products follow a separate policy.
+- [Samsung warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/samsung/) — regions: UK, US; checked 2026-12-11. Samsung's UK warranty page lists 24 months for smartphones, tablets, Galaxy Watch, refrigerators and washing machines, and 12 months for Galaxy Buds, TVs and microwaves. The warranty covers defects in materials and workmanship and asks for the original proof of purchase. In the US, Samsung's support page tells you to register the product to start a warranty repair.
+- [Sonos warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/sonos/) — regions: US, UK, Ireland; checked 2026-12-11. Sonos gives a limited warranty against defects in materials and workmanship. The term is one year in the US and two years in the UK and Ireland, counted from the original purchase. Sonos decides whether to repair, replace or refund, and the US terms say the warranty only applies if you bought from Sonos or an authorised seller (with a carve-out for consumer products).
+- [Weber warranty: how long it lasts and how to claim](https://wrnty.12f.dk/warranty/weber/) — regions: Not specified, US; checked 2026-12-11. Weber's limited warranty is written per grill and lists a different number of years for each part, so the length depends on your model. It covers defects in material and workmanship, not normal wear, and the remedy is repair or replacement of the part. It is for the original purchaser, and you claim by contacting Weber Customer Service.
+
+Consumer rights by country (https://wrnty.12f.dk/rights/):
+- [Your warranty rights in the EU: the 2-year legal guarantee](https://wrnty.12f.dk/rights/eu/) — checked 2026-12-11. In every EU country the seller, not the maker, must put right goods that were faulty when you got them, for at least two years from delivery. If the fault shows up in the first year it is presumed to have been there from the start. You can choose repair or replacement, free of charge; a refund or price cut comes after that fails. Countries may give you more.
+- [Your warranty rights in the UK: the Consumer Rights Act](https://wrnty.12f.dk/rights/uk/) — checked 2026-12-11. In the UK your rights are against the shop, under the Consumer Rights Act 2015. Goods must be of satisfactory quality, fit for purpose and as described. Within 30 days you can reject a faulty item for a refund; after that the shop gets one go at repair or replacement. Faults in the first six months are presumed present at delivery unless the shop proves otherwise.
+- [Your warranty rights in Germany: Gewährleistung vs Garantie](https://wrnty.12f.dk/rights/germany/) — checked 2026-12-11. In Germany your claim for a faulty item is against the seller, under the Gewährleistung in the civil code (BGB). Claims run for two years from delivery. A fault that appears within one year is presumed to have been there at delivery. You first ask for Nacherfüllung, repair or a new item at your choice, at the seller's cost. A maker's Garantie is a separate, voluntary extra.
+- [Your warranty rights in Denmark: reklamationsret explained](https://wrnty.12f.dk/rights/denmark/) — checked 2026-12-11. In Denmark you have two years of reklamationsret: you must tell the seller about a defect within two years of getting the item, and within a reasonable time of noticing it (two months is always in time). Defects that appear within one year are presumed present at delivery. You choose repair or replacement, free of charge, before a price cut or refund.
+- [Your warranty rights in the US: Magnuson-Moss and state law](https://wrnty.12f.dk/rights/us/) — checked 2026-12-11. The US has no federal minimum warranty: a seller does not have to give one. If a company does give a written warranty, the Magnuson-Moss Warranty Act says it must be labelled full or limited and it cannot then disclaim the implied warranties that state law gives you. How long those implied warranties last, and whether as-is sales are allowed, varies by state.
+
+## Deutsch
+
+The German section (https://wrnty.12f.dk/de/) publishes guides in German at https://wrnty.12f.dk/de/blog/ (RSS feed: https://wrnty.12f.dk/de/feed.xml). They are written for German law — the Bürgerliches Gesetzbuch (BGB) — and cite gesetze-im-internet.de and the Verbraucherzentrale; they are not translations of the English posts.
+
+### Kassenbon verloren – was nun? Ihre Rechte ohne Beleg (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/de/blog/kassenbon-verloren/
+A German-language guide to claiming without the till receipt under German law: a statutory Gewährleistung claim needs proof of the purchase but no particular form of it (bank statement, card statement, order confirmation, witnesses), a manufacturer's Garantie follows its own terms, and an exchange without a defect is goodwill. It covers the receipt-issuing duty in § 146a AO, why the one-year presumption in § 477 BGB makes the date matter, and how to stop thermal receipts fading away.
+
+### Gewährleistung oder Garantie – was gilt wann? (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/de/blog/gewaehrleistung-oder-garantie/
+A German-language explainer of the difference between statutory Gewährleistung (the seller's statutory liability for defects) and a voluntary Garantie (§ 443 BGB): the two-year limitation period from delivery, the one-year presumption that a defect existed at delivery (§ 477), the one-off 12-month extension after a repair for contracts from 31 July 2026 (§ 475e), what a guarantee statement must contain (§ 479), and when to go to the retailer rather than the manufacturer.
+
 ## Links
 
 - [Home](https://wrnty.12f.dk/)
 - [Blog](https://wrnty.12f.dk/blog/)
 - [RSS feed](https://wrnty.12f.dk/feed.xml)
+- [German home page (Deutsch)](https://wrnty.12f.dk/de/)
+- [German guides (Ratgeber)](https://wrnty.12f.dk/de/blog/)
+- [German RSS feed](https://wrnty.12f.dk/de/feed.xml)
 - [About — who builds wrnty and how these posts are written](https://wrnty.12f.dk/about.html)
 - [Contact](https://wrnty.12f.dk/contact.html)
 - [Privacy Policy](https://wrnty.12f.dk/privacy-policy.html)
-- [App Store](https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961)
+- [App Store](https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8)
 - [Developer — 12F ApS](https://12f.dk/)

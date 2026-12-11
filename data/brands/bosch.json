@@ -1,0 +1,209 @@
+{
+  "slug": "bosch",
+  "name": "Bosch",
+  "checked": "2026-12-11",
+  "intro": "This covers Bosch home appliances sold in the United States and Canada by BSH Home Appliances. Most appliances carry a 1 year parts and labor warranty, with longer parts-only cover on some parts, and you claim by calling Bosch Customer Service. Terms elsewhere (UK, EU) are different and are not covered here.",
+  "products": "dishwashers, refrigerators, wall ovens, cooktops, ranges, ventilation, coffee machines and vacuum cleaners",
+  "sources": {
+    "us-page": {
+      "title": "Warranty Information (Bosch Home Appliances US)",
+      "publisher": "Bosch Home Appliances (BSH)",
+      "url": "https://www.bosch-home.com/us/owner-support/warranty-information",
+      "checked": "2026-12-11"
+    },
+    "us-terms": {
+      "title": "Statement of Limited Product Warranty, effective January 1, 2023",
+      "publisher": "Bosch Home Appliances (BSH)",
+      "url": "https://media3.bosch-home.com/Documents/21052545_Bosch%20Warranty_EN-Fr-SP.pdf",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Dishwashers",
+      "length": "1 year parts and labor; electronics and racks parts only in years 2 to 5",
+      "region": "US / Canada",
+      "note": "Rust-through on inner tub liner and stainless steel door is covered for parts only, for life.",
+      "source": "us-page",
+      "evidence": "Limited warranty, entire appliance, parts and labor (1 year)"
+    },
+    {
+      "product": "Refrigerators",
+      "length": "1 year parts and labor",
+      "region": "US / Canada",
+      "note": "Built-in models add parts-only cover: entire appliance in year 2, electronics in years 3 to 5.",
+      "source": "us-page",
+      "evidence": "Built-In Refrigerators Additional Warranty: Limited warranty, entire appliance; parts only (2nd year)"
+    },
+    {
+      "product": "Built-in wall ovens",
+      "length": "1 year parts and labor",
+      "region": "US / Canada",
+      "note": "",
+      "source": "us-page",
+      "evidence": "Limited warranty, entire appliance, parts and labor (1 year)"
+    },
+    {
+      "product": "Cooktops, rangetops, ranges, ventilation",
+      "length": "1 year parts and labor",
+      "region": "US / Canada",
+      "note": "Each is listed separately on the page with the same 1 year term.",
+      "source": "us-page",
+      "evidence": "Limited warranty, entire appliance, parts and labor (1 year)"
+    },
+    {
+      "product": "Built-in coffee machines",
+      "length": "1 year parts and labor",
+      "region": "US / Canada",
+      "note": "",
+      "source": "us-page",
+      "evidence": "Limited warranty, entire appliance, parts and labor (1 year)"
+    },
+    {
+      "product": "Countertop coffee machines",
+      "length": "2 years or 7000 cups, whichever comes first",
+      "region": "US / Canada",
+      "note": "",
+      "source": "us-page",
+      "evidence": "Limited warranty, entire appliance, parts and labor for period of 2 years from the date of the original delivery or 7000 cups, whichever comes first"
+    },
+    {
+      "product": "Vacuum cleaners",
+      "length": "2 years or 300 hours of operation, whichever comes first",
+      "region": "US / Canada",
+      "note": "Motor has 10 years, parts only, if you register the appliance.",
+      "source": "us-page",
+      "evidence": "entire appliance, parts and labor for period of 2 years from the date of the original delivery or 300 hours of operation, whichever comes first"
+    },
+    {
+      "product": "Cosmetic defects (scratches, chips, dents)",
+      "length": "30 days",
+      "region": "US / Canada",
+      "note": "From delivery or closing date for new construction.",
+      "source": "us-terms",
+      "evidence": "for a period of thirty (30) days from the date of delivery or closing date for new construction"
+    }
+  ],
+  "covered": [
+    {
+      "text": "Defects in materials and workmanship for 365 days from the date of original delivery. The clock does not pause or extend.",
+      "source": "us-terms",
+      "evidence": "free from defects in materials and workmanship for a period of three hundred and sixty-five (365) days from the date of the original delivery"
+    },
+    {
+      "text": "Bosch or an authorized service provider repairs the product without charge; if reasonable repair attempts fail, Bosch replaces it.",
+      "source": "us-terms",
+      "evidence": "Bosch or one of its authorized service providers will repair your Product without charge to you"
+    },
+    {
+      "text": "The warranty applies to the original purchaser and to each later owner during the warranty term, if the product is for ordinary home use.",
+      "source": "us-terms",
+      "evidence": "apply to the original purchaser of the product warranted herein and to each succeeding owner of the product purchased for ordinary home use"
+    },
+    {
+      "text": "Using a repair shop that is not affiliated with Bosch, or third-party parts, does not by itself void the warranty, although Bosch recommends authorized providers.",
+      "source": "us-terms",
+      "evidence": "taking your product to be serviced by a repair shop that is not affiliated with or an authorized dealer of Bosch will not void this warranty"
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Products not bought new at retail from an authorized dealer or Bosch (display, as-is or returned models), products used commercially, or products not kept in the US or Canada.",
+      "source": "us-terms",
+      "evidence": "New at retail from a BSH authorized dealer or directly from BSH (not a display, \"as is\", or previously returned model)"
+    },
+    {
+      "text": "Misuse, negligence, improper installation, failure to maintain, tampering or unauthorized service.",
+      "source": "us-terms",
+      "evidence": "misuse, abuse, accidents, neglect, improper operation, failure to maintain, improper or negligent installation, tampering"
+    },
+    {
+      "text": "Ordinary wear and tear, and damage from outside causes such as floods, fire, lightning or power surges.",
+      "source": "us-terms",
+      "evidence": "Ordinary wear and tear, spills of food, liquid, grease accumulations"
+    },
+    {
+      "text": "Service visits to correct installation, to show you how to use the product, or where nothing is wrong with it.",
+      "source": "us-terms",
+      "evidence": "Service calls to correct the installation of your Product, to instruct you how to use your Product"
+    },
+    {
+      "text": "Damage to surrounding property such as cabinetry and floors, and products whose serial numbers have been altered or removed.",
+      "source": "us-terms",
+      "evidence": "Products, on which the serial numbers have been altered, defaced, or removed"
+    },
+    {
+      "text": "Once the warranty has expired, Bosch has no obligation to repair or replace.",
+      "source": "us-terms",
+      "evidence": "Bosch is under no obligation, at law or otherwise, to provide you with any concessions, including repairs, prorates, or Product replacement, once this warranty has expired."
+    }
+  ],
+  "registration": [
+    {
+      "text": "Registration is not needed for warranty coverage, but Bosch recommends it so it can reach you about a safety notice or recall. Registering is required for the extended 10 year vacuum motor cover.",
+      "source": "us-terms",
+      "evidence": "while not necessary to effectuate warranty coverage, it is the best way for Bosch to notify you in the unlikely event of a safety notice or product recall"
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "Keep your invoice or delivery documents, and note the model number, production number and delivery date from the rating plate.",
+      "source": "us-terms",
+      "evidence": "Keep your invoice and/or delivery documents for warranty validation."
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "Find the model number and production number on the rating plate and have your invoice or delivery documents ready.",
+      "source": "us-terms",
+      "evidence": "copy the information below from the rating plate. Keep your invoice and/or delivery documents for warranty validation."
+    },
+    {
+      "text": "Call Bosch Customer Service to schedule a repair.",
+      "source": "us-terms",
+      "evidence": "you should contact Bosch Customer Service at 1-800-944-2904 to schedule a repair."
+    },
+    {
+      "text": "Let Bosch or one of its authorized service providers do the repair during normal business hours.",
+      "source": "us-terms",
+      "evidence": "using a Bosch authorized service provider during normal business hours"
+    }
+  ],
+  "contact": [
+    {
+      "label": "Large appliances such as dishwashers: 1-800-944-2904",
+      "url": "https://www.bosch-home.com/us/owner-support/warranty-information",
+      "source": "us-page",
+      "evidence": "LARGE APPLIANCES (SUCH AS DISHWASHERS) 1-800-944-2904"
+    },
+    {
+      "label": "Countertop espresso machines and cordless vacuums: 1-800-701-5231",
+      "url": "https://www.bosch-home.com/us/owner-support/warranty-information",
+      "source": "us-page",
+      "evidence": "COUNTERTOP ESPRESSO MACHINES & CORDLESS VACUUMS 1-800-701-5231"
+    }
+  ],
+  "regional": [
+    {
+      "region": "US / Canada only",
+      "text": "This warranty applies only to products bought and kept in the United States or Canada. Check your own country's Bosch page if you live elsewhere.",
+      "source": "us-terms",
+      "evidence": "Within the United States or Canada, and has at all times remained within the country of original purchase."
+    }
+  ],
+  "extras": [
+    {
+      "text": "Bosch offers a paid Appliance Service Plan that covers the period after the initial warranty expires; registering gets you an offer letter by mail.",
+      "source": "us-page",
+      "evidence": "the Bosch Appliance Service Plan, which provides coverage after the initial product warranty expires"
+    }
+  ],
+  "related": [
+    "how-long-is-the-warranty-on-common-things",
+    "warranty-gotchas-fine-print",
+    "repair-it-or-replace-it"
+  ],
+  "rights": [
+    "us"
+  ]
+}

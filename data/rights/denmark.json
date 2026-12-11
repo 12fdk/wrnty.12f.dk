@@ -1,0 +1,216 @@
+{
+  "slug": "denmark",
+  "name": "Denmark",
+  "label": "Denmark",
+  "title": "Your warranty rights in Denmark: reklamationsret explained",
+  "metaTitle": "Warranty rights in Denmark: reklamationsret | wrnty",
+  "description": "Danish consumer rights when something breaks: 2 years of reklamationsret against the seller, the 1-year presumption, repair or replacement, where to complain.",
+  "checked": "2026-12-11",
+  "scope": "The Danish Sale of Goods Act (købeloven) for consumer purchases (forbrugerkøb) from a business. These rules cannot be waived to your disadvantage.",
+  "answer": "In Denmark you have two years of reklamationsret: you must tell the seller about a defect within two years of getting the item, and within a reasonable time of noticing it (two months is always in time). Defects that appear within one year are presumed present at delivery. You choose repair or replacement, free of charge, before a price cut or refund.",
+  "sources": {
+    "kob": {
+      "title": "Købeloven (LBK nr. 1853 af 24/09/2021)",
+      "publisher": "Retsinformation",
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1853",
+      "checked": "2026-12-11"
+    },
+    "rep": {
+      "title": "Lov om reparation af varer (LOV nr. 723 af 01/09/2026), § 20 amending købeloven",
+      "publisher": "Retsinformation",
+      "url": "https://www.retsinformation.dk/eli/lta/2026/723",
+      "checked": "2026-12-11"
+    },
+    "fdk2": {
+      "title": "Reklamationsret i 2 år",
+      "publisher": "forbrug.dk (Danish Competition and Consumer Authority)",
+      "url": "https://forbrug.dk/regler/reklamationsret-i-2-aar",
+      "checked": "2026-12-11"
+    },
+    "fdkklage": {
+      "title": "Forstå forbrugerklagesystemet",
+      "publisher": "forbrug.dk (Danish Competition and Consumer Authority)",
+      "url": "https://forbrug.dk/klagemuligheder/klageinstanser-og-hjaelp/forstaa-forbrugerklagesystemet",
+      "checked": "2026-12-11"
+    }
+  },
+  "glance": [
+    {
+      "label": "Reklamationsret",
+      "value": "2 years from delivery",
+      "source": "kob",
+      "evidence": "§ 83. Har køberen ikke inden to år efter salgsgenstandens overgivelse til ham meddelt sælgeren, at han vil påberåbe sig en mangel, kan han ikke senere gøre den gældende"
+    },
+    {
+      "label": "Who you claim from",
+      "value": "The seller; you may also notify a maker that has promised to fix defects",
+      "source": "kob",
+      "evidence": "§ 84. Meddelelser efter §§ 81 og 83 kan også gives til en producent eller en anden erhvervsdrivende, der i forbindelse med købet har påtaget sig at afhjælpe eventuelle mangler"
+    },
+    {
+      "label": "Telling the seller",
+      "value": "Within a reasonable time of finding the defect; within 2 months is always in time",
+      "source": "kob",
+      "evidence": "§ 81. Meddelelse givet inden to måneder efter, at køberen opdagede mangelen, er altid rettidig."
+    },
+    {
+      "label": "Burden of proof",
+      "value": "Defects appearing within 1 year are presumed present at delivery",
+      "source": "kob",
+      "evidence": "§ 77 a, stk. 3. Viser en mangel sig inden 1 år efter leveringen ... formodes manglen at have været til stede ved leveringen"
+    },
+    {
+      "label": "Remedies",
+      "value": "Repair (afhjælpning) or replacement (omlevering), your choice; then price reduction or cancellation",
+      "source": "kob",
+      "evidence": "§ 78 a. Køberen kan vælge mellem afhjælpning og omlevering"
+    },
+    {
+      "label": "After a repair",
+      "value": "The 2-year period is extended once by 12 months (purchases agreed after the 2026 repair act took effect)",
+      "source": "rep",
+      "evidence": "Udbedres en mangel ved salgsgenstanden ved afhjælpning, jf. § 78 a, forlænges perioden i stk. 1 én gang med 12 måneder."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Reklamationsret or garanti: what is the difference?",
+      "points": [
+        {
+          "text": "Reklamationsret is your legal right against the seller for defects the seller is responsible for. A shorter period cannot be agreed, and the seller cannot exclude parts of the item, such as a laptop battery.",
+          "source": "fdk2",
+          "evidence": "Der kan ikke aftales en kortere reklamationsfrist ... batteriet i den bærbare computer"
+        },
+        {
+          "text": "A garanti is an extra promise, often from the maker. The two-year deadline does not cut off a seller who has promised to stand behind the item for longer.",
+          "source": "kob",
+          "evidence": "medmindre sælgeren har påtaget sig at indestå for genstanden i længere tid"
+        },
+        {
+          "text": "In a consumer purchase the core rules on defects and deadlines cannot be waived to your disadvantage.",
+          "source": "kob",
+          "evidence": "§ 1, stk. 2. I forbrugerkøb ... kan ... §§ 81-87 dog ikke fraviges til skade for køberen."
+        }
+      ]
+    },
+    {
+      "heading": "What can you ask for?",
+      "points": [
+        {
+          "text": "If the item has a defect, you are entitled to repair, replacement, a proportionate price reduction or cancellation of the purchase.",
+          "source": "kob",
+          "evidence": "§ 78. Lider salgsgenstanden af en mangel, har køberen ret til afhjælpning, omlevering, forholdsmæssigt afslag i prisen eller ophævelse af købet"
+        },
+        {
+          "text": "You choose between repair and replacement. The seller can refuse only if your choice is impossible or would cost disproportionately more.",
+          "source": "kob",
+          "evidence": "§ 78 a, stk. 2. Sælgeren kan afvise at foretage afhjælpning eller omlevering, hvis afhjælpning henholdsvis omlevering er umulig eller ville påføre sælgeren uforholdsmæssigt store udgifter"
+        },
+        {
+          "text": "Repair or replacement must be free: the seller pays shipping or transport, labour and materials, and it must happen within a reasonable time.",
+          "source": "kob",
+          "evidence": "§ 78 a, stk. 4. gratis, dvs. fri for de omkostninger ... navnlig forsendelses- eller transportomkostninger, arbejdsløn og materialeomkostninger"
+        },
+        {
+          "text": "The consumer authority's guidance puts a reasonable time at up to a few weeks as a starting point, and says a seller cannot refuse a replacement after repeated failed repairs of the same fault.",
+          "source": "fdk2",
+          "evidence": "Som udgangspunkt er ”rimelig tid” op til nogle få uger."
+        },
+        {
+          "text": "If you get a replacement item, you get a new two-year reklamationsret from its delivery.",
+          "source": "fdk2",
+          "evidence": "skal have en ny toårig reklamationsret"
+        }
+      ]
+    },
+    {
+      "heading": "What are the deadlines?",
+      "points": [
+        {
+          "text": "Tell the seller within a reasonable time after you discover the defect, or you lose the right to rely on it. A notice within two months of discovery is always in time.",
+          "source": "kob",
+          "evidence": "§ 81. ... skal køberen give sælgeren meddelelse herom inden for rimelig tid, efter at køberen har opdaget mangelen."
+        },
+        {
+          "text": "The outer limit is two years from when the item was handed over to you. Building materials and items ordered recalled or destroyed by an authority because they are dangerous are exceptions.",
+          "source": "kob",
+          "evidence": "§ 83, stk. 4. ... Stk. 1 finder heller ikke anvendelse ved køb af byggematerialer."
+        },
+        {
+          "text": "A 2026 amendment adds 12 months, once, when a defect is fixed by repair, and requires the seller to tell you about that extension and your choice between repair and replacement before repairing. It applies to purchases agreed after the act took effect in September 2026.",
+          "source": "rep",
+          "evidence": "skal sælgeren oplyse køberen om dennes ret til at vælge mellem afhjælpning og omlevering og om den mulige forlængelse ... § 20 finder ikke anvendelse på købsaftaler indgået før lovens ikrafttræden."
+        },
+        {
+          "text": "If the same fault comes back after a repair, the consumer authority's guidance says limitation rules give you three more years to complain about it.",
+          "source": "fdk2",
+          "evidence": "tre år yderligere at klage i, hvis den samme fejl opstår igen"
+        }
+      ]
+    },
+    {
+      "heading": "Who has to prove the defect?",
+      "points": [
+        {
+          "text": "If a defect appears within one year of delivery, it is presumed to have been there at delivery, unless that is incompatible with the nature of the item or the defect. The seller has to show otherwise.",
+          "source": "kob",
+          "evidence": "formodes manglen at have været til stede ved leveringen, medmindre denne formodning er uforenelig med salgsgenstandens eller manglens art"
+        },
+        {
+          "text": "In year two the defect must still have been present at delivery, but it is up to you to show it, for example with a repairer's assessment.",
+          "source": "kob",
+          "evidence": "§ 77 a. Afgørelsen af, om salgsgenstanden lider af en mangel, træffes ud fra dens beskaffenhed på tidspunktet for leveringen."
+        }
+      ]
+    }
+  ],
+  "complain": [
+    {
+      "name": "The seller, in writing",
+      "text": "Tell the shop about the defect within two months of finding it, say whether you want repair or replacement, and keep a copy.",
+      "source": "kob",
+      "evidence": "Meddelelse givet inden to måneder efter, at køberen opdagede mangelen, er altid rettidig."
+    },
+    {
+      "name": "Mæglingsteamet for Forbrugerklager",
+      "text": "The public mediation step for consumer complaints. Only consumers can start a case, and a fee applies.",
+      "url": "https://forbrug.dk/klagemuligheder/klageinstanser-og-hjaelp/forstaa-forbrugerklagesystemet",
+      "source": "fdkklage",
+      "evidence": "Det er kun forbrugere, der kan starte en sag her"
+    },
+    {
+      "name": "Forbrugerklagenævnet",
+      "text": "The consumer complaints board, if mediation does not solve it. The item must have cost between 1,220 and 100,000 kr. (from 790 kr. for clothes and shoes), and a complaint fee applies.",
+      "url": "https://forbrug.dk/klagemuligheder/klageinstanser-og-hjaelp/forstaa-forbrugerklagesystemet",
+      "source": "fdkklage",
+      "evidence": "Prisen for varen eller tjenesteydelsen, som du klager over, skal være mindst 1.220 kr. og højst 100.000 kr."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long is the reklamationsret in Denmark?",
+      "answer": "Two years from when the item was handed over to you. A shorter period cannot be agreed in a consumer purchase, and parts such as a battery cannot be excluded.",
+      "source": "fdk2"
+    },
+    {
+      "question": "How quickly must I complain after finding a defect?",
+      "answer": "Within a reasonable time after you discover it. A complaint within two months of discovery is always on time under the Sale of Goods Act.",
+      "source": "kob"
+    },
+    {
+      "question": "Is reklamationsret the same as a warranty?",
+      "answer": "No. Reklamationsret is your legal right against the seller. A garanti is a voluntary extra promise, often from the maker, which can run longer but never replaces your reklamationsret.",
+      "source": "kob"
+    },
+    {
+      "question": "Do I get a new two years after a replacement?",
+      "answer": "Yes. According to the consumer authority's guidance, a replacement item comes with a new two-year reklamationsret from its delivery.",
+      "source": "fdk2"
+    }
+  ],
+  "related": [
+    "consumer-rights-when-something-breaks",
+    "how-to-make-a-warranty-claim",
+    "what-counts-as-proof-of-purchase"
+  ]
+}
