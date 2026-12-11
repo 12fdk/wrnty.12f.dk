@@ -41,6 +41,22 @@ Most people lose money not because a product fails, but because it fails just af
 
 The wrnty blog publishes practical advice on tracking warranties, organising receipts and buying smart at https://wrnty.12f.dk/blog/ (RSS feed: https://wrnty.12f.dk/feed.xml). Posts are tagged `warranty-tips`, `organizing` or `buying-guides`.
 
+### wrnty vs Warranty Keeper: cloud account or on-device tracker? (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/
+A side-by-side comparison of two iPhone warranty trackers, wrnty and Warranty Keeper, built only from each app's App Store listing as checked on 11 December 2026: pricing model, account requirement, where data is stored, privacy labels, reminders, export and platforms. It says where each one is the better choice.
+
+### wrnty vs Warranly: two private, pay-once warranty apps compared (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranly/
+Compares two on-device iPhone warranty trackers, wrnty and Warranly, using only each app's App Store listing as checked on 11 December 2026. Covers price model, free tier, fields, attachments, reminders, widgets, export formats, sync, privacy labels, languages and iPad support, and says where each is the better pick.
+
+### Gift receipts and holiday returns: store policy vs your legal rights (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/blog/gift-receipts-and-holiday-return-windows/
+Lists the 2026 holiday return deadlines published by Amazon (US and UK), Apple (US), Best Buy, Target, John Lewis and Argos, as checked on 11 December 2026, explains how gift receipts work at those retailers, and separates voluntary store return policies from statutory rights: the UK Consumer Rights Act and Consumer Contracts Regulations, the EU 14-day right of withdrawal, and FTC guidance in the US.
+
+### Apple Notes or a warranty app? Tracking warranties for free (2026-12-11, organizing)
+https://wrnty.12f.dk/blog/apple-notes-vs-warranty-app/
+Explains how to track product warranties for free on an iPhone with Apple Notes, the Files app and Reminders: a note template, scanning receipts into notes, folder and file naming, and early reminders before expiry. Compares this do-it-yourself setup with a dedicated warranty app and says when each is the better fit.
+
 ### Is an extended warranty worth it? Five checks before you pay (2026-10-29, buying-guides)
 https://wrnty.12f.dk/blog/is-an-extended-warranty-worth-it/
 This guide explains what an extended warranty actually is, what cover you usually already have for free, and a five-check test for deciding whether paying for one makes sense. It works through an appliance example, covers unsolicited offers, and lists the paper trail to keep if you do buy.

@@ -6,8 +6,40 @@
     <description>Practical advice on warranties, receipts and buying smart — from the team behind wrnty.</description>
     <language>en</language>
     <atom:link href="https://wrnty.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 29 Oct 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>wrnty vs Warranty Keeper: cloud account or on-device tracker?</title>
+      <link>https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>buying-guides</category>
+      <description>wrnty vs Warranty Keeper, compared from each app's own App Store page: price model, account, where your receipts live, reminders, export and platforms.</description>
+    </item>
+    <item>
+      <title>wrnty vs Warranly: two private, pay-once warranty apps compared</title>
+      <link>https://wrnty.12f.dk/blog/wrnty-vs-warranly/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/blog/wrnty-vs-warranly/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>buying-guides</category>
+      <description>wrnty vs Warranly, from each app's own App Store page: both private, no account, pay once. The real differences are in fields, export, iPad and the free tier.</description>
+    </item>
+    <item>
+      <title>Gift receipts and holiday returns: store policy vs your legal rights</title>
+      <link>https://wrnty.12f.dk/blog/gift-receipts-and-holiday-return-windows/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/blog/gift-receipts-and-holiday-return-windows/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>warranty-tips</category>
+      <description>2026 holiday return deadlines from Amazon, Apple, Best Buy, Target, John Lewis and Argos, how gift receipts work, and which rights are law, not policy.</description>
+    </item>
+    <item>
+      <title>Apple Notes or a warranty app? Tracking warranties for free</title>
+      <link>https://wrnty.12f.dk/blog/apple-notes-vs-warranty-app/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/blog/apple-notes-vs-warranty-app/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>organizing</category>
+      <description>Can Apple Notes, Files and Reminders track your warranties as well as a dedicated app? A free setup that works, and the point where it stops working.</description>
+    </item>
     <item>
       <title>Is an extended warranty worth it? Five checks before you pay</title>
       <link>https://wrnty.12f.dk/blog/is-an-extended-warranty-worth-it/</link>
