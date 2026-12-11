@@ -2,7 +2,7 @@
 
 > Track every warranty and receipt, get reminded before they expire, and export a claim-ready PDF — one-time purchase, no subscription.
 
-wrnty is an iOS app for iPhone and iPad that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
+wrnty is an iPhone app that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
 
 ## Why it exists
 
@@ -10,23 +10,23 @@ Most people lose money not because a product fails, but because it fails just af
 
 ## Key Facts
 
-- Platform: iOS (iPhone and iPad, iOS 17 or later)
-- Pricing model: free to track up to 2 warranties; Premium is a one-time in-app purchase (no subscription) that removes the item limit and adds expiry alerts, iCloud sync and PDF export
+- Platform: iPhone, iOS 17 or later (no native iPad version; an iPad can run it as an iPhone app)
+- Pricing model: free to track up to 2 warranties, with expiry reminders for every item; Premium is a one-time in-app purchase (no subscription) that removes the item limit, lets you choose when each reminder arrives, and adds iCloud sync and PDF export
 - Privacy: no account required; data stored on-device and in the user's own iCloud; no ads, no tracking, no data selling; optional anonymous analytics that can be turned off; GDPR compliant
-- Languages: available in 28 languages
+- Languages: the app is available in 46 languages (Chinese counted once; it ships in Simplified, Traditional and Hong Kong variants)
 - Developer: 12F ApS, Denmark (https://12f.dk/)
 - Contact: wrnty@12f.dk
 - Website: https://wrnty.12f.dk/
-- App Store: https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961
+- App Store: https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8
 
 ## Features
 
 - Track warranties with product name, brand, merchant, price, purchase and expiry dates, serial number and notes
 - Attach receipts and documents as photos and PDFs
-- Expiry reminders delivered to the Home and Lock Screen (Premium)
+- Expiry reminders delivered to the Home and Lock Screen (free; Premium lets you choose when each one arrives)
 - Home and Lock Screen widgets showing what's expiring next
 - Export warranties to PDF for insurance and warranty claims (Premium)
-- iCloud sync across iPhone and iPad, plus share & print (Premium)
+- iCloud sync across your devices, plus share & print (Premium)
 - Spotlight search to jump straight to a product from iOS search
 - Organise by category, brand and purchase date; a running total of the value you have under warranty
 - Dark mode and full VoiceOver accessibility
@@ -40,6 +40,22 @@ Most people lose money not because a product fails, but because it fails just af
 ## Blog
 
 The wrnty blog publishes practical advice on tracking warranties, organising receipts and buying smart at https://wrnty.12f.dk/blog/ (RSS feed: https://wrnty.12f.dk/feed.xml). Posts are tagged `warranty-tips`, `organizing` or `buying-guides`.
+
+### wrnty vs Warranty Keeper: cloud account or on-device tracker? (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/
+A side-by-side comparison of two iPhone warranty trackers, wrnty and Warranty Keeper, built only from each app's App Store listing as checked on 11 December 2026: pricing model, account requirement, where data is stored, privacy labels, reminders, export and platforms. It says where each one is the better choice.
+
+### wrnty vs Warranly: two private, pay-once warranty apps compared (2026-12-11, buying-guides)
+https://wrnty.12f.dk/blog/wrnty-vs-warranly/
+Compares two on-device iPhone warranty trackers, wrnty and Warranly, using only each app's App Store listing as checked on 11 December 2026. Covers price model, free tier, fields, attachments, reminders, widgets, export formats, sync, privacy labels, languages and iPad support, and says where each is the better pick.
+
+### Gift receipts and holiday returns: store policy vs your legal rights (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/blog/gift-receipts-and-holiday-return-windows/
+Lists the 2026 holiday return deadlines published by Amazon (US and UK), Apple (US), Best Buy, Target, John Lewis and Argos, as checked on 11 December 2026, explains how gift receipts work at those retailers, and separates voluntary store return policies from statutory rights: the UK Consumer Rights Act and Consumer Contracts Regulations, the EU 14-day right of withdrawal, and FTC guidance in the US.
+
+### Apple Notes or a warranty app? Tracking warranties for free (2026-12-11, organizing)
+https://wrnty.12f.dk/blog/apple-notes-vs-warranty-app/
+Explains how to track product warranties for free on an iPhone with Apple Notes, the Files app and Reminders: a note template, scanning receipts into notes, folder and file naming, and early reminders before expiry. Compares this do-it-yourself setup with a dedicated warranty app and says when each is the better fit.
 
 ### Is an extended warranty worth it? Five checks before you pay (2026-10-29, buying-guides)
 https://wrnty.12f.dk/blog/is-an-extended-warranty-worth-it/
@@ -122,13 +138,28 @@ Consumer rights by country (https://wrnty.12f.dk/rights/):
 - [Your warranty rights in Denmark: reklamationsret explained](https://wrnty.12f.dk/rights/denmark/) — checked 2026-12-11. In Denmark you have two years of reklamationsret: you must tell the seller about a defect within two years of getting the item, and within a reasonable time of noticing it (two months is always in time). Defects that appear within one year are presumed present at delivery. You choose repair or replacement, free of charge, before a price cut or refund.
 - [Your warranty rights in the US: Magnuson-Moss and state law](https://wrnty.12f.dk/rights/us/) — checked 2026-12-11. The US has no federal minimum warranty: a seller does not have to give one. If a company does give a written warranty, the Magnuson-Moss Warranty Act says it must be labelled full or limited and it cannot then disclaim the implied warranties that state law gives you. How long those implied warranties last, and whether as-is sales are allowed, varies by state.
 
+## Deutsch
+
+The German section (https://wrnty.12f.dk/de/) publishes guides in German at https://wrnty.12f.dk/de/blog/ (RSS feed: https://wrnty.12f.dk/de/feed.xml). They are written for German law — the Bürgerliches Gesetzbuch (BGB) — and cite gesetze-im-internet.de and the Verbraucherzentrale; they are not translations of the English posts.
+
+### Kassenbon verloren – was nun? Ihre Rechte ohne Beleg (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/de/blog/kassenbon-verloren/
+A German-language guide to claiming without the till receipt under German law: a statutory Gewährleistung claim needs proof of the purchase but no particular form of it (bank statement, card statement, order confirmation, witnesses), a manufacturer's Garantie follows its own terms, and an exchange without a defect is goodwill. It covers the receipt-issuing duty in § 146a AO, why the one-year presumption in § 477 BGB makes the date matter, and how to stop thermal receipts fading away.
+
+### Gewährleistung oder Garantie – was gilt wann? (2026-12-11, warranty-tips)
+https://wrnty.12f.dk/de/blog/gewaehrleistung-oder-garantie/
+A German-language explainer of the difference between statutory Gewährleistung (the seller's statutory liability for defects) and a voluntary Garantie (§ 443 BGB): the two-year limitation period from delivery, the one-year presumption that a defect existed at delivery (§ 477), the one-off 12-month extension after a repair for contracts from 31 July 2026 (§ 475e), what a guarantee statement must contain (§ 479), and when to go to the retailer rather than the manufacturer.
+
 ## Links
 
 - [Home](https://wrnty.12f.dk/)
 - [Blog](https://wrnty.12f.dk/blog/)
 - [RSS feed](https://wrnty.12f.dk/feed.xml)
+- [German home page (Deutsch)](https://wrnty.12f.dk/de/)
+- [German guides (Ratgeber)](https://wrnty.12f.dk/de/blog/)
+- [German RSS feed](https://wrnty.12f.dk/de/feed.xml)
 - [About — who builds wrnty and how these posts are written](https://wrnty.12f.dk/about.html)
 - [Contact](https://wrnty.12f.dk/contact.html)
 - [Privacy Policy](https://wrnty.12f.dk/privacy-policy.html)
-- [App Store](https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961)
+- [App Store](https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8)
 - [Developer — 12F ApS](https://12f.dk/)

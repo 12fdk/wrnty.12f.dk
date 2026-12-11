@@ -192,6 +192,15 @@ def human_join(items: list[str]) -> str:
 
 def chrome() -> dict:
     tpl = POST_TEMPLATE.read_text(encoding="utf-8")
+    # The template's chrome is localised through {{...}} placeholders (tools/i18n.py);
+    # the guide pages are English-only, so fill them with the English values.
+    from i18n import LANGS as I18N_LANGS, STRINGS as I18N_STRINGS
+    values = {"S_" + k.upper().replace("-", "_"): v for k, v in I18N_STRINGS["en"].items()}
+    values.update(HOME="/", BLOG_URL="/blog/", FEED=I18N_LANGS["en"]["feed"],
+                  BADGE=I18N_LANGS["en"]["badge"], LANG_SWITCH="",
+                  STORE_URL="https://apps.apple.com/app/id6747742961?ct=guides-wrnty&amp;mt=8")
+    for key, value in values.items():
+        tpl = tpl.replace("{{" + key + "}}", value)
     m_an = re.search(r"\n(  <!-- Umami.*?</script>\n)", tpl, re.S)
     m_head = re.search(r"(<body>.*?)\n  <main id=\"main\">", tpl, re.S)
     m_foot = re.search(r"  </main>\n(.*)$", tpl, re.S)
@@ -200,13 +209,6 @@ def chrome() -> dict:
         raise GuideError("tools/templates/post.html changed shape: cannot find the analytics "
                          "snippet, header, footer or article-cta to reuse")
     footer = m_foot.group(1)
-    # Link the hubs from the footer's "More" column, once.
-    if "/warranty/" not in footer:
-        footer = footer.replace(
-            '            <li><a href="/blog/">Blog</a></li>\n',
-            '            <li><a href="/blog/">Blog</a></li>\n'
-            '            <li><a href="/warranty/">Brand warranties</a></li>\n'
-            '            <li><a href="/rights/">Your rights</a></li>\n', 1)
     return {"analytics": m_an.group(1), "header": m_head.group(1),
             "footer": footer, "cta": m_cta.group(1)}
 
