@@ -130,7 +130,7 @@ None of this means Notes is a bad choice. It means it is a good choice for a sma
 
 A warranty app is the same system with the gaps closed: the receipt, the details and the date live in one record, the reminder is attached to the item rather than kept in a second app, and the list can be sorted by what expires next. That is all it is, and for a lot of people it is not necessary.
 
-It starts to earn its place when you track more than a handful of items, when the reminders have slipped before, or when you want to hand over one document with a claim. This is the gap wrnty fills: one record per item with the receipt, serial number and dates, with the reminders, iCloud sync and a claim-ready PDF on its one-time Premium tier, and a free tier of two items if you want to try it next to your notes first. Other apps do the same job in different ways, and our [roundup of warranty tracker apps](/blog/best-warranty-tracker-apps/) compares them.
+It starts to earn its place when you track more than a handful of items, when the reminders have slipped before, or when you want to hand over one document with a claim. This is the gap wrnty fills: one record per item with the receipt, serial number and dates, with expiry reminders included on a free tier of two items, so you can try it next to your notes first, and unlimited items, iCloud sync and a claim-ready PDF on its one-time Premium tier. It is an iPhone app. Other apps do the same job in different ways, and our [roundup of warranty tracker apps](/blog/best-warranty-tracker-apps/) compares them.
 
 ## A worked example: three items, two systems
 

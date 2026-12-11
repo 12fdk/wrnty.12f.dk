@@ -7,8 +7,8 @@ answer: >
   Pick the tracker that matches how you buy and what you will not compromise on.
   Warranty Keeper keeps everything in the cloud and is free. Warranly is a
   one-time iOS purchase. Apple Notes works for free if you keep a template.
-  The on-device tracker keeps the details on your own device, with reminders and
-  a PDF export on the paid tier.
+  The on-device tracker keeps the details on your own device, with free
+  reminders and a PDF export on the paid tier.
 excerpt: "wrnty, Warranty Keeper, Warranly and Apple Notes compared honestly: reminders, sync, privacy, export, and what each is really built to do."
 tag: buying-guides
 date: 2026-10-09
@@ -23,7 +23,7 @@ hero: true
 related: [is-applecare-worth-it, how-to-organise-receipts, what-counts-as-proof-of-purchase]
 faq:
   - question: "Which warranty tracker is free?"
-    answer: "Warranty Keeper is free to use with unlimited items, and everything is stored in the cloud. Apple Notes is free on any iPhone but you build and maintain the structure yourself. The on-device tracker is free for two items; the paid tier is a one-time purchase, not a subscription."
+    answer: "Warranty Keeper is free to use with unlimited items, and everything is stored in the cloud. Apple Notes is free on any iPhone but you build and maintain the structure yourself. The on-device tracker is free for two items, reminders included; the paid tier is a one-time purchase, not a subscription."
   - question: "Do I need a cloud account to track warranties?"
     answer: "Not necessarily. The cloud options keep a backup and sync across devices, which is handy but means the records live with a provider. A local-only tracker keeps the details on your device, with sync through your own iCloud if you turn it on. The choice is convenience against control."
   - question: "What should a warranty tracker actually do for me?"
@@ -57,7 +57,7 @@ The trade-off is the flip side of "free and simple." It is a small, single-purpo
 
 Warranly sits in a different spot: it is private by design and you pay once rather than every month. It keeps the warranties, receipts and invoices in a local vault on the iPhone, has no account, and offers iCloud sync, a home-screen widget and PDF and CSV export on the paid tier, which is a one-time in-app purchase. If you dislike subscriptions the way a lot of people do, the "pay once and own it" model is genuinely appealing.
 
-Its free tier includes expiry reminders, it is designed for iPad as well as iPhone, and its paid tier adds CSV export as well as PDF. The honest limits are the ones any small tracker has: the feature set is deliberately narrow, it is new (it first appeared in May 2026), and you are trusting a small developer to keep maintaining it. The detailed comparison is in [our Warranly comparison](/blog/wrnty-vs-warranly/).
+Its free tier includes expiry reminders and mentions no item cap, it is designed for iPad as well as iPhone, and its paid tier adds CSV export as well as PDF. The honest limits are the ones any small tracker has: the feature set is deliberately narrow, it is new (it first appeared in May 2026), and you are trusting a small developer to keep maintaining it. The detailed comparison is in [our Warranly comparison](/blog/wrnty-vs-warranly/).
 
 ## Apple Notes + iCloud: the free DIY that beats the drawer
 
@@ -69,14 +69,14 @@ The catch is the one with every DIY system: nothing reminds you unless you set a
 
 ![A modern kitchen with a white washing machine and dishwasher under light wood counters, morning light through the window](/images/blog/best-warranty-tracker-apps-2.png)
 
-wrnty is the on-device option: an iPhone and iPad app that keeps each product, brand, merchant, price, purchase and expiry date, serial number and receipt photo in one place, with no account and nothing uploaded to the developer. It syncs through your own iCloud if you turn it on. The reminders, widgets, iCloud sync and claim-ready PDF export are on the paid tier, which is a one-time purchase, not a subscription, and the free tier tracks two items.
+wrnty is the on-device option: an iPhone app that keeps each product, brand, merchant, price, purchase and expiry date, serial number and receipt photo in one place, with no account and nothing uploaded to the developer. It syncs through your own iCloud if you turn it on. The free tier tracks two items and includes expiry reminders. The paid tier, a one-time purchase rather than a subscription, adds unlimited items, choosing when each reminder arrives, iCloud sync and the claim-ready PDF export.
 
 That is the honest shape of the comparison: the on-device tracker is what you pick when the records staying on your own device is the thing you will not compromise on, and you want the reminders and the PDF export that Notes does not give you for free. If the cloud backup matters more than the privacy, Warranty Keeper is the straightforward pick. If you will maintain a template without being prompted, Notes is the zero-cost pick.
 
 ## Which one should you pick?
 
 - **You want a free, backed-up, family-accessible tracker.** Warranty Keeper.
-- **You want to pay once, as cheaply as possible, with reminders on the free tier.** Warranly.
+- **You want to pay once, as cheaply as possible, or you use an iPad.** Warranly.
 - **You are the one who sets every reminder and keeps every template.** Apple Notes + iCloud.
 - **You want it on your own device, no account, with reminders and a PDF export.** wrnty.
 

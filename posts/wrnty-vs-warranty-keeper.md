@@ -7,8 +7,8 @@ answer: >
   Warranty Keeper is free with unlimited items, but you sign up with email or
   Google and your items and receipt photos are stored in its cloud. wrnty needs
   no account and keeps data on your device, syncing only through your own iCloud,
-  but the free tier holds two items and reminders, sync and PDF export need a
-  one-time Premium purchase.
+  but the free tier holds two items, and unlimited items, iCloud sync and PDF
+  export need a one-time Premium purchase.
 excerpt: "A fair, sourced comparison of wrnty and Warranty Keeper: free cloud account versus on-device and pay-once, and the cases where Warranty Keeper is simply the better pick."
 tag: buying-guides
 date: 2026-12-11
@@ -51,7 +51,7 @@ Both do the three things a warranty tracker exists for: you record an item, you 
 
 **Warranty Keeper** has been on the App Store since April 2019, is sold by an individual developer (the listing's seller is Yaron M), and was last updated on 2 November 2026, with regular updates through 2026. Its listing describes a four-step idea: sign up, add an item, photograph the proof of purchase, done. Feature by feature, the listing claims cloud storage and backup of all data, notifications when a warranty is about to expire, unlimited items for free, your own categories, sorting by expiry date, purchase date, name or last change, downloading the receipt anytime, multiple receipts per item, sign-in with email or Google, and light and dark mode. The version history adds notes on items (2020 and 2021) and a data export (2020).
 
-**Our app** records the product, brand, merchant, price, purchase and expiry dates, serial number and notes, with receipt photos or PDFs attached. It shows what is expiring next in Home Screen and Lock Screen widgets, has Spotlight search and categories, and keeps a running total of the value you have under warranty. The free tier tracks two items. A one-time Premium purchase, not a subscription, unlocks unlimited items, expiry alerts, iCloud sync, PDF export and share and print.
+**Our app** records the product, brand, merchant, price, purchase and expiry dates, serial number and notes, with receipt photos or PDFs attached. It shows what is expiring next in Home Screen and Lock Screen widgets, has Spotlight search and categories, and keeps a running total of the value you have under warranty. The free tier tracks two items. A one-time Premium purchase, not a subscription, unlocks unlimited items, choosing when each reminder arrives, iCloud sync, PDF export and share and print. Expiry reminders are included on the free tier.
 
 ## Side by side
 
@@ -60,13 +60,13 @@ Both do the three things a warranty tracker exists for: you record an item, you 
 | Price model | Free, unlimited items; no in-app purchases listed | Free for 2 items; one-time Premium purchase |
 | Account | Required (email or Google sign-in) | None |
 | Where items and receipts live | The developer's cloud | Your device; your own iCloud if you turn sync on (Premium) |
-| Expiry reminders | Yes, free | Yes, Premium |
+| Expiry reminders | Yes, free | Yes, free; Premium lets you choose when each arrives |
 | Attachments | Multiple receipt photos per item | Receipt photos and PDFs |
 | Fields listed | Item, categories, dates, notes | Product, brand, merchant, price, dates, serial, notes |
 | Export | A data export is listed in the version history; format not stated | Claim-ready PDF (Premium) |
 | Widgets, Spotlight | Not mentioned in the listing | Home and Lock Screen widgets, Spotlight search |
-| Languages | English | 28 languages |
-| Runs on | Designed for iPhone (iOS 17+); also listed for Apple silicon Macs and Vision Pro | Designed for iPhone (iOS 17+), also on iPad; listed for Apple silicon Macs and Vision Pro |
+| Languages | English | 46 languages |
+| Runs on | Designed for iPhone (iOS 17+); also listed for Apple silicon Macs and Vision Pro | iPhone only (iOS 17+); an iPad can run it only as an iPhone app; listed for Apple silicon Macs and Vision Pro |
 
 Both listings say the app is designed for iPhone. Neither mentions Android, and there is no web version of either listed.
 
@@ -74,7 +74,7 @@ Both listings say the app is designed for iPhone. Neither mentions Android, and 
 
 Be clear-eyed about this, because for a lot of people it is.
 
-**It costs nothing, with no item limit.** If you have thirty things under warranty and no wish to pay for an app, Warranty Keeper does the core job at zero cost. Our free tier stops at two items, and reminders are on the paid tier. That is a real difference, not a footnote.
+**It costs nothing, with no item limit.** If you have thirty things under warranty and no wish to pay for an app, Warranty Keeper does the core job at zero cost. Both apps remind you for free, but our free tier stops at two items. That is a real difference, not a footnote.
 
 **The backup is automatic.** Because everything is stored in the developer's cloud, a lost or broken phone does not take your records with it. You sign in on the new phone and the receipts are there. With our app you get continuity through your own iCloud, but only with Premium switched on.
 
@@ -90,7 +90,7 @@ Be clear-eyed about this, because for a lot of people it is.
 
 **It shows up where you already look.** Widgets on the Home and Lock Screen show what is expiring next, and Spotlight finds an item from the iPhone's search. The running total of value under warranty is a small thing until you see how much cover you are carrying.
 
-**It speaks your language.** Warranty Keeper is listed in English only. Ours is available in 28 languages.
+**It speaks your language.** Warranty Keeper is listed in English only. Ours is available in 46 languages.
 
 **You pay once and you are done.** No subscription either way: Warranty Keeper is free, and our Premium is a single purchase. If an app you rely on for years ever stops being updated, what matters is whether your records can get out of it, so check the export before you load fifty items into either.
 
@@ -100,7 +100,7 @@ Say you bought a washing machine in January 2025 with a two-year manufacturer wa
 
 With **Warranty Keeper**, you would have photographed the receipt the day it arrived, and a notification would have warned you as the expiry date approached. You open the app on whichever phone you now own, sign in, and download the receipt to attach to the claim email.
 
-With **our app**, the same item would carry the serial number from the sticker inside the door and the retailer's name. On the free tier, with two items, you would have to open it and look; on Premium, the reminder lands on your Lock Screen and you export one PDF with the receipt and details for the claim.
+With **our app**, the same item would carry the serial number from the sticker inside the door and the retailer's name. The reminder arrives on the free tier too; with Premium you choose when it lands, and you export one PDF with the receipt and details for the claim.
 
 Either way, the receipt is found in seconds instead of after an evening of digging. That is the actual win, and both apps deliver it. What you are choosing between is an account in the cloud and a record on your own device. For what to send once you have it, see [how to make a warranty claim](/blog/how-to-make-a-warranty-claim/) and [what counts as proof of purchase](/blog/what-counts-as-proof-of-purchase/).
 

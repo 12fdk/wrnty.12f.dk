@@ -1,12 +1,13 @@
 ---
 title: "wrnty vs Warranly: two private, pay-once warranty apps compared"
 metaTitle: "wrnty vs Warranly: which warranty app?"
-description: "wrnty vs Warranly, from each app's own App Store page: both private, no account, pay once. The real differences are in fields, export, iPad and the free tier."
+description: "wrnty vs Warranly, from each app's own App Store page: both private, no account, pay once. The real differences: fields, export, iPad and the free tier."
 lede: "These two are closer than any other pair of warranty apps: no account, data on your device, sync through your own iCloud, and a one-time upgrade instead of a subscription. So the choice comes down to details, and here they are."
 answer: >
   Both are private iPhone warranty trackers with no account and a one-time
-  upgrade. Warranly is cheaper, is designed for iPad too, includes reminders on
-  its free tier and exports CSV and JSON. wrnty records more claim details such as
+  upgrade and free expiry reminders. Warranly is cheaper, is designed for iPad
+  (wrnty is iPhone only), has no item cap on its free tier and exports CSV and
+  JSON. wrnty records more claim details such as
   brand, merchant and serial number, adds Lock Screen widgets, Spotlight search and
   a claim-ready PDF, and is available in more languages.
 excerpt: "wrnty and Warranly both keep warranties on your device with no account and a one-time upgrade. A sourced, fair look at where each one is the better tool."
@@ -32,11 +33,11 @@ faq:
   - question: "Is Warranly a subscription?"
     answer: "No. Its App Store listing says Warranly is free to use and that Warranly Pro is a one-time in-app purchase with no recurring charge. On 11 December 2026 the US store listed Warranly Pro - Lifetime at 1.99 US dollars; prices differ by country, so check the listing in your own store."
   - question: "Is wrnty a subscription?"
-    answer: "No. wrnty is free for two items, and Premium is a one-time in-app purchase that unlocks unlimited items, expiry alerts, iCloud sync, PDF export and share and print. The current price for your country is shown on the App Store page."
+    answer: "No. wrnty is free for two items, and Premium is a one-time in-app purchase that unlocks unlimited items, choosing when each reminder arrives, iCloud sync, PDF export and share and print. Expiry reminders are free. The current price for your country is shown on the App Store page."
   - question: "Do Warranly and wrnty upload my receipts anywhere?"
     answer: "Neither uses an account or the developer's own server for your records, according to their listings. Both can sync through your own iCloud on their paid tiers. Warranly says it has no analytics at all; wrnty has optional anonymous analytics that you can switch off."
-  - question: "Which one works better on an iPad?"
-    answer: "Warranly's listing says it is designed for iPad and lists iPadOS 17.2 or later. wrnty's listing says it is designed for iPhone; it also runs on iPad and syncs between your devices through iCloud with Premium. If you mostly use an iPad, Warranly has the edge."
+  - question: "Does either app work on an iPad?"
+    answer: "Warranly's listing says it is designed for iPad and lists iPadOS 17.2 or later. wrnty is an iPhone-only app: an iPad can run it only as an iPhone app, in a phone-sized window. If you use an iPad, Warranly is the better choice."
   - question: "Can I move my data out of either app later?"
     answer: "Warranly's Pro tier exports CSV and, according to its 2.0 release notes, a JSON archive, which you can open in a spreadsheet or another tool. wrnty's Premium tier exports a PDF, which is built for sending with a claim rather than for importing elsewhere."
 ---
@@ -51,7 +52,7 @@ More than most comparisons can say. According to their listings, both apps:
 
 - need **no account** and keep your records **on your device**,
 - **sync through your own iCloud** on the paid tier, not through a server run by the developer,
-- remind you **before a warranty expires**,
+- remind you **before a warranty expires**, on the free tier,
 - attach **receipts and documents** to each item,
 - put the next expiries on a **Home Screen widget**,
 - export a **PDF** on the paid tier,
@@ -65,7 +66,7 @@ So if your question is simply "is there a private, pay-once warranty app?", the 
 | --- | --- | --- |
 | Price model | Free; Pro is a one-time purchase (US store: 1.99 US dollars on 11 Dec 2026) | Free for 2 items; Premium is a one-time purchase |
 | Item limit on free tier | None mentioned in the listing | 2 items |
-| Expiry reminders | Free; Pro adds all reminder intervals | Premium |
+| Expiry reminders | Free; Pro adds all reminder intervals | Free; Premium lets you choose when each arrives |
 | Fields listed | Purchase date, warranty start and end, lifetime flag, category, price | Product, brand, merchant, price, purchase and expiry dates, serial number, notes |
 | Attachments | Camera, photo library, Files app, built-in document scanner; Pro allows more files and storage | Receipt photos and PDFs |
 | Widgets | Home Screen, three sizes (Pro) | Home Screen and Lock Screen |
@@ -73,16 +74,16 @@ So if your question is simply "is there a private, pay-once warranty app?", the 
 | Export | PDF report and CSV (Pro); JSON archive (Pro, per release notes) | Claim-ready PDF, share and print (Premium) |
 | Undo a delete | Recently Deleted keeps items for 30 days (free) | Not listed |
 | Privacy label | Purchases and identifiers, not linked to you | Usage data, not linked to you; analytics optional |
-| Languages | English and 17 more | 28 languages |
-| Designed for | iPad (also runs on iPhone, iOS 17.2+) | iPhone (iOS 17+), also runs on iPad |
+| Languages | English and 17 more | 46 languages |
+| Designed for | iPhone and iPad (iOS and iPadOS 17.2+) | iPhone only (iOS 17+); iPads run it only as an iPhone app |
 
 ## Where is Warranly the better choice?
 
-**It is cheaper to unlock, and its free tier goes further.** On 11 December 2026 the US App Store listed Warranly Pro at 1.99 US dollars, once. Its listing mentions no item cap on the free tier, and local expiry reminders are free, with Pro adding all reminder intervals. Our free tier stops at two items, and reminders are part of Premium. If you want reminders without paying anything, Warranly does that and ours does not.
+**It is cheaper to unlock, and its free tier goes further.** On 11 December 2026 the US App Store listed Warranly Pro at 1.99 US dollars, once. Both apps give free users expiry reminders, and both charge for choosing the reminder timing (Warranly calls it all reminder intervals). The difference is the item count: Warranly's listing mentions no item cap on the free tier, while ours stops at two items. If you want to track ten things without paying anything, Warranly does that and ours does not.
 
 **It exports data you can reuse.** CSV opens in any spreadsheet, and the 2.0 release notes add a JSON export of every product and reminder. That is the better answer to "what if this app disappears?". Our PDF is designed for sending with a claim, not for moving to another tool.
 
-**It is built for iPad.** The listing says "Designed for iPad" and requires iPadOS 17.2. Ours is designed for iPhone; it runs on iPad and syncs with Premium, but if the iPad is your main device, Warranly is the more natural fit.
+**It works on iPad; ours does not, really.** Warranly's listing says "Designed for iPad" and requires iPadOS 17.2. Ours is an iPhone-only app: an iPad can run it only as an iPhone app, in a phone-sized window. If you want your warranties on an iPad, Warranly is the clear choice.
 
 **It has a built-in document scanner and a safety net.** You can attach from the camera, photos, the Files app or a scanner inside the app, and Recently Deleted keeps removed items for 30 days on the free tier. Both are thoughtful touches.
 
@@ -96,7 +97,7 @@ So if your question is simply "is there a private, pay-once warranty app?", the 
 
 **It surfaces the dates where you already look.** Widgets on the Lock Screen as well as the Home Screen, Spotlight search from anywhere on the iPhone, and a running total of the value you have under warranty.
 
-**More languages.** 28 against Warranly's 18.
+**More languages.** 46 against Warranly's 18.
 
 **Accessibility is declared.** Our listing declares VoiceOver, Voice Control, Larger Text, Differentiate Without Color Alone and Sufficient Contrast support. Warranly's listing says the developer has not yet indicated which accessibility features it supports. That does not mean it lacks them, only that the listing does not say.
 
@@ -108,9 +109,9 @@ Say you bought three things this year: a laptop with a one-year manufacturer war
 
 In **Warranly**, all three fit on the free tier with reminders. You scan each receipt with the built-in scanner, mark the dates, and the colour-coded list shows what is active and what is expiring. If you want the widget, iCloud sync or the CSV, you pay once.
 
-In **ours**, the first two items are free, the sofa needs Premium. In return, each record carries the merchant and the serial number from the laptop's base, and when the laptop's screen fails in month ten, the PDF export is the claim attachment.
+In **ours**, the first two items are free, with reminders; the sofa needs Premium. In return, each record carries the merchant and the serial number from the laptop's base, and when the laptop's screen fails in month ten, the PDF export is the claim attachment.
 
-If you are tracking a handful of things and want reminders for nothing, Warranly is hard to argue with. If you are tracking the expensive things in a household and want each record to be claim-ready, ours is built for that. Either way, the habit matters more than the app: log the item and photograph the receipt the day you buy it. Our guides to [organising receipts](/blog/how-to-organise-receipts/) and [what counts as proof of purchase](/blog/what-counts-as-proof-of-purchase/) cover the habit itself.
+If you are tracking more than two things and want to pay nothing, Warranly is hard to argue with. If you are tracking the expensive things in a household and want each record to be claim-ready, ours is built for that. Either way, the habit matters more than the app: log the item and photograph the receipt the day you buy it. Our guides to [organising receipts](/blog/how-to-organise-receipts/) and [what counts as proof of purchase](/blog/what-counts-as-proof-of-purchase/) cover the habit itself.
 
 ## Does a warranty app keep the paper receipt valid?
 
@@ -118,7 +119,7 @@ Not on its own, and Warranly's listing says so honestly: some retailers, insurer
 
 ## Which should you pick?
 
-- **Lowest cost, reminders on the free tier, CSV or JSON export, or mainly iPad:** Warranly.
+- **Lowest cost, more than two items for free, CSV or JSON export, or an iPad:** Warranly.
 - **Claim-ready records with serial and merchant, Lock Screen widgets, Spotlight, or a language Warranly does not cover:** ours, with Premium if you track more than two things.
 - **Not sure:** install both, add the same two items, and keep the one you find yourself opening.
 
