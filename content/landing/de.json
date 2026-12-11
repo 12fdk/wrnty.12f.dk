@@ -1,0 +1,396 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": [
+      "Januar",
+      "Februar",
+      "März",
+      "April",
+      "Mai",
+      "Juni",
+      "Juli",
+      "August",
+      "September",
+      "Oktober",
+      "November",
+      "Dezember"
+    ],
+    "pattern": "{d}. {month} {y}"
+  },
+  "strings": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü",
+    "nav_features": "Funktionen",
+    "nav_how": "So funktioniert's",
+    "nav_pricing": "Preis",
+    "nav_blog": "Ratgeber",
+    "nav_faq": "Fragen",
+    "nav_get_app": "App laden",
+    "nav_cta": "wrnty laden",
+    "crumb_home": "Start",
+    "crumb_blog": "Ratgeber",
+    "min_read": "{n} Min. Lesezeit",
+    "read_it": "Weiterlesen →",
+    "by": "Von",
+    "edited_by": "Redaktion:",
+    "all_posts": "← Alle Artikel",
+    "cta_title": "Keine Garantie mehr verfallen lassen",
+    "cta_text": "wrnty bewahrt Garantien und Kassenbons an einem Ort auf und erinnert Sie, bevor eine Frist abläuft. Einmalkauf, kein Abo.",
+    "badge_aria": "wrnty im App Store laden",
+    "badge_alt": "Laden im App Store",
+    "keep_reading": "Weiterlesen",
+    "common_questions": "Häufige Fragen",
+    "sources": "Quellen",
+    "footer_about": "Garantien, Kassenbons und Fristen an einem Ort – damit Sie im Schadensfall reklamieren, statt doppelt zu zahlen. Einmalkauf, ohne Konto. Entwickelt von 12F ApS in Dänemark.",
+    "footer_product": "App",
+    "footer_more": "Mehr",
+    "footer_app_store": "App Store",
+    "footer_blog": "Ratgeber",
+    "footer_rss": "RSS-Feed",
+    "footer_about_link": "Über uns (englisch)",
+    "footer_warranty": "Herstellergarantien (englisch)",
+    "footer_rights": "Verbraucherrechte (englisch)",
+    "footer_tools": "Kostenlose Tools (englisch)",
+    "footer_contact": "Kontakt (englisch)",
+    "footer_privacy": "Datenschutz (englisch)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Dänemark · DSGVO-konform",
+    "footer_req": "Benötigt iOS 17 oder neuer · iPhone",
+    "lang_switch": "Sprache",
+    "blog_name": "wrnty Ratgeber",
+    "blog_desc": "Ratgeber zu Gewährleistung, Garantie und Kassenbons – nach deutschem Recht, mit Quellen.",
+    "feed_desc": "Ratgeber zu Gewährleistung, Garantie und Kassenbons nach deutschem Recht – vom Team hinter wrnty.",
+    "redirect_title": "Dieser Artikel ist umgezogen",
+    "tag_warranty-tips": "Gewährleistung & Garantie",
+    "tag_organizing": "Ordnung & Belege",
+    "tag_buying-guides": "Kaufberatung"
+  },
+  "llms": {
+    "heading": "## Deutsch",
+    "blog_intro": "\nGerman-language guides, written for German consumer law (BGB), published at {BLOG} (RSS: {FEED}). The German landing page is {HOME}.\n\n",
+    "full_intro": "\nThe German section ({HOME}) publishes guides in German at {BLOG} (RSS feed: {FEED}). They are written for German law — the Bürgerliches Gesetzbuch (BGB) — and cite gesetze-im-internet.de and the Verbraucherzentrale; they are not translations of the English posts.\n\n"
+  },
+  "blog_index": {
+    "meta_title": "Ratgeber Gewährleistung, Garantie & Kassenbon | wrnty",
+    "description": "Gewährleistung, Garantie, Kassenbon: verständliche Ratgeber nach deutschem Recht, mit Paragrafen und Quellen – vom Team hinter der Garantie-App wrnty.",
+    "og_title": "wrnty Ratgeber – Gewährleistung, Garantie & Kassenbon",
+    "og_description": "Verständliche Ratgeber nach deutschem Recht, mit Paragrafen und Quellen.",
+    "eyebrow": "Der wrnty Ratgeber",
+    "h1": "Gewährleistung, Garantie &amp; Kassenbon",
+    "intro": "Was Ihnen nach deutschem Recht zusteht, wenn etwas kaputtgeht – mit den Paragrafen dazu und den Quellen am Ende jedes Artikels. Keine Rechtsberatung, aber eine gute Vorbereitung auf das Gespräch an der Kasse.",
+    "footer_about": "Garantien, Kassenbons und Fristen an einem Ort – mit einer Erinnerung, bevor etwas abläuft. Einmalkauf, ohne Konto. Entwickelt von 12F ApS in Dänemark."
+  },
+  "landing": {
+    "meta_title": "Garantie-App fürs iPhone: Kassenbons & Fristen | wrnty",
+    "description": "Garantien und Kassenbons auf dem iPhone verwalten: alle Fristen im Blick, Erinnerung vor Ablauf, PDF für die Reklamation. Einmalkauf, kein Abo, kein Konto.",
+    "keywords": "Garantie App, Kassenbon App, Garantie verwalten, Kassenbons digitalisieren, Gewährleistung, Garantie Erinnerung, Kaufbeleg aufbewahren, iPhone",
+    "og_title": "wrnty – Wenn's kaputtgeht, ist der Beleg schon da.",
+    "og_description": "Garantien, Kassenbons und Ablaufdaten an einem Ort auf dem iPhone, eine Erinnerung vor jeder Frist und ein PDF für die Reklamation. Einmalkauf, kein Abo.",
+    "og_image_alt": "wrnty – Garantie- und Kassenbon-App für das iPhone",
+    "schema": {
+      "app_name": "wrnty: Garantie & Belege",
+      "description": "Garantien und Kassenbons auf dem iPhone verwalten, vor dem Ablauf einer Frist erinnert werden und ein PDF für die Reklamation exportieren. Einmalkauf, kein Abo. Die Daten bleiben auf dem Gerät.",
+      "feature_list": "Garantien verwalten, Kassenbons und Dokumente speichern, Erinnerung vor Ablauf, Widgets für Home- und Sperrbildschirm, PDF-Export für Reklamationen, iCloud-Synchronisierung, Spotlight-Suche, Speicherung auf dem Gerät",
+      "requirements": "iOS 17 oder neuer, iPhone",
+      "currency": "EUR",
+      "offer_description": "Kostenlos für bis zu 2 Einträge, mit Erinnerung vor Ablauf. Premium ist ein Einmalkauf für unbegrenzte Einträge, frei wählbaren Erinnerungszeitpunkt, iCloud-Synchronisierung, PDF-Export sowie Teilen und Drucken.",
+      "webpage_name": "wrnty – Garantie-App fürs iPhone"
+    },
+    "nav_label": "Hauptmenü",
+    "hero": {
+      "h1": "Wenn's kaputtgeht,<br><span class=\"mark\">ist der Beleg schon da.</span>",
+      "sub": "wrnty ist die Garantie-App fürs iPhone: Kassenbon, Kaufdatum und Garantiedauer an einem Ort, eine Erinnerung, bevor die Frist abläuft – und alles griffbereit, wenn Sie beim Händler reklamieren.",
+      "secondary": {
+        "href": "#zwei-fristen",
+        "text": "Gewährleistung oder Garantie? ↓"
+      },
+      "trust": [
+        "Einmalkauf, kein Abo",
+        "Ohne Konto",
+        "Daten bleiben auf dem Gerät"
+      ],
+      "shots_label": "Bildschirmfotos von wrnty",
+      "alt_detail": "Detailansicht eines iPhone 15 Pro mit Händler, Preis, Kaufdatum, 24 Monaten Garantiedauer und der verbleibenden Zeit",
+      "alt_list": "Die Garantieliste von wrnty mit dem Gesamtwert der geschützten Garantien und vier aktiven Einträgen",
+      "alt_reminder": "Mitteilung auf dem Sperrbildschirm: Die Garantie für das iPhone 15 Pro läuft bald ab, für eine Reklamation ist noch Zeit"
+    },
+    "strip": {
+      "label": "Auf einen Blick",
+      "items": [
+        [
+          "Einmalig",
+          "zahlen, nie ein Abo"
+        ],
+        [
+          "2 Jahre",
+          "Gewährleistung, die Sie nicht verschenken"
+        ],
+        [
+          "Null",
+          "Werbung, Tracking, Datenverkauf"
+        ],
+        [
+          "Deutsch",
+          "und 45 weitere Sprachen"
+        ]
+      ]
+    },
+    "know": {
+      "id": "zwei-fristen",
+      "comment": "Two clocks: German law, briefly",
+      "eyebrow": "Gut zu wissen",
+      "h2": "Bei jedem Kauf laufen <span class=\"mark\">zwei Uhren</span> – und der Bon verblasst",
+      "lede": "Die meisten Reklamationen scheitern nicht am Recht, sondern am Datum und am Beleg. So sieht es in Deutschland aus:",
+      "cards": [
+        {
+          "label": "Gesetzlich · gegen den Händler",
+          "h3": "Gewährleistung: 2 Jahre",
+          "p": "Ansprüche wegen eines Mangels verjähren bei neuer Ware in der Regel zwei Jahre nach der Übergabe (§ 438 BGB). Zeigt sich der Mangel im ersten Jahr, wird vermutet, dass er schon beim Kauf da war (§ 477 BGB) – danach müssen Sie das belegen."
+        },
+        {
+          "label": "Freiwillig · vom Hersteller",
+          "h3": "Garantie: was im Garantieschein steht",
+          "p": "Dauer, Umfang und Ablauf legt der Garantiegeber selbst fest (§ 443 BGB). Sie kommt zur Gewährleistung hinzu und ersetzt sie nicht. Oft verlangen die Bedingungen den Kaufbeleg oder eine Registrierung."
+        },
+        {
+          "label": "Der Beweis",
+          "h3": "Der Kassenbon auf Thermopapier",
+          "p": "Er ist oft genau dann unleserlich, wenn Sie ihn brauchen. Ein Foto am Kauftag kostet zehn Sekunden – und das Original legen Sie trotzdem ab, weil manche Garantien darauf bestehen."
+        }
+      ],
+      "nudge": "Ausführlich, mit allen Paragrafen: <a href=\"/de/blog/gewaehrleistung-oder-garantie/\">Gewährleistung oder Garantie – was gilt wann? →</a>"
+    },
+    "features": {
+      "eyebrow": "Funktionen",
+      "h2": "Was eine Garantie braucht – <span class=\"underline-doodle\">und nicht mehr</span>",
+      "lede": "Ein Ordner für Kassenbons funktioniert, solange Sie ihn pflegen und rechtzeitig hineinschauen. wrnty übernimmt den zweiten Teil.",
+      "cards": [
+        {
+          "h3": "Erinnerung vor dem Ablauf",
+          "p": "Sie tragen das Ablaufdatum ein, wrnty meldet sich rechtzeitig vorher – auf dem Home- und Sperrbildschirm. So reklamieren Sie, solange die Frist noch läuft."
+        },
+        {
+          "h3": "Der Beleg, mit einem Tipp",
+          "p": "Fotografieren Sie Kassenbon, Rechnung, Garantieschein und Typenschild. Auch PDFs, etwa die Rechnung aus dem Online-Shop, lassen sich anhängen."
+        },
+        {
+          "h3": "Einmal zahlen. Fertig.",
+          "p": "Keine Monatsgebühr, keine Verlängerung, keine Testphase, die heimlich zum Abo wird. Premium kaufen Sie einmal, und es bleibt Ihres."
+        },
+        {
+          "h3": "Ihre Daten bleiben Ihre",
+          "p": "Kein Konto, keine Anmeldung. Die Einträge liegen auf Ihrem Gerät und werden nur über Ihre eigene iCloud synchronisiert – sonst nirgends."
+        }
+      ],
+      "more": [
+        [
+          "Erinnerungen vor Ablauf",
+          "den Zeitpunkt wählen Sie mit Premium"
+        ],
+        [
+          "Belege &amp; Dokumente",
+          "Fotos und PDFs, so viele ein Eintrag braucht"
+        ],
+        [
+          "PDF-Export",
+          "eine saubere Unterlage für Händler und Versicherung"
+        ],
+        [
+          "iCloud-Synchronisierung",
+          "Ihre Liste über Ihre eigene iCloud, auch auf dem nächsten iPhone"
+        ],
+        [
+          "Widgets",
+          "was bald abläuft, auf Home- und Sperrbildschirm"
+        ],
+        [
+          "Spotlight-Suche",
+          "ein Produkt direkt aus der iOS-Suche öffnen"
+        ],
+        [
+          "Kategorien, Marken &amp; Seriennummern",
+          "so sortiert, wie Sie einkaufen"
+        ],
+        [
+          "Dunkelmodus &amp; VoiceOver",
+          "native iOS-App, barrierearm"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "So funktioniert's",
+      "h2": "Drei Schritte. Dann können Sie es <span class=\"mark\">vergessen</span>.",
+      "steps": [
+        {
+          "badge": "Eintragen",
+          "h3": "Bon fotografieren, Datum setzen",
+          "p": "Produkt, Händler, Kaufdatum und Garantiedauer eintippen, Foto vom Kassenbon dazu. Für die üblichen Laufzeiten gibt es Vorgaben mit einem Tipp. Die App liest den Bon nicht aus – Sie wissen also genau, was drinsteht.",
+          "alt": "Das Formular „Garantieartikel hinzufügen“ mit Produktfoto, Produktname, Marke, Händler, Kaufdatum und Preis"
+        },
+        {
+          "badge": "Erinnert werden",
+          "h3": "wrnty behält die Frist im Blick",
+          "p": "Bevor eine Garantie abläuft, erscheint eine Mitteilung. Kein Kalendereintrag, den Sie selbst anlegen müssen, und kein „das war doch erst letztes Jahr“.",
+          "alt": "Mitteilung auf dem Sperrbildschirm: Garantie läuft bald ab"
+        },
+        {
+          "badge": "Reklamieren",
+          "h3": "Alles beisammen für die Reklamation",
+          "p": "Ein Tipp zeigt Beleg, Seriennummer und Daten – oder Sie exportieren ein PDF für den Händler oder die Versicherung.",
+          "alt": "Der Bildschirm „Als PDF exportieren“ mit Artikeldetails, Artikelbildern und Belegfotos in der Vorschau"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "Auf einen Blick",
+      "h2": "Sehen, was abläuft – <span class=\"underline-doodle\">ohne die App zu öffnen</span>",
+      "lede": "Sie sollen nicht an Garantien denken müssen. Erst dann, wenn es sich lohnt.",
+      "items": [
+        [
+          "Widgets für Home- und Sperrbildschirm",
+          "Was als Nächstes abläuft und wie viele Tage bleiben."
+        ],
+        [
+          "Die Summe im Blick",
+          "Wie viel Kaufwert gerade unter Garantie steht, Eintrag für Eintrag."
+        ],
+        [
+          "Sortiert, wie Sie wollen",
+          "Nach Ablauf, Preis, Kaufdatum oder Name – was bald fällig ist, steht oben."
+        ]
+      ],
+      "alt_widget": "Ein Widget auf dem Home-Bildschirm mit den nächsten ablaufenden Garantien und der verbleibenden Zeit",
+      "alt_list": "Die Garantieliste mit Gesamtwert und dem Status jedes Eintrags"
+    },
+    "privacy": {
+      "eyebrow": "Datenschutz",
+      "h2": "Privat von Anfang an, <span class=\"underline-doodle\">nicht als Einstellung</span>",
+      "lede": "Ihre Kassenbons zeigen, was Sie besitzen und was es gekostet hat. wrnty behandelt sie entsprechend.",
+      "items": [
+        [
+          "Kein Konto, keine Anmeldung",
+          "Nichts anzulegen, nichts zu vergessen, nichts, das gehackt werden kann."
+        ],
+        [
+          "Bleibt auf Ihrem Gerät",
+          "Lokal gespeichert, synchronisiert nur über Ihre persönliche iCloud."
+        ],
+        [
+          "Keine Werbung, kein Tracking, kein Verkauf",
+          "Eventuelle Analysen sind anonym und mit einem Tipp abschaltbar. Entwickelt in der EU, DSGVO-konform."
+        ]
+      ],
+      "note": "Entwickelt in Dänemark von <strong>12F ApS</strong> (CVR 45362957), mit <a href=\"/about.html\" hreflang=\"en\">einer namentlich verantwortlichen Person</a> für jedes Wort auf dieser Website. Wir schalten keine Werbung, verkaufen keine Daten und veröffentlichen keine Bewertungen, die wir nicht bekommen haben.",
+      "alt": "Datenschutz-Bildschirm: kein Konto, keine Anmeldung, Daten bleiben auf dem Gerät, private iCloud-Synchronisierung, keine Werbung und kein Tracking"
+    },
+    "compare": {
+      "eyebrow": "Der Unterschied",
+      "h2": "Schuhkarton voller Bons vs. wrnty",
+      "lede": "Aufbewahrte Belege helfen nur, wenn Sie sie finden – und das Datum kennen, bevor es vorbei ist.",
+      "caption": "Garantien von Hand verwalten im Vergleich mit wrnty",
+      "col_manual": "Von Hand",
+      "col_us": "Mit wrnty",
+      "rows": [
+        [
+          "Den Bon nach 20 Monaten finden",
+          "Schublade, Ordner, E-Mail-Postfach",
+          "Ein Tipp auf den Eintrag"
+        ],
+        [
+          "Wissen, wann die Frist endet",
+          "Gar nicht – bis sie vorbei ist",
+          "Erinnerung vor dem Ablauf"
+        ],
+        [
+          "Lesbarer Beleg",
+          "Thermopapier, das verblasst",
+          "Foto vom Kauftag"
+        ],
+        [
+          "Unterlagen für die Reklamation",
+          "Hoffen, dass alles noch da ist",
+          "PDF in Sekunden"
+        ],
+        [
+          "Was es kostet",
+          "Ab und zu eine verpasste Reklamation",
+          "Ein Einmalkauf"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Preis",
+      "h2": "Kostenlos starten. Einmal upgraden, wenn Sie mehr brauchen.",
+      "lede": "Keine Kreditkarte zum Start, kein Countdown. Upgraden Sie erst, wenn zwei Einträge nicht mehr reichen.",
+      "free": {
+        "name": "Kostenlos",
+        "price": "0 €",
+        "note": "Genug für die zwei Dinge, die Ihnen am wichtigsten sind.",
+        "items": [
+          "Bis zu 2 Einträge",
+          "Fotos von Kassenbons &amp; Kaufbelegen",
+          "Produktdaten, Seriennummern &amp; Kategorien",
+          "Erinnerung vor Ablauf",
+          "Sortieren nach Marke, Kategorie &amp; Datum"
+        ],
+        "cta": "Kostenlos starten"
+      },
+      "premium": {
+        "flag": "Einmalig",
+        "name": "Premium",
+        "price": "Einmal zahlen",
+        "note": "Einmal kaufen, behalten. Nie ein Abo.",
+        "items": [
+          "Unbegrenzte Einträge",
+          "Erinnerungszeitpunkt frei wählen",
+          "PDF-Export für Reklamationen",
+          "iCloud-Synchronisierung, Teilen &amp; Drucken"
+        ],
+        "cta": "wrnty laden"
+      },
+      "footnote": "Premium ist ein einmaliger In-App-Kauf – den aktuellen Preis in Euro zeigt der App Store. Nie ein Abo."
+    },
+    "faq": {
+      "eyebrow": "Fragen",
+      "h2": "Berechtigte Fragen",
+      "items": [
+        {
+          "q": "Ist wrnty kostenlos?",
+          "a": "Bis zu zwei Einträge sind kostenlos, mit Belegfotos, Produktdaten, Kategorien und der Erinnerung vor Ablauf. Premium ist ein Einmalkauf ohne Abo: unbegrenzte Einträge, frei wählbarer Erinnerungszeitpunkt, iCloud-Synchronisierung, PDF-Export sowie Teilen und Drucken."
+        },
+        {
+          "q": "Ist Premium wirklich ein Einmalkauf?",
+          "a": "Ja. Sie zahlen einmal, und Premium gehört Ihnen. Es gibt keine Monatsgebühr, keine Verlängerung und keine Testphase, die stillschweigend in ein Abo übergeht. Den aktuellen Preis zeigt der App Store."
+        },
+        {
+          "q": "Brauche ich ein Konto?",
+          "a": "Nein. Es gibt keine Registrierung und keinen Login. Ihre Einträge bleiben auf Ihrem Gerät und werden nur über Ihre eigene iCloud synchronisiert, wenn Sie das einschalten."
+        },
+        {
+          "q": "Liest wrnty den Kassenbon automatisch aus?",
+          "a": "Nein. Sie tippen Produkt, Händler, Kaufdatum und Garantiedauer selbst ein und hängen ein Foto oder PDF des Belegs an. Das dauert pro Eintrag weniger als eine Minute, und Sie wissen genau, was gespeichert ist."
+        },
+        {
+          "q": "Ersetzt das Foto in der App den Original-Kassenbon?",
+          "a": "Nicht in jedem Fall. Für die gesetzliche Gewährleistung schreibt das Gesetz keine bestimmte Form des Kaufnachweises vor; die Verbraucherzentrale nennt zum Beispiel auch den Kontoauszug. Herstellergarantien dürfen in ihren Bedingungen aber den Original-Beleg verlangen. Bewahren Sie das Original deshalb auf – mehr dazu in <a href=\"/de/blog/kassenbon-verloren/\">Kassenbon verloren – was nun?</a>",
+          "schema": "Nicht in jedem Fall. Für die gesetzliche Gewährleistung schreibt das Gesetz keine bestimmte Form des Kaufnachweises vor; die Verbraucherzentrale nennt zum Beispiel auch den Kontoauszug. Herstellergarantien dürfen in ihren Bedingungen aber den Original-Beleg verlangen. Bewahren Sie das Original deshalb auf, die App hält das Datum und eine Kopie griffbereit."
+        },
+        {
+          "q": "Auf welchen Geräten läuft wrnty?",
+          "a": "Auf dem iPhone mit iOS 17 oder neuer. Über Ihre eigene iCloud bleiben die Einträge auf Ihren Geräten gleich, zum Beispiel beim Wechsel auf ein neues iPhone. Eine Android- oder Web-Version gibt es nicht. Wie wir mit Daten umgehen, steht in der <a href=\"/privacy-policy.html\" hreflang=\"en\">Datenschutzerklärung (englisch)</a>.",
+          "schema": "Auf dem iPhone mit iOS 17 oder neuer. Über Ihre eigene iCloud bleiben die Einträge auf Ihren Geräten gleich, zum Beispiel beim Wechsel auf ein neues iPhone. Eine Android- oder Web-Version gibt es nicht."
+        }
+      ]
+    },
+    "blog": {
+      "eyebrow": "Ratgeber",
+      "h2": "Ihre Rechte, <span class=\"underline-doodle\">mit Paragrafen</span>",
+      "lede": "Gewährleistung, Garantie und Kassenbon nach deutschem Recht – mit Quellen, auch wenn Sie nie eine App installieren.",
+      "all": "Alle Ratgeber →",
+      "note": "Keine Rechtsberatung – aber eine gute Vorbereitung auf das Gespräch an der Kasse."
+    },
+    "closing": {
+      "h2": "Die nächste verpasste Frist<br>kann eine teure sein.",
+      "p": "Oder es ist die Reklamation, die Sie ohne Suchen erledigen – weil etwas still die Tage mitgezählt hat. Tragen Sie ein Produkt ein und sehen Sie selbst."
+    }
+  }
+}

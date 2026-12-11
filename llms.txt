@@ -80,6 +80,12 @@ Consumer rights by country (https://wrnty.12f.dk/rights/):
 - [Your warranty rights in Denmark: reklamationsret explained](https://wrnty.12f.dk/rights/denmark/) — checked 2026-12-11.
 - [Your warranty rights in the US: Magnuson-Moss and state law](https://wrnty.12f.dk/rights/us/) — checked 2026-12-11.
 
+## Languages
+
+The app itself is localised into 46 languages. Besides English, this site has a landing page written for each of these markets (same app facts, local wording and App Store link):
+
+- [Deutsch](https://wrnty.12f.dk/de/) — `de`, blog: https://wrnty.12f.dk/de/blog/
+
 ## Deutsch
 
 German-language guides, written for German consumer law (BGB), published at https://wrnty.12f.dk/de/blog/ (RSS: https://wrnty.12f.dk/de/feed.xml). The German landing page is https://wrnty.12f.dk/de/.
