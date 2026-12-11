@@ -1067,6 +1067,12 @@ def main() -> int:
         write(ROOT / "llms-full.txt",
               replace_section(ROOT / "llms-full.txt", "## Blog", build_llms_full_region(posts)),
               args.check, changed)
+        # Brand-warranty and country-rights reference pages (data/ → warranty/, rights/).
+        # Self-contained in tools/build_guides.py; it validates its own data files.
+        import build_guides
+        guide_errors = build_guides.build(posts, card, write, args.check, changed)
+        if guide_errors:
+            raise BuildError("\n       ".join(guide_errors))
         # The hand-written pages are not generated, but they reference the
         # same assets and so need the same stamp.
         for rel in ("about.html", "contact.html", "privacy-policy.html", "404.html"):

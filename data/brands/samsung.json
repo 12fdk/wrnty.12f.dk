@@ -1,0 +1,216 @@
+{
+  "slug": "samsung",
+  "name": "Samsung",
+  "checked": "2026-12-11",
+  "intro": "Samsung's UK warranty page lists 24 months for smartphones, tablets, Galaxy Watch, refrigerators and washing machines, and 12 months for Galaxy Buds, TVs and microwaves. The warranty covers defects in materials and workmanship and asks for the original proof of purchase. In the US, Samsung's support page tells you to register the product to start a warranty repair.",
+  "products": "Galaxy phones, tablets and watches, TVs, home appliances, monitors",
+  "sources": {
+    "uk-warranty": {
+      "title": "Samsung UK - Warranty",
+      "publisher": "Samsung",
+      "url": "https://www.samsung.com/uk/support/warranty/",
+      "checked": "2026-12-11",
+      "curl_blocked": true
+    },
+    "us-warranty": {
+      "title": "Samsung US - Warranty",
+      "publisher": "Samsung",
+      "url": "https://www.samsung.com/us/support/warranty/",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Smartphone",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 24 Months"
+    },
+    {
+      "product": "Tablet",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 24 Months"
+    },
+    {
+      "product": "Galaxy Watch",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 24 Months"
+    },
+    {
+      "product": "Galaxy Buds",
+      "length": "12 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 12 Months"
+    },
+    {
+      "product": "TV",
+      "length": "12 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 12 Months"
+    },
+    {
+      "product": "Refrigerator",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty Period 24 Months"
+    },
+    {
+      "product": "Washing machine",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty Period 24 Months"
+    },
+    {
+      "product": "Microwave",
+      "length": "12 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty Period 12 Months"
+    },
+    {
+      "product": "Monitor (consumer)",
+      "length": "24 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty Period 24 Months"
+    },
+    {
+      "product": "Accessories (TV and AV)",
+      "length": "12 months",
+      "region": "UK",
+      "note": "Standard manufacturer warranty.",
+      "source": "uk-warranty",
+      "evidence": "Warranty period 12 Months"
+    },
+    {
+      "product": "Smartphones, tablets and wearables bought abroad",
+      "length": "1 year",
+      "region": "US",
+      "note": "For foreign-purchased devices brought to the US.",
+      "source": "us-warranty",
+      "evidence": "The limited warranty period of 1 year will apply, regardless of the warranty period of the country where the product was first sold."
+    }
+  ],
+  "covered": [
+    {
+      "text": "The UK warranty covers defects in materials and workmanship.",
+      "source": "uk-warranty",
+      "evidence": "The warranty covers defects in materials and workmanship."
+    },
+    {
+      "text": "For the UK warranty, the original proof of purchase is required, and the period runs from first purchase.",
+      "source": "uk-warranty",
+      "evidence": "the original proof of purchase will be required"
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Specific exclusions are listed on the warranty card and information that come with the product, so check them before booking service.",
+      "source": "uk-warranty",
+      "evidence": "The warranty card and warranty information included with the product will state specific exclusions to the warranty"
+    },
+    {
+      "text": "In the US, repair may cost you money if the warranty does not apply or has expired.",
+      "source": "us-warranty",
+      "evidence": "if the warranty does not apply or has expired"
+    }
+  ],
+  "registration": [
+    {
+      "text": "UK: some promotional extended warranties, such as the 5-year home appliance warranty, need registration within 90 days of purchase.",
+      "source": "uk-warranty",
+      "evidence": "5 Year Warranty Registration required within 90 days from purchase."
+    },
+    {
+      "text": "US: Samsung asks you to register the product to start the warranty repair process.",
+      "source": "us-warranty",
+      "evidence": "Please register your product to start the warranty repair process."
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "UK: the original proof of purchase is required, and the serial number on the product must be complete and undamaged.",
+      "source": "uk-warranty",
+      "evidence": "the serial number affixed to the product must be complete and undamaged."
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "UK: try Samsung's online troubleshooter first.",
+      "source": "uk-warranty",
+      "evidence": "Try our online troubleshooter to resolve the problem."
+    },
+    {
+      "text": "UK: book a repair online, or contact Samsung through the Contact Us section.",
+      "source": "uk-warranty",
+      "evidence": "you can book a repair online too."
+    },
+    {
+      "text": "US: register the product, then open My Page and Products, choose View Product Details and use the Request Service button.",
+      "source": "us-warranty",
+      "evidence": "Please register your product to start the warranty repair process."
+    },
+    {
+      "text": "Have your original proof of purchase and an intact serial number ready.",
+      "source": "uk-warranty",
+      "evidence": "the original proof of purchase will be required"
+    }
+  ],
+  "contact": [
+    {
+      "label": "Samsung UK contact",
+      "url": "https://www.samsung.com/uk/support/contact/",
+      "source": "uk-warranty",
+      "evidence": "To obtain assistance under the warranty, please contact Samsung using the details in the Contact Us section"
+    },
+    {
+      "label": "Samsung US support (chat and Samsung Members)",
+      "url": "https://www.samsung.com/us/support/warranty/",
+      "source": "us-warranty",
+      "evidence": "Contact us online through chat and get support from an expert"
+    }
+  ],
+  "regional": [
+    {
+      "region": "Bought abroad",
+      "text": "Promotional warranty extensions are tied to a country and generally cannot be claimed elsewhere. In the US, warranty service for foreign-purchased products may be limited to the country of first sale.",
+      "source": "uk-warranty",
+      "evidence": "cannot be claimed in countries other than the promoting country"
+    }
+  ],
+  "extras": [
+    {
+      "text": "Samsung runs a separate Samsung Care Plus protection plan; the US page links to it for starting a claim.",
+      "source": "us-warranty",
+      "evidence": "To check the status of your Samsung Care Plus warranty or start a claim"
+    }
+  ],
+  "related": [
+    "do-you-need-to-register-a-product",
+    "how-long-is-the-warranty-on-common-things",
+    "how-to-make-a-warranty-claim"
+  ],
+  "rights": [
+    "uk",
+    "us",
+    "eu"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "sonos",
+  "name": "Sonos",
+  "checked": "2026-12-11",
+  "intro": "Sonos gives a limited warranty against defects in materials and workmanship. The term is one year in the US and two years in the UK and Ireland, counted from the original purchase. Sonos decides whether to repair, replace or refund, and the US terms say the warranty only applies if you bought from Sonos or an authorised seller (with a carve-out for consumer products).",
+  "products": "Sonos speakers, soundbars, subwoofers, Amp and Port",
+  "sources": {
+    "us-terms": {
+      "title": "Sonos Terms of Use, License and Warranty Agreement (US)",
+      "publisher": "Sonos",
+      "url": "https://www.sonos.com/en-us/legal/terms-of-use",
+      "checked": "2026-12-11"
+    },
+    "uk-terms": {
+      "title": "Sonos Terms of Use, License and Warranty Agreement (UK)",
+      "publisher": "Sonos",
+      "url": "https://www.sonos.com/en-gb/legal/terms-of-use",
+      "checked": "2026-12-11"
+    },
+    "ie-terms": {
+      "title": "Sonos Terms of Use, License and Warranty Agreement (Ireland)",
+      "publisher": "Sonos",
+      "url": "https://www.sonos.com/en-ie/legal/terms-of-use",
+      "checked": "2026-12-11"
+    },
+    "support": {
+      "title": "The Sonos Warranty",
+      "publisher": "Sonos",
+      "url": "https://support.sonos.com/en-us/article/the-sonos-warranty",
+      "checked": "2026-12-11"
+    },
+    "extension": {
+      "title": "Sonos' Warranty Extension - October 1, 2024",
+      "publisher": "Sonos",
+      "url": "https://support.sonos.com/en-us/article/sonos-warranty-extension-october-1-2024",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "Sonos products (standard warranty)",
+      "length": "1 year",
+      "region": "US",
+      "note": "From the date of original purchase.",
+      "source": "us-terms",
+      "evidence": "for a period of one (1) year after the date of original purchase of the Product, the Product will be free from defects in materials and workmanship."
+    },
+    {
+      "product": "Sonos products (standard warranty)",
+      "length": "2 years",
+      "region": "UK",
+      "note": "From the date of original purchase.",
+      "source": "uk-terms",
+      "evidence": "for a period of two (2) years after the date of original purchase of the Product, the Product will be free from defects in materials and workmanship."
+    },
+    {
+      "product": "Sonos products (standard warranty)",
+      "length": "2 years",
+      "region": "Ireland",
+      "note": "From the date of original purchase.",
+      "source": "ie-terms",
+      "evidence": "for a period of two (2) years after the date of original purchase of the Product, the Product will be free from defects in materials and workmanship."
+    }
+  ],
+  "covered": [
+    {
+      "text": "Defects in materials and workmanship in the product during the warranty period.",
+      "source": "us-terms",
+      "evidence": "the Product will be free from defects in materials and workmanship."
+    },
+    {
+      "text": "If a defect is covered, Sonos chooses between repair or replacement, and refunds what you paid (less an amount for your prior use) only if neither is reasonably available.",
+      "source": "us-terms",
+      "evidence": "REPAIR OR REPLACEMENT OF THE PRODUCT, OR, IF NEITHER OF THE FOREGOING ARE REASONABLY AVAILABLE, A REFUND OF THE AMOUNT YOU PAID, LESS AMOUNTS ATTRIBUTABLE TO YOUR PRIOR USE"
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Problems caused by not installing the bug fixes or error corrections Sonos releases.",
+      "source": "us-terms",
+      "evidence": "Your failure to implement all bug fixes or error corrections to the Product which are made available by Sonos"
+    },
+    {
+      "text": "Problems caused by using the product in a way it was not designed for or that the agreement does not authorise.",
+      "source": "us-terms",
+      "evidence": "any use of the Product in a manner for which it was not designed or as not authorized under this Agreement"
+    },
+    {
+      "text": "Problems caused by using it with other hardware or products not supplied by Sonos where that use is inconsistent with Sonos documentation.",
+      "source": "us-terms",
+      "evidence": "any use of the Product with other products, hardware or products not supplied by, and inconsistent with the documentation provided by, Sonos"
+    },
+    {
+      "text": "In the US, buying from anyone other than Sonos, an authorised dealer or an authorised online reseller voids the warranty, new or used. The same page says this limit does not apply to the extent the product is a 'consumer product' under the Magnuson-Moss Warranty Act.",
+      "source": "us-terms",
+      "evidence": "Purchase of a Product from or through anyone (including any retailer, reseller, or any online source) other than Sonos, an authorized dealer, or authorized online reseller VOIDS any otherwise applicable warranty"
+    }
+  ],
+  "registration": [
+    {
+      "text": "Setting up a product in the Sonos app asks you to create an account and register the product. The page does not say the warranty depends on registering.",
+      "source": "us-terms",
+      "evidence": "during the set-up process, the Sonos App will ask You to set up an account and register Your Product with Sonos."
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "The warranty runs from the original purchase date, so keep the receipt or order confirmation that shows it. Sonos's terms do not list which documents it accepts.",
+      "source": "us-terms",
+      "evidence": "for a period of one (1) year after the date of original purchase of the Product"
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "Check you bought the product from Sonos, an authorised dealer or an authorised online reseller (US terms).",
+      "source": "us-terms",
+      "evidence": "Sonos exclusively sells its Products either directly or through authorized dealers and authorized online resellers."
+    },
+    {
+      "text": "Contact Sonos Support about the problem. Sonos says its technicians can help by phone or live chat.",
+      "source": "support",
+      "evidence": "Contact Sonos Support if you have questions about the warranty or if you’re experiencing any issues with your Sonos products."
+    },
+    {
+      "text": "Sonos then repairs or replaces the product at its discretion, or refunds you if neither is reasonably available.",
+      "source": "us-terms",
+      "evidence": "AT SONOS’ SOLE DISCRETION, REPAIR OR REPLACEMENT OF THE PRODUCT"
+    }
+  ],
+  "contact": [
+    {
+      "label": "Sonos Support (phone or live chat)",
+      "url": "https://support.sonos.com/en-us/article/the-sonos-warranty",
+      "source": "support",
+      "evidence": "Our technicians can help over the phone or with a live chat."
+    }
+  ],
+  "regional": [
+    {
+      "region": "UK / Ireland",
+      "text": "The warranty is two years rather than one, and Sonos says it sits alongside your statutory consumer rights.",
+      "source": "uk-terms",
+      "evidence": "IF YOU ARE A CONSUMER, THIS WARRANTY IS IN ADDITION TO AND DOES NOT AFFECT YOUR STATUTORY RIGHTS."
+    },
+    {
+      "region": "US",
+      "text": "Sonos's remedy limits are stated to be subject to mandatory consumer protection laws.",
+      "source": "us-terms",
+      "evidence": "SUBJECT TO ANY MANDATORY CONSUMER PROTECTION LAWS TO THE CONTRARY"
+    }
+  ],
+  "extras": [
+    {
+      "text": "In 2024 Sonos added one year to the warranty on some products (Arc, Beam, Ray, Five, One, One SL, Era 300, Era 100, Sub, Sub Mini, Port, Amp) bought in set date windows. It does not cover portable products, wearables or third-party products.",
+      "source": "extension",
+      "evidence": "does not apply to Sonos' portable products, wearable products, or any third-party products"
+    },
+    {
+      "text": "The extension window for the UK and EU runs from 2 October 2022 to 1 October 2024; for other countries including the US it runs from 2 October 2023 to 1 October 2024.",
+      "source": "extension",
+      "evidence": "in the UK, European Union, Guernsey, Jersey, Norway, and Switzerland between October 2, 2022, and October 1, 2024"
+    }
+  ],
+  "related": [
+    "how-long-is-the-warranty-on-common-things",
+    "what-counts-as-proof-of-purchase",
+    "how-to-make-a-warranty-claim"
+  ],
+  "rights": [
+    "us",
+    "uk",
+    "eu"
+  ]
+}

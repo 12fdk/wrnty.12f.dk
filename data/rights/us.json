@@ -1,0 +1,232 @@
+{
+  "slug": "us",
+  "name": "the US",
+  "label": "United States",
+  "title": "Your warranty rights in the US: Magnuson-Moss and state law",
+  "metaTitle": "US warranty rights: Magnuson-Moss and state law | wrnty",
+  "description": "US warranty rights: no federal minimum warranty, full vs limited warranties under Magnuson-Moss, implied warranties under state law, and where to complain.",
+  "checked": "2026-12-11",
+  "scope": "Federal law (the Magnuson-Moss Warranty Act) sets rules for written warranties. Implied warranties come from state law, so the details vary by state.",
+  "answer": "The US has no federal minimum warranty: a seller does not have to give one. If a company does give a written warranty, the Magnuson-Moss Warranty Act says it must be labelled full or limited and it cannot then disclaim the implied warranties that state law gives you. How long those implied warranties last, and whether as-is sales are allowed, varies by state.",
+  "sources": {
+    "ftcguide": {
+      "title": "Businessperson's Guide to Federal Warranty Law",
+      "publisher": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law",
+      "checked": "2026-12-11"
+    },
+    "ftcwarr": {
+      "title": "Warranties (consumer advice)",
+      "publisher": "Federal Trade Commission",
+      "url": "https://consumer.ftc.gov/articles/warranties",
+      "checked": "2026-12-11"
+    },
+    "usc2304": {
+      "title": "15 U.S. Code § 2304 — Federal minimum standards for warranties",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/uscode/text/15/2304",
+      "checked": "2026-12-11"
+    },
+    "usc2308": {
+      "title": "15 U.S. Code § 2308 — Implied warranties",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/uscode/text/15/2308",
+      "checked": "2026-12-11"
+    },
+    "ucc2314": {
+      "title": "UCC § 2-314 — Implied warranty: merchantability",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/ucc/2/2-314",
+      "checked": "2026-12-11"
+    },
+    "ucc2725": {
+      "title": "UCC § 2-725 — Statute of limitations in contracts for sale",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/ucc/2/2-725",
+      "checked": "2026-12-11"
+    }
+  },
+  "glance": [
+    {
+      "label": "Federal minimum warranty",
+      "value": "None: a written warranty is optional",
+      "source": "ftcguide",
+      "evidence": "The Act does not require any business to provide a written warranty."
+    },
+    {
+      "label": "Implied warranties",
+      "value": "Created by state law; the product must do what it is supposed to do",
+      "source": "ftcwarr",
+      "evidence": "A 'warranty of merchantability' means the seller promises that a product will do what it's supposed to do."
+    },
+    {
+      "label": "How long implied warranties last",
+      "value": "Varies by state; up to four years in some",
+      "source": "ftcwarr",
+      "evidence": "Implied warranties last as long as four years in some states."
+    },
+    {
+      "label": "Written warranty given?",
+      "value": "Then implied warranties cannot be disclaimed, only limited in time under a limited warranty",
+      "source": "usc2308",
+      "evidence": "No supplier may disclaim or modify (except as provided in subsection (b)) any implied warranty to a consumer ... if (1) such supplier makes any written warranty to the consumer"
+    },
+    {
+      "label": "Full vs limited",
+      "value": "Every written warranty must be labelled one or the other",
+      "source": "ftcguide",
+      "evidence": "'Full Warranty' means the coverage meets the federal minimum standards for comprehensive warranties"
+    },
+    {
+      "label": "Who you claim from",
+      "value": "The seller first, then the warrantor (usually the maker)",
+      "source": "ftcwarr",
+      "evidence": "write to the manufacturer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Does a US company have to give you a warranty?",
+      "points": [
+        {
+          "text": "No. The Magnuson-Moss Warranty Act does not require any business to offer a written warranty. Its rules apply once a company chooses to give one.",
+          "source": "ftcguide",
+          "evidence": "The Act does not require any business to provide a written warranty."
+        },
+        {
+          "text": "For products that cost more than $15, written warranties must be available for you to read before you buy, in the store or on request.",
+          "source": "ftcguide",
+          "evidence": "requires that written warranties on consumer products costing more than $15 be available to consumers before they buy"
+        }
+      ]
+    },
+    {
+      "heading": "What is the difference between a full and a limited warranty?",
+      "points": [
+        {
+          "text": "A full warranty meets the federal minimum standards. The warrantor must fix the product within a reasonable time and without charge.",
+          "source": "usc2304",
+          "evidence": "within a reasonable time and without charge"
+        },
+        {
+          "text": "Under a full warranty, if the defect remains after a reasonable number of attempts to fix it, you can choose a refund or a replacement without charge.",
+          "source": "usc2304",
+          "evidence": "after a reasonable number of attempts"
+        },
+        {
+          "text": "A full warranty cannot make you do anything except notify the company to get a remedy, unless the company can show the extra duty is reasonable. Requiring a registration card is not allowed in a full warranty.",
+          "source": "ftcguide",
+          "evidence": "Requiring customers to return a registration card is an unreasonable duty that is not allowed in a full warranty."
+        },
+        {
+          "text": "A warranty that falls short of any of those standards must be labelled limited. A limited warranty can, for example, require registration, so read what it covers and what it asks of you.",
+          "source": "ftcguide",
+          "evidence": "'Full Warranty' means the coverage meets the federal minimum standards for comprehensive warranties"
+        }
+      ]
+    },
+    {
+      "heading": "What are implied warranties?",
+      "points": [
+        {
+          "text": "When a merchant sells goods of a kind it deals in, the law implies a promise that they are merchantable: fit for the ordinary purposes such goods are used for.",
+          "source": "ucc2314",
+          "evidence": "a warranty that the goods shall be merchantable is implied in a contract for their sale if the seller is a merchant with respect to goods of that kind"
+        },
+        {
+          "text": "If the seller advises you that a product suits a particular job, there is also an implied warranty that it is fit for that purpose.",
+          "source": "ftcwarr",
+          "evidence": "warranty of fitness for a particular purpose"
+        },
+        {
+          "text": "Implied warranties come from state law. Whether a seller can sell 'as is' and remove them depends on your state.",
+          "source": "ftcguide",
+          "evidence": "Implied warranties are unspoken, unwritten promises, created by state law."
+        },
+        {
+          "text": "A company that gives a written warranty, or sells you a service contract at the time of sale or within 90 days, cannot disclaim implied warranties. Under a limited warranty it may only limit their duration to that of the written warranty, if it says so clearly and prominently.",
+          "source": "usc2308",
+          "evidence": "implied warranties may be limited in duration to the duration of a written warranty of reasonable duration, if such limitation is conscionable and is set forth in clear and unmistakable language"
+        }
+      ]
+    },
+    {
+      "heading": "How long do you have to bring a claim?",
+      "points": [
+        {
+          "text": "This is set by each state. The model Uniform Commercial Code text says four years from delivery for breach of a sales contract, and lets the parties shorten it to no less than one year. Your state's version may differ.",
+          "source": "ucc2725",
+          "evidence": "An action for breach of any contract for sale must be commenced within four years after the cause of action has accrued. By the original agreement the parties may reduce the period of limitation to not less than one year"
+        },
+        {
+          "text": "If you report a defect during the warranty period and it is not fixed properly, the company must still correct it, even if the warranty expires before the repair is done.",
+          "source": "ftcwarr",
+          "evidence": "the company must correct the problem, even if your warranty expires before the product is fixed"
+        }
+      ]
+    },
+    {
+      "heading": "What should you keep?",
+      "points": [
+        {
+          "text": "Keep the receipt with a copy of the warranty: it proves the purchase date and that you are the original owner.",
+          "source": "ftcwarr",
+          "evidence": "The receipt proves the date you bought the product and that you're the original product owner."
+        },
+        {
+          "text": "Some limited warranties require a registration card before they will give warranty service, so check the terms when you buy.",
+          "source": "ftcwarr",
+          "evidence": "sometimes you'll have to return a product registration card first to qualify for warranty service"
+        }
+      ]
+    }
+  ],
+  "complain": [
+    {
+      "name": "The seller",
+      "text": "Contact the store first and explain the problem.",
+      "source": "ftcwarr",
+      "evidence": "Contact the seller first."
+    },
+    {
+      "name": "The manufacturer, in writing",
+      "text": "If the seller does not resolve it, write to the manufacturer, ideally by certified mail with a return receipt, and keep copies.",
+      "source": "ftcwarr",
+      "evidence": "write to the manufacturer"
+    },
+    {
+      "name": "Your state attorney general and the FTC",
+      "text": "If the company still will not resolve it, report it to the FTC and to your state attorney general.",
+      "url": "https://reportfraud.ftc.gov/",
+      "source": "ftcwarr",
+      "evidence": "report it to the FTC at ReportFraud.ftc.gov and to your state attorney general"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a minimum warranty period in the US?",
+      "answer": "No. Federal law does not require a business to give a written warranty at all. What you always have, unless lawfully excluded, are implied warranties under state law, and those vary by state.",
+      "source": "ftcguide"
+    },
+    {
+      "question": "Can a warranty be voided if I don't register the product?",
+      "answer": "A full warranty cannot require a registration card. A limited warranty can, so check its terms; the FTC notes that some warranties require the card before giving service.",
+      "source": "ftcguide"
+    },
+    {
+      "question": "What does limited warranty mean?",
+      "answer": "It means the warranty does not meet every federal standard for a full warranty, for example it may charge for labour, require registration, or limit implied warranties to the warranty period.",
+      "source": "ftcguide"
+    },
+    {
+      "question": "Does the US have the same 2-year rule as the EU?",
+      "answer": "No. There is no federal statutory guarantee period. Your protection comes from any written warranty plus implied warranties under your state's law, which may last up to four years in some states.",
+      "source": "ftcwarr"
+    }
+  ],
+  "related": [
+    "how-to-make-a-warranty-claim",
+    "do-you-need-to-register-a-product",
+    "is-an-extended-warranty-worth-it"
+  ]
+}

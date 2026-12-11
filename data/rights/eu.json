@@ -1,0 +1,80 @@
+{
+  "slug": "eu",
+  "name": "the EU",
+  "label": "European Union",
+  "title": "Your warranty rights in the EU: the 2-year legal guarantee",
+  "metaTitle": "EU warranty rights: the 2-year legal guarantee | wrnty",
+  "description": "The EU minimum: a 2-year legal guarantee from the seller, a 1-year burden-of-proof rule, repair or replacement first, and 12 extra months after a repair.",
+  "checked": "2026-12-11",
+  "scope": "The minimum set by EU law for every member state. Many countries go further, so read this with your own country's rules.",
+  "answer": "In every EU country the seller, not the maker, must put right goods that were faulty when you got them, for at least two years from delivery. If the fault shows up in the first year it is presumed to have been there from the start. You can choose repair or replacement, free of charge; a refund or price cut comes after that fails. Countries may give you more.",
+  "sources": {
+    "dir771": {"title": "Directive (EU) 2019/771 on contracts for the sale of goods", "publisher": "EUR-Lex", "url": "https://eur-lex.europa.eu/eli/dir/2019/771/oj", "checked": "2026-12-11"},
+    "dir1799": {"title": "Directive (EU) 2024/1799 on promoting the repair of goods (amends 2019/771)", "publisher": "EUR-Lex", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024L1799", "checked": "2026-12-11"},
+    "youreurope": {"title": "Guarantees and returns (Your Europe)", "publisher": "European Commission", "url": "https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/index_en.htm", "checked": "2026-12-11"}
+  },
+  "glance": [
+    {"label": "Legal guarantee", "value": "At least 2 years from delivery", "source": "dir771", "evidence": "Article 10(1): The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time."},
+    {"label": "Who you claim from", "value": "The seller you bought from", "source": "youreurope", "evidence": "the seller must repair or replace them at no cost"},
+    {"label": "Burden of proof", "value": "On the seller for faults appearing in the first year (some countries: two years)", "source": "dir771", "evidence": "Article 11(1) and 11(2): presumed to have existed at the time when the goods were delivered ... Member States may ... apply a period of two years"},
+    {"label": "Remedies", "value": "Repair or replacement first, your choice; then a price cut or refund", "source": "dir771", "evidence": "Article 13(1)-(2): brought into conformity or to receive a proportionate reduction in the price ... the consumer may choose between repair and replacement"},
+    {"label": "After a repair", "value": "The guarantee is extended once by 12 months (contracts concluded after 31 July 2026)", "source": "dir1799", "evidence": "Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months."},
+    {"label": "Second-hand goods", "value": "Covered when bought from a trader; can be shortened by agreement, but not below 1 year", "source": "youreurope", "evidence": "you may agree on a shorter period, but it cannot be under 1 year"}
+  ],
+  "sections": [
+    {
+      "heading": "Who do you claim from, the shop or the maker?",
+      "points": [
+        {"text": "The legal guarantee is owed by the seller: the shop or web store you paid. It is the seller who must repair or replace faulty goods at no cost to you.", "source": "youreurope", "evidence": "the seller must repair or replace them at no cost"},
+        {"text": "A maker's warranty (the law calls it a commercial guarantee) is an extra promise on top. It binds whoever gave it, on the terms it states, and it can never reduce your two-year rights against the seller.", "source": "youreurope", "evidence": "can never exclude or reduce your rights under the minimum 2-year guarantee"},
+        {"text": "So when a maker's one-year warranty has run out, a fault that was present at delivery can still be the seller's problem in year two.", "source": "dir771", "evidence": "Article 10(1): any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years"}
+      ]
+    },
+    {
+      "heading": "What does the burden-of-proof rule mean in practice?",
+      "points": [
+        {"text": "If a fault appears within one year of delivery, it is presumed to have existed at delivery. The seller has to prove otherwise, for example that you damaged it.", "source": "dir771", "evidence": "Article 11(1): presumed to have existed at the time when the goods were delivered"},
+        {"text": "Member states may stretch that presumption to two years. After it ends, you may have to show the fault was there from the start, which is where a repair report or an expert's note helps.", "source": "dir771", "evidence": "Article 11(2): Member States may maintain or introduce a period of two years from the time when the goods were delivered"}
+      ]
+    },
+    {
+      "heading": "What can you ask for?",
+      "points": [
+        {"text": "First, repair or replacement, and you choose which, unless your choice is impossible or disproportionately expensive for the seller compared with the other.", "source": "dir771", "evidence": "Article 13(2): the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or ... impose costs on the seller that would be disproportionate"},
+        {"text": "The repair or replacement must be free of charge, done within a reasonable time and without significant inconvenience to you.", "source": "dir771", "evidence": "Article 14(1): free of charge; within a reasonable period of time ...; and without any significant inconvenience to the consumer"},
+        {"text": "If the seller refuses, fails, or the fault is serious, you can move to a proportionate price reduction or end the contract and get your money back.", "source": "dir771", "evidence": "Article 13(4): the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity"},
+        {"text": "Ending the contract is done by telling the seller. You return the goods at the seller's expense and the seller refunds the price.", "source": "dir771", "evidence": "Article 16(1): by means of a statement to the seller expressing the decision to terminate the sales contract"}
+      ]
+    },
+    {
+      "heading": "Is there a deadline for telling the seller?",
+      "points": [
+        {"text": "EU law lets member states require you to tell the seller about a fault within a set period, which must be at least two months from when you noticed it. Not every country uses this, so check yours, and in any case report a fault promptly and in writing.", "source": "dir771", "evidence": "Article 12: the consumer has to inform the seller of a lack of conformity within a period of at least 2 months"}
+      ]
+    },
+    {
+      "heading": "What changed in 2026?",
+      "points": [
+        {"text": "The EU repair directive amends the sale-of-goods rules: when a fault is fixed by repair, the seller's liability period is extended once by 12 months.", "source": "dir1799", "evidence": "the liability period shall be extended once by 12 months"},
+        {"text": "It applies to sales contracts concluded after 31 July 2026, so it matters for things you bought from August 2026 onward, and countries had to apply it from that date.", "source": "dir1799", "evidence": "Article 21: Article 16 of this Directive shall not apply to sales contracts concluded before 31 July 2026."}
+      ]
+    },
+    {
+      "heading": "Can your country give you more?",
+      "points": [
+        {"text": "Yes. The directive sets a floor, and member states may keep or introduce longer time limits. Some EU countries already have a longer legal guarantee.", "source": "youreurope", "evidence": "Some EU countries have a longer legal guarantee period"}
+      ]
+    }
+  ],
+  "complain": [
+    {"name": "The seller, in writing", "text": "Start with the shop or web store. Describe the fault, when it appeared and what you want (repair or replacement), and keep a copy.", "source": "youreurope", "evidence": "the seller must repair or replace them at no cost"},
+    {"name": "European Consumer Centre in your country", "text": "Free help when the seller is in another EU country.", "url": "https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/index_en.htm", "source": "youreurope", "evidence": "the European Consumer Centre in your country can help"}
+  ],
+  "faq": [
+    {"question": "Is the EU legal guarantee the same as the manufacturer's warranty?", "answer": "No. The legal guarantee is a right against the seller that lasts at least two years and costs nothing. A manufacturer's warranty is a voluntary extra promise on its own terms, and it can never reduce the legal guarantee.", "source": "youreurope"},
+    {"question": "Does the two years start when I pay or when I get the item?", "answer": "From delivery: the seller is liable for faults present when the goods were delivered that become apparent within two years of that time.", "source": "dir771"},
+    {"question": "Do I have to prove the fault was there from the start?", "answer": "Not in the first year after delivery. A fault that appears in that year is presumed to have existed at delivery unless the seller proves otherwise. Some countries extend that to two years.", "source": "dir771"},
+    {"question": "Does a repair give me more time?", "answer": "For sales contracts concluded after 31 July 2026, yes: when a fault is fixed by repair, the seller's liability period is extended once by 12 months.", "source": "dir1799"}
+  ],
+  "related": ["consumer-rights-when-something-breaks", "how-to-make-a-warranty-claim", "what-counts-as-proof-of-purchase"]
+}

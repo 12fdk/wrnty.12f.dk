@@ -1,0 +1,169 @@
+{
+  "slug": "lg",
+  "name": "LG",
+  "checked": "2026-12-11",
+  "intro": "LG's UK warranty page gives 12 months on TVs, 24 months on washers, dryers, fridge freezers and monitors, and 36 months on projectors, with some longer parts-only cover on specific components. The warranty is valid only with the original invoice or receipt and a readable serial number. Routine maintenance, wear and tear, misuse and transport costs are not covered.",
+  "products": "TVs, soundbars, monitors, projectors, washers, dryers, fridge freezers, dishwashers",
+  "sources": {
+    "uk": {
+      "title": "LG UK - Warranty Information",
+      "publisher": "LG Electronics",
+      "url": "https://www.lg.com/uk/support/warranty-information/",
+      "checked": "2026-12-11"
+    }
+  },
+  "lengths": [
+    {
+      "product": "TVs",
+      "length": "12 months (labour and parts)",
+      "region": "UK",
+      "note": "Plus a 5-year premium OLED panel warranty on LG G, M, W, Z OLED TVs, panel only.",
+      "source": "uk",
+      "evidence": "Labour : 12 Months Parts : 12 Months"
+    },
+    {
+      "product": "Washers and dryers",
+      "length": "24 months (labour and parts)",
+      "region": "UK",
+      "note": "10-year parts warranty on the direct drive motor (washer) and dual inverter compressor/motor (dryer) only.",
+      "source": "uk",
+      "evidence": "Dryers Warranty Period Labour : 24 Months Parts : 24 Months"
+    },
+    {
+      "product": "Fridge freezers",
+      "length": "24 months (labour and parts)",
+      "region": "UK",
+      "note": "Longer parts cover on specific parts, per the page.",
+      "source": "uk",
+      "evidence": "Labour : 24 Months Parts : 24 Months"
+    },
+    {
+      "product": "Soundbars and speakers",
+      "length": "12 or 24 months",
+      "region": "UK",
+      "note": "The page gives 12/24 months; check which applies to your model.",
+      "source": "uk",
+      "evidence": "Soundbars/Speakers Warranty Period Labour : 12/24 Months"
+    },
+    {
+      "product": "Monitors",
+      "length": "24 months (labour and parts)",
+      "region": "UK",
+      "note": "",
+      "source": "uk",
+      "evidence": "Labour : 24 Months Parts : 24 Months"
+    },
+    {
+      "product": "Projectors",
+      "length": "36 months (labour and parts)",
+      "region": "UK",
+      "note": "",
+      "source": "uk",
+      "evidence": "Labour : 36 Months Parts : 36 Months"
+    }
+  ],
+  "covered": [
+    {
+      "text": "LG guarantees free repair of its products within the warranty period through its Authorised Service Centers.",
+      "source": "uk",
+      "evidence": "LG Electronics guarantees free repair service to its products within the warranty period through its Authorised Service Centers."
+    },
+    {
+      "text": "Replacement units or parts may be new or remanufactured service exchanges equivalent to new in performance and reliability.",
+      "source": "uk",
+      "evidence": "Replacement Unit or Parts may be new or remanufactured service exchanges that are equivalent to new in performance and reliability."
+    },
+    {
+      "text": "The 5-year OLED cover applies to the panel only; after the 12-month product warranty you are charged for labour.",
+      "source": "uk",
+      "evidence": "this extended warranty is applicable to the panel only."
+    },
+    {
+      "text": "The 10-year washer and dryer cover applies to specific parts only.",
+      "source": "uk",
+      "evidence": "this extended parts warranty is applicable on specific parts only"
+    }
+  ],
+  "not_covered": [
+    {
+      "text": "Periodic check-ups, maintenance, and repair or replacement of parts due to normal wear and tear.",
+      "source": "uk",
+      "evidence": "Periodic check ups, maintenance and repair or replacement of parts due to normal wear and tear."
+    },
+    {
+      "text": "Cost of transport, removal or installation of the product.",
+      "source": "uk",
+      "evidence": "Cost relating to transport, removal or installation of the product."
+    },
+    {
+      "text": "Misuse, including not using the product for its normal purposes, and incorrect installation.",
+      "source": "uk",
+      "evidence": "Misuse, including failure to use the product for its normal purposes or incorrect installation."
+    },
+    {
+      "text": "Damage from lightning, water, fire, acts of God, war, incorrect mains voltage, poor ventilation or other causes beyond LG's reasonable control.",
+      "source": "uk",
+      "evidence": "Damage caused by Lightning, Water, Fire, Acts of God, War, Public Disturbances, incorrect mains voltage"
+    }
+  ],
+  "registration": [
+    {
+      "text": "To get the free extended warranty you register within 90 days of purchase and upload proof of purchase.",
+      "source": "uk",
+      "evidence": "you simply register your product within 90 days of purchase as usual on our site, then upload your proof of purchase to complete your application."
+    }
+  ],
+  "proof_of_purchase": [
+    {
+      "text": "The warranty is valid only with the original invoice, sales receipt or confirmation from LGE UK of the warranty period.",
+      "source": "uk",
+      "evidence": "only valid when accompanied by the original invoice, sales receipt or confirmation from LGE UK of the warranty period."
+    },
+    {
+      "text": "If the serial number is defaced, missing or illegible, the LGE UK warranty is void and you should contact the dealer.",
+      "source": "uk",
+      "evidence": "If the serial number is defaced, missing or illegible, the warranty with LGE UK is null and void."
+    }
+  ],
+  "how_to_claim": [
+    {
+      "text": "Check the warranty period for your product type on LG's warranty page; terms differ by product.",
+      "source": "uk",
+      "evidence": "Each LG product has a different set of warranty conditions, so please refer to information below."
+    },
+    {
+      "text": "Keep the original invoice or receipt and make sure the serial number is readable.",
+      "source": "uk",
+      "evidence": "only valid when accompanied by the original invoice, sales receipt"
+    },
+    {
+      "text": "Repairs are done through LG Authorised Service Centers; the page links a Repair Request form to start one.",
+      "source": "uk",
+      "evidence": "free repair service to its products within the warranty period through its Authorised Service Centers"
+    },
+    {
+      "text": "Register within 90 days if you want to claim a free extended warranty.",
+      "source": "uk",
+      "evidence": "register your product within 90 days of purchase"
+    }
+  ],
+  "contact": [],
+  "regional": [
+    {
+      "region": "UK",
+      "text": "LG's UK page says each product has its own warranty conditions, so check the entry for your product type rather than assuming one term.",
+      "source": "uk",
+      "evidence": "Each LG product has a different set of warranty conditions, so please refer to information below."
+    }
+  ],
+  "extras": [],
+  "related": [
+    "do-you-need-to-register-a-product",
+    "how-long-is-the-warranty-on-common-things",
+    "what-counts-as-proof-of-purchase"
+  ],
+  "rights": [
+    "uk",
+    "eu"
+  ]
+}

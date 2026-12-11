@@ -1,0 +1,88 @@
+{
+  "slug": "uk",
+  "name": "the UK",
+  "label": "United Kingdom",
+  "title": "Your warranty rights in the UK: the Consumer Rights Act",
+  "metaTitle": "UK warranty rights: the Consumer Rights Act | wrnty",
+  "description": "How the Consumer Rights Act 2015 works when something breaks: the 30-day right to reject, repair or replacement, the 6-month rule and where to get help.",
+  "checked": "2026-12-11",
+  "scope": "The Consumer Rights Act 2015 covers goods bought from a trader in England, Wales, Scotland and Northern Ireland. The UK is not bound by the EU's 2-year legal guarantee rules.",
+  "answer": "In the UK your rights are against the shop, under the Consumer Rights Act 2015. Goods must be of satisfactory quality, fit for purpose and as described. Within 30 days you can reject a faulty item for a refund; after that the shop gets one go at repair or replacement. Faults in the first six months are presumed present at delivery unless the shop proves otherwise.",
+  "sources": {
+    "cra": {"title": "Consumer Rights Act 2015", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/contents", "checked": "2026-12-11"},
+    "cra9": {"title": "Consumer Rights Act 2015, section 9 (satisfactory quality)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/9", "checked": "2026-12-11"},
+    "cra19": {"title": "Consumer Rights Act 2015, section 19 (consumer's rights to enforce terms about goods)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19", "checked": "2026-12-11"},
+    "cra22": {"title": "Consumer Rights Act 2015, section 22 (time limit for short-term right to reject)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22", "checked": "2026-12-11"},
+    "cra23": {"title": "Consumer Rights Act 2015, section 23 (right to repair or replacement)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23", "checked": "2026-12-11"},
+    "cra24": {"title": "Consumer Rights Act 2015, section 24 (right to price reduction or final right to reject)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24", "checked": "2026-12-11"},
+    "cra30": {"title": "Consumer Rights Act 2015, section 30 (goods under guarantee)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/30", "checked": "2026-12-11"},
+    "la5": {"title": "Limitation Act 1980, section 5 (actions founded on simple contract)", "publisher": "legislation.gov.uk", "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/5", "checked": "2026-12-11"},
+    "govuk": {"title": "Consumer protection rights: get help", "publisher": "GOV.UK", "url": "https://www.gov.uk/consumer-protection-rights", "checked": "2026-12-11"}
+  },
+  "glance": [
+    {"label": "Who you claim from", "value": "The trader who sold you the goods", "source": "cra19", "evidence": "section 19(3): the consumer's rights ... the short-term right to reject; the right to repair or replacement; the right to a price reduction or the final right to reject"},
+    {"label": "Short-term right to reject", "value": "30 days, for a full refund", "source": "cra22", "evidence": "The time limit for exercising the short-term right to reject (unless subsection (4) applies) is the end of 30 days"},
+    {"label": "Burden of proof", "value": "Faults in the first 6 months are presumed present at delivery", "source": "cra19", "evidence": "goods which do not conform to the contract at any time within the period of six months beginning with the day on which the goods were delivered ... must be taken not to have conformed to it on that day"},
+    {"label": "After 30 days", "value": "Repair or replacement, then a price reduction or the final right to reject", "source": "cra24", "evidence": "after one repair or one replacement, the goods do not conform to the contract"},
+    {"label": "Time limit to sue", "value": "6 years from the breach in England and Wales (Scotland differs)", "source": "la5", "evidence": "An action founded on simple contract shall not be brought after the expiration of six years from the date on which the cause of action accrued."},
+    {"label": "Maker's guarantee", "value": "Legally binding on the terms it states, on top of your rights", "source": "cra30", "evidence": "The guarantee takes effect, at the time the goods are delivered, as a contractual obligation owed by the guarantor"}
+  ],
+  "sections": [
+    {
+      "heading": "What must the goods be?",
+      "points": [
+        {"text": "Of satisfactory quality: what a reasonable person would consider satisfactory, taking into account the description, the price and everything else relevant. Durability is part of quality.", "source": "cra9", "evidence": "the quality of goods includes their state and condition; and the following aspects ... are in appropriate cases aspects of the quality of goods ... durability"},
+        {"text": "Fit for any particular purpose you made known to the trader, and matching their description. A breach of any of these gives you the remedies below.", "source": "cra", "evidence": "Goods to be fit for particular purpose; Goods to be as described"}
+      ]
+    },
+    {
+      "heading": "What happens in the first 30 days?",
+      "points": [
+        {"text": "You can reject goods that do not conform and get a full refund. The 30 days start the day after you have the goods and, where installation is part of the deal, after the trader tells you it is done.", "source": "cra22", "evidence": "beginning with the first day after these have all happened"},
+        {"text": "For perishable goods the period can be shorter: as long as they could reasonably be expected to last.", "source": "cra22", "evidence": "subsection (4) can shorten this period for goods that can reasonably be expected to perish sooner"}
+      ]
+    },
+    {
+      "heading": "What if the fault shows up later?",
+      "points": [
+        {"text": "You can ask for repair or replacement. The trader must do it within a reasonable time, without significant inconvenience to you, and bear the costs, including postage and labour.", "source": "cra23", "evidence": "within a reasonable time and without significant inconvenience to the consumer ... bear any necessary costs incurred in doing so (including in particular the cost of any labour, materials or postage)"},
+        {"text": "If one repair or one replacement does not fix it, or the trader cannot or does not repair or replace in time, you can choose either a price reduction or the final right to reject. You get one, not both.", "source": "cra24", "evidence": "A consumer who has the right to a price reduction and the final right to reject may only exercise one (not both)"},
+        {"text": "A refund under the final right to reject can be reduced for the use you have had, but not if you reject within the first six months (cars excepted).", "source": "cra24", "evidence": "No deduction may be made if the final right to reject is exercised in the first 6 months"}
+      ]
+    },
+    {
+      "heading": "Who has to prove what?",
+      "points": [
+        {"text": "If the goods turn out faulty within six months of delivery, the law takes them to have been faulty on the day you got them. The trader can rebut that by showing they were fine at delivery.", "source": "cra19", "evidence": "must be taken not to have conformed to it on that day ... does not apply if it is established that the goods did conform to the contract on that day"},
+        {"text": "After six months you are the one who has to show the fault was there at delivery. An independent repairer's report is one way to do that.", "source": "cra19", "evidence": "goods which do not conform to the contract at any time within the period of six months"}
+      ]
+    },
+    {
+      "heading": "How long do your rights last?",
+      "points": [
+        {"text": "The Consumer Rights Act has no fixed 2-year period like the EU. What limits a claim is the general time limit for suing on a contract: six years from the breach in England and Wales. Scotland has its own rules, so check locally.", "source": "la5", "evidence": "six years from the date on which the cause of action accrued"},
+        {"text": "Six years is a deadline for going to court, not a promise that every item must last six years. What counts as satisfactory quality depends on the item and the price.", "source": "cra9", "evidence": "durability"}
+      ]
+    },
+    {
+      "heading": "Where does the maker's guarantee fit?",
+      "points": [
+        {"text": "A manufacturer's guarantee is binding as a contract on the terms in the guarantee and in any related advertising. It is an extra route, not a replacement for your rights against the shop.", "source": "cra30", "evidence": "under the conditions set out in the guarantee statement and in any associated advertising"},
+        {"text": "You can ask for the guarantee in writing, and it must give the guarantor's name and address and say how long it lasts and where it applies.", "source": "cra30", "evidence": "in writing and in a form accessible to the consumer"}
+      ]
+    }
+  ],
+  "complain": [
+    {"name": "The shop, in writing", "text": "Name the fault, the date you noticed it, and the remedy you want under the Consumer Rights Act. Keep copies.", "source": "cra19", "evidence": "the short-term right to reject ... the right to repair or replacement"},
+    {"name": "Citizens Advice consumer helpline (England and Wales)", "text": "0808 223 1133, Monday to Friday, 9am to 5pm.", "url": "https://www.gov.uk/consumer-protection-rights", "source": "govuk", "evidence": "Contact Citizens Advice. Telephone: 0808 223 1133"},
+    {"name": "Advice Direct Scotland", "text": "0808 164 6000, Monday to Friday, 9am to 5pm.", "url": "https://www.gov.uk/consumer-protection-rights", "source": "govuk", "evidence": "Advice Direct Scotland ... 0808 164 6000"},
+    {"name": "Consumerline (Northern Ireland)", "text": "0300 123 6262.", "url": "https://www.gov.uk/consumer-protection-rights", "source": "govuk", "evidence": "Consumerline ... 0300 123 6262"}
+  ],
+  "faq": [
+    {"question": "Can I get a refund for a faulty item in the UK?", "answer": "Within 30 days of getting it, yes: the short-term right to reject gives a full refund. After that you normally have to allow one repair or replacement first, and only if that fails can you reject for a refund or take a price reduction.", "source": "cra22"},
+    {"question": "Do I have to prove the item was faulty when I bought it?", "answer": "Not if the fault appears within six months of delivery: it is then taken to have been faulty on that day unless the shop proves otherwise. After six months the burden moves to you.", "source": "cra19"},
+    {"question": "Is it the shop or the manufacturer that has to fix it?", "answer": "Your Consumer Rights Act rights are against the shop that sold it. A manufacturer's guarantee is an extra contract you can also use, on its own terms.", "source": "cra30"},
+    {"question": "How long after buying can I still claim?", "answer": "There is no single cut-off date in the Act. In England and Wales the general limit for a contract claim is six years from the breach, but how long an item should reasonably last depends on what it is and what it cost.", "source": "la5"}
+  ],
+  "related": ["consumer-rights-when-something-breaks", "how-to-make-a-warranty-claim", "what-counts-as-proof-of-purchase"]
+}
