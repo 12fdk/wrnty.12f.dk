@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{LANG}}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
   <meta name="apple-itunes-app" content="app-id=6747742961">
 
   <link rel="canonical" href="{{URL}}">
-
+{{HREFLANG}}
   <meta property="og:title" content="{{OG_TITLE}}">
   <meta property="og:description" content="{{OG_DESCRIPTION}}">
   <meta property="og:image" content="{{SITE}}{{COVER}}">
@@ -22,8 +22,8 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="{{URL}}">
   <meta property="og:site_name" content="wrnty">
-  <meta property="og:locale" content="en_US">
-  <meta property="article:published_time" content="{{DATE}}">
+  <meta property="og:locale" content="{{OG_LOCALE}}">
+{{OG_LOCALE_ALT}}  <meta property="article:published_time" content="{{DATE}}">
   <meta property="article:modified_time" content="{{DATE_MODIFIED}}">
   <meta property="article:tag" content="{{TAG}}">
 
@@ -38,7 +38,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
-  <link rel="alternate" type="application/rss+xml" title="wrnty Blog" href="/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="{{S_BLOG_NAME}}" href="{{FEED}}">
   <link rel="preconnect" href="https://umami.robert-jensen.dk" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
 
@@ -59,7 +59,7 @@
     "articleSection": "{{TAG}}",
     "keywords": {{JSON_KEYWORDS}},
     "wordCount": {{WORD_COUNT}},
-    "inLanguage": "en",
+    "inLanguage": "{{LANG}}",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "{{URL}}"
@@ -90,8 +90,8 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://wrnty.12f.dk/" },
-      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://wrnty.12f.dk/blog/" },
+      { "@type": "ListItem", "position": 1, "name": {{JSON_CRUMB_HOME}}, "item": "{{SITE}}{{HOME}}" },
+      { "@type": "ListItem", "position": 2, "name": {{JSON_CRUMB_BLOG}}, "item": "{{SITE}}{{BLOG_URL}}" },
       { "@type": "ListItem", "position": 3, "name": {{JSON_TITLE}}, "item": "{{URL}}" }
     ]
   }
@@ -99,33 +99,33 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{S_SKIP}}</a>
 
   <header class="site-header" id="site-header">
     <div class="wrap">
-      <a href="/" class="brand">
+      <a href="{{HOME}}" class="brand">
         <img src="/images/app-icon-small.webp" alt="" width="34" height="34" decoding="async">
         wrnty
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <button class="nav-toggle" id="nav-toggle" aria-label="{{S_MENU}}" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
       </button>
 
       <nav class="nav" id="nav" aria-label="Main">
         <ul>
-          <li><a href="/#features">Features</a></li>
-          <li><a href="/#how-it-works">How it works</a></li>
-          <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="/blog/">Blog</a></li>
-          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="{{HOME}}#features">{{S_NAV_FEATURES}}</a></li>
+          <li><a href="{{HOME}}#how-it-works">{{S_NAV_HOW}}</a></li>
+          <li><a href="{{HOME}}#pricing">{{S_NAV_PRICING}}</a></li>
+          <li><a href="{{BLOG_URL}}">{{S_NAV_BLOG}}</a></li>
+          <li><a href="{{HOME}}#faq">{{S_NAV_FAQ}}</a></li>
           <li class="nav-cta-mobile">
-            <a data-umami-event="appstore-click" data-umami-event-placement="nav" class="btn btn--primary btn--sm" href="{{APP_STORE_HREF}}">Get the app</a>
+            <a data-umami-event="appstore-click" data-umami-event-placement="nav" class="btn btn--primary btn--sm" href="{{STORE_URL}}">{{S_NAV_GET_APP}}</a>
           </li>
         </ul>
       </nav>
 
-      <a data-umami-event="appstore-click" data-umami-event-placement="nav" class="btn btn--primary btn--sm nav-cta" href="{{APP_STORE_HREF}}">Get wrnty</a>
+      <a data-umami-event="appstore-click" data-umami-event-placement="nav" class="btn btn--primary btn--sm nav-cta" href="{{STORE_URL}}">{{S_NAV_CTA}}</a>
     </div>
   </header>
 
@@ -134,11 +134,11 @@
       <div class="wrap">
 
         <div class="article-head">
-          <p class="crumbs"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a></p>
-          <p class="post-meta"><span class="tag">{{TAG}}</span><time datetime="{{DATE}}">{{DATE_LONG}}</time><span class="dot" aria-hidden="true"></span>{{READING_TIME}} min read</p>
+          <p class="crumbs"><a href="{{HOME}}">{{S_CRUMB_HOME}}</a><span>/</span><a href="{{BLOG_URL}}">{{S_CRUMB_BLOG}}</a></p>
+          <p class="post-meta"><span class="tag">{{TAG_LABEL}}</span><time datetime="{{DATE}}">{{DATE_LONG}}</time><span class="dot" aria-hidden="true"></span>{{MIN_READ}}</p>
           <h1>{{TITLE}}</h1>
           <p class="lede">{{LEDE}}</p>
-          <p class="byline">By <a href="{{ORG_URL}}" rel="publisher">{{ORG_NAME}}</a><span class="dot" aria-hidden="true"></span>Edited by <a href="{{EDITOR_URL}}" rel="author">{{EDITOR_NAME}}</a></p>
+          <p class="byline">{{S_BY}} <a href="{{ORG_URL}}" rel="publisher">{{ORG_NAME}}</a><span class="dot" aria-hidden="true"></span>{{S_EDITED_BY}} <a href="{{EDITOR_URL}}" rel="author">{{EDITOR_NAME}}</a></p>
         </div>
 {{ANSWER}}
 {{HERO}}
@@ -147,21 +147,21 @@
         </div>
 {{FAQ_HTML}}{{SOURCES_HTML}}
         <div class="article-foot">
-          <a href="/blog/">← All posts</a>
-          <span class="tag">{{TAG}}</span>
+          <a href="{{BLOG_URL}}">{{S_ALL_POSTS}}</a>
+          <span class="tag">{{TAG_LABEL}}</span>
         </div>
 
         <div class="article-cta">
-          <h2>Stop losing money to expired warranties</h2>
-          <p>wrnty keeps every warranty and receipt in one place and reminds you before each one runs out. One-time purchase, no subscription.</p>
-          <a data-umami-event="appstore-click" data-umami-event-placement="cta" href="{{APP_STORE_HREF}}" class="app-badge" aria-label="Download wrnty on the App Store">
-            <img src="/images/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" loading="lazy">
+          <h2>{{S_CTA_TITLE}}</h2>
+          <p>{{S_CTA_TEXT}}</p>
+          <a data-umami-event="appstore-click" data-umami-event-placement="cta" href="{{STORE_URL}}" class="app-badge" aria-label="{{S_BADGE_ARIA}}">
+            <img src="{{BADGE}}" alt="{{S_BADGE_ALT}}" width="162" height="54" loading="lazy">
           </a>
         </div>
 
         <section class="more-posts">
           <div class="section-head">
-            <h2>Keep reading</h2>
+            <h2>{{S_KEEP_READING}}</h2>
           </div>
           <div class="post-grid">
 {{RELATED}}
@@ -176,39 +176,40 @@
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-about">
-          <a href="/" class="brand">
+          <a href="{{HOME}}" class="brand">
             <img src="/images/app-icon-small.webp" alt="" width="34" height="34" decoding="async">
             wrnty
           </a>
-          <p>Every warranty, receipt and expiry date in one place — so when something breaks, you claim it instead of paying for it twice. One-time purchase, private by design. Built by 12F ApS in Denmark.</p>
+          <p>{{S_FOOTER_ABOUT}}</p>
         </div>
 
         <div class="footer-col">
-          <p class="footer-col-title">Product</p>
+          <p class="footer-col-title">{{S_FOOTER_PRODUCT}}</p>
           <ul>
-            <li><a href="/#features">Features</a></li>
-            <li><a href="/#how-it-works">How it works</a></li>
-            <li><a href="/#pricing">Pricing</a></li>
-            <li><a href="/#faq">FAQ</a></li>
-            <li><a data-umami-event="appstore-click" data-umami-event-placement="footer" href="{{APP_STORE_HREF}}">App Store</a></li>
+            <li><a href="{{HOME}}#features">{{S_NAV_FEATURES}}</a></li>
+            <li><a href="{{HOME}}#how-it-works">{{S_NAV_HOW}}</a></li>
+            <li><a href="{{HOME}}#pricing">{{S_NAV_PRICING}}</a></li>
+            <li><a href="{{HOME}}#faq">{{S_NAV_FAQ}}</a></li>
+            <li><a data-umami-event="appstore-click" data-umami-event-placement="footer" href="{{STORE_URL}}">{{S_FOOTER_APP_STORE}}</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <p class="footer-col-title">More</p>
+          <p class="footer-col-title">{{S_FOOTER_MORE}}</p>
           <ul>
-            <li><a href="/blog/">Blog</a></li>
-            <li><a href="/feed.xml">RSS feed</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-            <li><a href="/privacy-policy.html">Privacy policy</a></li>
+            <li><a href="{{BLOG_URL}}">{{S_NAV_BLOG}}</a></li>
+            <li><a href="{{FEED}}">{{S_FOOTER_RSS}}</a></li>
+            <li><a href="/about.html">{{S_FOOTER_ABOUT_LINK}}</a></li>
+            <li><a href="/contact.html">{{S_FOOTER_CONTACT}}</a></li>
+            <li><a href="/privacy-policy.html">{{S_FOOTER_PRIVACY}}</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 12F ApS · CVR 45362957 · Denmark · GDPR compliant</span>
-        <span>Requires iOS 17 or later · iPhone</span>
+        <span>{{S_FOOTER_COPY}}</span>
+        {{LANG_SWITCH}}
+        <span>{{S_FOOTER_REQ}}</span>
       </div>
     </div>
   </footer>
