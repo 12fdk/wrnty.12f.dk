@@ -75,7 +75,7 @@ You do not need every item in the house. You need the ones where being wrong is 
 
 1. Empty the drawer. Put the manuals, cards and receipts in one pile, and add the expensive or failure-prone things you remember buying recently.
 2. Sort by risk. Expensive, new or failure-prone first; the cheap item that rarely breaks can wait a season.
-3. Make one entry per item, with the fields above.
+3. Make one entry per item, with the fields above. If paper suits you, our [printable warranty log](/tools/warranty-log/) has a column for each.
 4. Photograph the receipt or save the confirmation email, and store it with the entry — same folder, same app, same drawer. Whatever you use, same place.
 5. Delete duplicates as you go. You will find three copies of the same manual.
 
