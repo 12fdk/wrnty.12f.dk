@@ -2,7 +2,7 @@
 
 > Track every warranty and receipt, get reminded before they expire, and export a claim-ready PDF — one-time purchase, no subscription.
 
-wrnty is an iOS app for iPhone and iPad that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
+wrnty is an iPhone app that keeps product warranties and receipts organised, reminds you before each warranty expires, and lets you export a PDF pack for insurance and warranty claims. It is built by 12F ApS, a small studio in Denmark, and is designed to be private by default: there is no account, nothing is uploaded to the developer, and your data stays on your device (syncing only through your own iCloud if you enable it).
 
 ## Why it exists
 
@@ -10,8 +10,8 @@ Most people lose money not because a product fails, but because it fails just af
 
 ## Key Facts
 
-- Platform: iOS (iPhone and iPad, iOS 17 or later)
-- Pricing model: free to track up to 2 warranties; Premium is a one-time in-app purchase (no subscription) that removes the item limit and adds expiry alerts, iCloud sync and PDF export
+- Platform: iPhone, iOS 17 or later (no native iPad version; an iPad can run it as an iPhone app)
+- Pricing model: free to track up to 2 warranties, with expiry reminders for every item; Premium is a one-time in-app purchase (no subscription) that removes the item limit, lets you choose when each reminder arrives, and adds iCloud sync and PDF export
 - Privacy: no account required; data stored on-device and in the user's own iCloud; no ads, no tracking, no data selling; optional anonymous analytics that can be turned off; GDPR compliant
 - Languages: the app is available in 46 languages (Chinese counted once; it ships in Simplified, Traditional and Hong Kong variants)
 - Developer: 12F ApS, Denmark (https://12f.dk/)
@@ -23,10 +23,10 @@ Most people lose money not because a product fails, but because it fails just af
 
 - Track warranties with product name, brand, merchant, price, purchase and expiry dates, serial number and notes
 - Attach receipts and documents as photos and PDFs
-- Expiry reminders delivered to the Home and Lock Screen (Premium)
+- Expiry reminders delivered to the Home and Lock Screen (free; Premium lets you choose when each one arrives)
 - Home and Lock Screen widgets showing what's expiring next
 - Export warranties to PDF for insurance and warranty claims (Premium)
-- iCloud sync across iPhone and iPad, plus share & print (Premium)
+- iCloud sync across your devices, plus share & print (Premium)
 - Spotlight search to jump straight to a product from iOS search
 - Organise by category, brand and purchase date; a running total of the value you have under warranty
 - Dark mode and full VoiceOver accessibility

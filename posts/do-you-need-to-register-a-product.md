@@ -129,7 +129,7 @@ Keeping a simple record of every purchase with its model number, serial number, 
 
 This is the exact habit wrnty was designed for: recording each purchase with its key details, attaching a photo of the receipt, and having everything searchable the moment something breaks. You type the information in once when you buy the item, and then you can find the model number, serial number, and proof of purchase in seconds whenever you need them — for registration, for a warranty claim, or for an insurance inventory.
 
-The free tier tracks up to two items. The one-time Premium purchase unlocks unlimited items, expiry alerts, iCloud sync across your devices, and PDF export for insurance and warranty claims. It is private by design: no account, no data uploaded to the developer, and your information stored only on your device (synced through your own iCloud if you enable it). Available in 46 languages.
+The free tier tracks up to two items, with expiry reminders. The one-time Premium purchase unlocks unlimited items, a choice of when each reminder arrives, iCloud sync across your devices, and PDF export for insurance and warranty claims. It is private by design: no account, no data uploaded to the developer, and your information stored only on your device (synced through your own iCloud if you enable it). Available in 46 languages.
 
 But you do not need the app for the core habit. A spreadsheet, a labelled folder in your email inbox, a set of photos in your camera roll — any of these will also work. The dedicated tracker simply saves you the time of hunting each time.
 

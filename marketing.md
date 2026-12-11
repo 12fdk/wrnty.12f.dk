@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (site PR: `/go/?src=` hop, `ct=` App Store tokens and bio links in §9; app languages 28 → 46 in §2/§9)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (site PR: `/go/?src=` hop, `ct=` App Store tokens and bio links in §9; app languages 28 → 46 in §2/§9; §2 facts: iPhone-only, expiry reminders free (#40))
 
 ## 1. What this is & how it's updated
 
@@ -41,12 +41,13 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
   running total of the value under warranty, dark mode and VoiceOver.
   (Source: `llms-full.txt` "Features", read 2026-10-15; the live file and the repo
   copy are identical.)
-- Platforms: iPhone and iPad, iOS 17 or later. App in 46 languages; site in
+- Platforms: iPhone, iOS 17 or later (no iPad version; an iPad runs it only as an iPhone app). App in 46 languages; site in
   English. Made by 12F ApS, Denmark. (Homepage + `llms-full.txt` "Key Facts".)
 - Price model: free to download; **free tracks up to 2 warranty items**.
   **Premium is a one-time in-app purchase** — "No subscription, ever." — that
-  removes the item limit and adds expiry alerts, iCloud sync, PDF export, and
-  share & print. The site does not print a price ("the current price is shown in
+  removes the item limit and adds choosing when each expiry reminder arrives,
+  iCloud sync, PDF export, and share & print. Expiry reminders themselves are
+  free on every item. The site does not print a price ("the current price is shown in
   the App Store"), so **posts never quote a price**. (Homepage "Pricing" + FAQ.)
 - Privacy: no account, no sign-up; data stays on the device and syncs only
   through the user's own iCloud if they turn it on; no ads, no tracking, no data

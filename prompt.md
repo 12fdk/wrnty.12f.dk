@@ -33,8 +33,8 @@ if the app did not exist. Write for all of these, not just one stereotype:
 - Small households or sole traders who want a simple record of what they own
 
 **The app, factually (never claim more than this):**
-wrnty is an **iPhone and iPad app that keeps your product warranties and receipts
-in one place.** For each item you record what it is, the brand, the merchant, the
+wrnty is an **iPhone app that keeps your product warranties and receipts in one
+place.** For each item you record what it is, the brand, the merchant, the
 price, the purchase and expiry dates, the serial number and notes, and you attach
 photos of the receipt or documents (PDFs too). It reminds you before a warranty
 expires, shows what's expiring in Home- and Lock-Screen widgets, and lets you
@@ -46,11 +46,14 @@ number as the app's languages).
 
 It is **private by design**: no account, nothing uploaded to us, data stored on
 your device and synced only through your own iCloud if you turn it on. **Free to
-track up to 2 items**; a **one-time Premium purchase (not a subscription)** unlocks
-unlimited items, expiry alerts, iCloud sync, PDF export and share & print.
+track up to 2 items**, and expiry reminders are free for every item; a **one-time
+Premium purchase (not a subscription)** unlocks unlimited items, choosing when each
+reminder arrives, iCloud sync, PDF export and share & print. Never call reminders
+a Premium feature.
 
-It requires **iOS 17 or later, on iPhone or iPad** — say so if you mention
-requirements. Made by 12F ApS in Denmark. App Store:
+It requires **iOS 17 or later, on iPhone** — say so if you mention requirements.
+There is no iPad version (an iPad can only run it as an iPhone app), so never
+say "iPhone and iPad". Made by 12F ApS in Denmark. App Store:
 `https://apps.apple.com/app/id6747742961?ct=blog-<slug>&mt=8`. Every App Store
 link carries a `ct=` campaign token (max 40 chars) so downloads can be traced to
 the page: `blog-<slug>` in a post (the build adds the CTA links itself and
@@ -279,8 +282,10 @@ number, so:
   Avoid `£`/`$`/`€` figures stated as if universal — say "a cheap item" or "an
   expensive one", or make clear a figure is only illustrative. (This pairs with the
   consumer-law rule above: the audience is international.)
-- Do not misrepresent what wrnty does (see §0). In particular: expiry **alerts,
-  iCloud sync and PDF export are Premium**; the free tier tracks up to two items;
+- Do not misrepresent what wrnty does (see §0). In particular: expiry
+  **reminders are free**; choosing when each reminder arrives, **iCloud sync and
+  PDF export are Premium**; the free tier tracks up to two items; it is an
+  **iPhone** app (never "iPhone and iPad");
   the app does **not** read or auto-fill a receipt's contents. Write about the
   *habit* of recording a purchase; do not imply the app captures it automatically.
 
@@ -575,8 +580,9 @@ one is a mistake this blog is specially prone to, and the build catches none of 
    one-year manufacturer warranty").
 4. **No universal currency figures.** No `£`/`$`/`€` amount that reads as everyone's
    price; figures are labelled illustrative or written around.
-5. **Premium is labelled, and the app does not read receipts.** Any mention of expiry
-   alerts, iCloud sync or PDF export says they are Premium; the free tier is two
+5. **Premium is labelled, and the app does not read receipts.** Any mention of
+   iCloud sync, PDF export or choosing when a reminder arrives says they are
+   Premium; expiry reminders themselves are free; the free tier is two
    items; nothing implies wrnty reads or auto-fills a receipt. Brand is lowercase
    `wrnty` everywhere, including at the start of a sentence.
 6. **Sources are vetted.** Every `sources:` URL is in the §3 table
