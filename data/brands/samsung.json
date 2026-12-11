@@ -24,7 +24,7 @@
       "product": "Smartphone",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 24 Months"
     },
@@ -32,7 +32,7 @@
       "product": "Tablet",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 24 Months"
     },
@@ -40,7 +40,7 @@
       "product": "Galaxy Watch",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 24 Months"
     },
@@ -48,7 +48,7 @@
       "product": "Galaxy Buds",
       "length": "12 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 12 Months"
     },
@@ -56,7 +56,7 @@
       "product": "TV",
       "length": "12 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 12 Months"
     },
@@ -64,7 +64,7 @@
       "product": "Refrigerator",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty Period 24 Months"
     },
@@ -72,7 +72,7 @@
       "product": "Washing machine",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty Period 24 Months"
     },
@@ -80,7 +80,7 @@
       "product": "Microwave",
       "length": "12 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty Period 12 Months"
     },
@@ -88,7 +88,7 @@
       "product": "Monitor (consumer)",
       "length": "24 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty Period 24 Months"
     },
@@ -96,7 +96,7 @@
       "product": "Accessories (TV and AV)",
       "length": "12 months",
       "region": "UK",
-      "note": "Standard manufacturer warranty.",
+      "note": "",
       "source": "uk-warranty",
       "evidence": "Warranty period 12 Months"
     },
