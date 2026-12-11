@@ -131,7 +131,7 @@ from the English ones. `prompt.md` §7b is how the weekly job writes in another 
 
 ## The weekly post writes itself
 
-A **Hermes cron job on the spark** (`wrnty Blog Post`, **Thursdays 09:00
+A **Hermes cron job on the spark** (`wrnty Blog Post`, **Mondays 09:00
 Europe/Copenhagen**) clones this repo and publishes one post a week, generating its
 cover on the co-resident ComfyUI. **`prompt.md` is the brief it follows** —
 audience, the factual app description, topic selection, tone and the one-mention
@@ -144,13 +144,13 @@ snapdeck.12f.dk, home-stories.12f.dk, event-stories.12f.dk and meugrana.12f.dk.
 **The job is defined in the spark repo**, not in Hermes' UI:
 `rhjensen79/spark` › `modes/hermes/cron/jobs/wrnty-blog-post.md` (schedule,
 `enabled:`), rendered from the shared `modes/hermes/cron/templates/blog-post.md`,
-run in the `blogger` profile. **It has been paused since 2026-11-04**
-(rhjensen79/spark#201, because Google had indexed 0 of 21 sitemap URLs), so no post
-lands until the owner sets `enabled: true` there (and updates
-`test_unindexed_blog_jobs_stay_paused`), runs `make deploy` and
-`spark-hermes cron-sync --only wrnty-blog-post`. The spark's blog publish watchdog
+run in the `blogger` profile. It was paused from 2026-11-04 to 2026-12-11
+(rhjensen79/spark#201) and resumed on Mondays (spark#261): the blog jobs share one vLLM
+and one ComfyUI, so each has its own weekday and Thursday is MeuGrana's. After a change
+there: `make deploy` and `spark-hermes cron-sync --only wrnty-blog-post` on the spark host.
+The spark's blog publish watchdog
 skips paused jobs, so the pause raises no alarm there; this repo's
-`.github/workflows/blog-stall.yml` does instead: every Friday it opens or comments on
+`.github/workflows/blog-stall.yml` does instead: every Tuesday it opens or comments on
 an issue titled "Blog stall: no new post in posts/" when no English post has been
 added to `posts/` for 10 days (#25).
 
