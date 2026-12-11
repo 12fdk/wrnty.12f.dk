@@ -1,6 +1,6 @@
 # wrnty.12f.dk
 
-Landing page for **wrnty**, the warranty & receipt tracker for iPhone and iPad, deployed via GitHub Pages at [wrnty.12f.dk](https://wrnty.12f.dk/).
+Landing page for **wrnty**, the warranty & receipt tracker for iPhone, deployed via GitHub Pages at [wrnty.12f.dk](https://wrnty.12f.dk/).
 
 App Store: <https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961>
 
