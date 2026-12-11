@@ -13,3 +13,4 @@ __pycache__/
 
 # Audit reports and their build scripts — local working artefacts, never deployed.
 audit/
+.claude/
