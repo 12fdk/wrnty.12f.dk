@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-10 (Dec 14 #5 built: gift-receipts carousel → Postiz 2026-12-10T20:00Z, Facebook-only; §7: 6b09c61f re-checked NO-DATA)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 (NO-OP: first open row Dec 21 #1; pruned Dec 14 #5 (published); fixed plan_prune Postiz date-range query)
 
 ## 1. What this is & how it's updated
 
@@ -340,7 +340,6 @@ November).
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Dec 14 | 4 | Reel | Still covered? | Expiry reminders (Premium) | "The dishwasher has run every night this month. When does its cover end?" | `editorial` · kitchen after dinner, dishwasher open with steam, low warm light | built 2026-12-09 postiz:cmxggja3l001juw7rpef2rpbt |
-| Dec 14 | 5 | Carousel | The proof kit | Gift shopping: every receipt in one place (receipts & proof) | "Six gifts bought, six receipts in six places. Gather them before Christmas." | Exhibit: spare-room bed as a wrapping station, gifts in plain paper, a folded receipt beside each, flat overcast window light, linen and eucalyptus, amber tape dispenser | built 2026-12-10 postiz:cmxhvwjir001uuw7rye9yw9al |
 | Dec 21 | 1 | Reel | The proof kit | Add an item in seconds | "Unwrapping day: log it before the box goes in the recycling." | `clean` · morning living room, torn wrapping paper, hands only, pale winter sun | queued |
 | Dec 21 | 2 | Carousel | The proof kit | A gift with no receipt: what can still count (blog: proof of purchase) | "Got a gift with no receipt? It may still be provable." | gift tags and ribbon, a box under a tree (no faces), fairy-light bokeh, green and gold | queued |
 | Dec 21 | 3 | Reel | Before the counter | Boxing Day: the plan at the till | "Boxing Day sale, a big TV, and the plan at the till. Decide now." | `bold` · snowy high street at dusk, shop windows blurred (no readable signs) | queued |
@@ -580,6 +579,8 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-10 | 6b09c61f09ff25985659 "No account. No sign-up. Nothing to breach." (carousel, Pay once) | IG n/a (Facebook-only post) · FB reach null / reactions 0 / comments 0 / shares 0 (fresh by-id read; metricsUpdatedAt 2026-12-07T18:00Z, >24h ago) · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click (site total 0 pageviews) | NO-DATA | none — reach still null after collect; re-run next run |
 | 2026-12-10 | cmxhvwjir001uuw7rye9yw9al "Six gifts bought. Where are the six receipts?" (carousel, The proof kit) | created 2026-12-10, scheduled 2026-12-10T20:00Z, Facebook-only (SKIPPED instagram — no IG channel); 9 slides P T6 P T, poster layout (CLI rotation), §3 colours; fresh shoot wr-social-20261210 (bed wrapping station, flat overcast daylight, white/linen/eucalyptus, amber tape dispenser — avoids 11-25 dusk/kraft/lamp near-repeat); slot first free ≥18:00Z with build buffer (~45h after 12-08T20:32Z); slide1 re-rendered (v1: 7 gifts + printed slips → 00011: 6 gifts, blank packets); slide8 deviation: 5 visible gifts (6 unrenderable with a blank stack in 4 tries); funnel 7d 0/0/0 → free features only; IG 603 / FB 610 chars; Claude review PASS round 2 | — | none |
 | 2026-12-09 | NO-OP run: §7 window (published 7–13d ago, 2026-11-26 → 12-02) — the two already-judged posts (6b08787a 11-26, 6b09c61f 11-27) re-read by id today: FB reach still null, reactions/comments/shares 0, collect-metrics last run 2026-12-07T18:00Z (>24h) — still NO-DATA, no new rows |
+| 2026-12-11 | NO-OP run: no row due — first open row is Dec 21 #1 (week of Dec 21 not started; §4 has no due-date gate) · §7: 0 posts with 7-day results (cmxf3z9ge day 1) · pruned Dec 14 #5 row (cmxhvwjir001uuw7rye9yw9al, published in Postiz 2026-12-10T20:00Z) · fixed plan_prune.py Postiz query: the image since 2026-12-07 takes startDate/endDate and answers 400 to the old display=month views, so published postiz: rows were never pruned |
+
 
 ## 9. Open questions & watch items
 
