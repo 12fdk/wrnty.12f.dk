@@ -13,11 +13,11 @@ Most people lose money not because a product fails, but because it fails just af
 - Platform: iOS (iPhone and iPad, iOS 17 or later)
 - Pricing model: free to track up to 2 warranties; Premium is a one-time in-app purchase (no subscription) that removes the item limit and adds expiry alerts, iCloud sync and PDF export
 - Privacy: no account required; data stored on-device and in the user's own iCloud; no ads, no tracking, no data selling; optional anonymous analytics that can be turned off; GDPR compliant
-- Languages: available in 28 languages
+- Languages: the app is available in 46 languages (Chinese counted once; it ships in Simplified, Traditional and Hong Kong variants)
 - Developer: 12F ApS, Denmark (https://12f.dk/)
 - Contact: wrnty@12f.dk
 - Website: https://wrnty.12f.dk/
-- App Store: https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961
+- App Store: https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8
 
 ## Features
 
@@ -109,5 +109,5 @@ Most products carry a standard one-year manufacturer warranty, but some categori
 - [About — who builds wrnty and how these posts are written](https://wrnty.12f.dk/about.html)
 - [Contact](https://wrnty.12f.dk/contact.html)
 - [Privacy Policy](https://wrnty.12f.dk/privacy-policy.html)
-- [App Store](https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961)
+- [App Store](https://apps.apple.com/app/id6747742961?ct=llms-wrnty&mt=8)
 - [Developer — 12F ApS](https://12f.dk/)

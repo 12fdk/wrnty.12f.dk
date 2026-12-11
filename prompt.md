@@ -39,8 +39,10 @@ price, the purchase and expiry dates, the serial number and notes, and you attac
 photos of the receipt or documents (PDFs too). It reminds you before a warranty
 expires, shows what's expiring in Home- and Lock-Screen widgets, and lets you
 export a claim-ready PDF. It has Spotlight search, categories, a running total of
-the value you have under warranty, dark mode and VoiceOver, and is available in 28
-languages.
+the value you have under warranty, dark mode and VoiceOver, and is available in 46
+languages (the count Apple lists for the live version, checked 2026-12-11; the
+App Store listing itself has more storefront localisations, so never quote that
+number as the app's languages).
 
 It is **private by design**: no account, nothing uploaded to us, data stored on
 your device and synced only through your own iCloud if you turn it on. **Free to
@@ -49,7 +51,10 @@ unlimited items, expiry alerts, iCloud sync, PDF export and share & print.
 
 It requires **iOS 17 or later, on iPhone or iPad** — say so if you mention
 requirements. Made by 12F ApS in Denmark. App Store:
-`https://apps.apple.com/us/app/wrnty-warranty-receipts/id6747742961`
+`https://apps.apple.com/app/id6747742961?ct=blog-<slug>&mt=8`. Every App Store
+link carries a `ct=` campaign token (max 40 chars) so downloads can be traced to
+the page: `blog-<slug>` in a post (the build adds the CTA links itself and
+rejects an untagged one in the body).
 
 Do **not** invent features. There is **no Android app, no web app, no desktop app,
 no account, no automatic reading of a receipt's text, no barcode or product-database

@@ -41,7 +41,7 @@ Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 
   running total of the value under warranty, dark mode and VoiceOver.
   (Source: `llms-full.txt` "Features", read 2026-10-15; the live file and the repo
   copy are identical.)
-- Platforms: iPhone and iPad, iOS 17 or later. App in 28 languages; site in
+- Platforms: iPhone and iPad, iOS 17 or later. App in 46 languages; site in
   English. Made by 12F ApS, Denmark. (Homepage + `llms-full.txt` "Key Facts".)
 - Price model: free to download; **free tracks up to 2 warranty items**.
   **Premium is a one-time in-app purchase** — "No subscription, ever." — that
@@ -619,7 +619,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 - **Stories decision** (owner: *Robert*) — the app record wants daily stories
   (polls, quick tips); the pipeline is feed-only today.
 - **Audience markets** (owner: *Robert*) — the app record's audience is US
-  (income in $), while the site is international (28 app languages, built in
+  (income in $), while the site is international (46 app languages, built in
   Denmark). The plan mixes US deal days (Black Friday, Presidents' Day) with
   global and UK ones (Singles' Day, Boxing Day). Check the IG/FB audience by
   country after the first month and swap rows if needed.
