@@ -1,7 +1,20 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
-    "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "months": [
+      "janvier",
+      "février",
+      "mars",
+      "avril",
+      "mai",
+      "juin",
+      "juillet",
+      "août",
+      "septembre",
+      "octobre",
+      "novembre",
+      "décembre"
+    ],
     "pattern": "{d} {month} {y}"
   },
   "strings": {
@@ -64,27 +77,46 @@
       "feature_list": "Suivi des garanties, stockage des reçus et documents, rappels avant expiration, widgets pour l'écran d'accueil et l'écran verrouillé, export PDF pour le SAV, synchronisation iCloud, recherche Spotlight, stockage sur l'appareil",
       "requirements": "iOS 17 ou version ultérieure, iPhone",
       "currency": "EUR",
-      "offer_description": "Gratuit jusqu'à 2 articles, rappels d'expiration compris. Premium est un achat unique : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression.",
+      "offer_description": "Gratuit jusqu'à 2 articles, rappels d'expiration compris. Premium est un achat unique : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression.",
       "webpage_name": "wrnty — l'application de garanties pour iPhone"
     },
     "nav_label": "Menu principal",
     "hero": {
       "h1": "Le jour où ça lâche,<br><span class=\"mark\">le ticket est déjà là.</span>",
-      "sub": "wrnty est l'application de garanties pour iPhone : le reçu, la date d'achat et la durée de garantie au même endroit, un rappel avant l'échéance — et tout sous la main le jour où vous retournez au magasin ou appelez le SAV.",
-      "secondary": {"href": "#pourquoi", "text": "Pourquoi c'est utile ↓"},
-      "trust": ["Paiement unique, sans abonnement", "Aucun compte", "Vos données restent sur votre appareil"],
+      "sub": "wrnty est l'application de garanties pour iPhone : le reçu, la date d'achat et la durée de garantie au même endroit, un rappel avant l'échéance — et tout sous la main le jour où vous retournez au magasin ou appelez le SAV.",
+      "secondary": {
+        "href": "#pourquoi",
+        "text": "Pourquoi c'est utile ↓"
+      },
+      "trust": [
+        "Paiement unique, sans abonnement",
+        "Aucun compte",
+        "Vos données restent sur votre appareil"
+      ],
       "shots_label": "Captures d'écran de wrnty",
       "alt_detail": "Fiche d'un iPhone 15 Pro avec le magasin, le prix, la date d'achat, une garantie de 24 mois et le temps restant",
       "alt_list": "La liste des garanties de wrnty, avec la valeur totale sous garantie et quatre articles en cours",
-      "alt_reminder": "Notification sur l'écran verrouillé : la garantie de l'iPhone 15 Pro expire bientôt, il est encore temps de la faire jouer"
+      "alt_reminder": "Notification sur l'écran verrouillé : la garantie de l'iPhone 15 Pro expire bientôt, il est encore temps de la faire jouer"
     },
     "strip": {
       "label": "En bref",
       "items": [
-        ["Paiement unique", "jamais d'abonnement"],
-        ["Aucun compte", "ni inscription, ni identifiant"],
-        ["Zéro", "pub, pistage ou revente de données"],
-        ["Français", "et 45 autres langues"]
+        [
+          "Paiement unique",
+          "jamais d'abonnement"
+        ],
+        [
+          "Aucun compte",
+          "ni inscription, ni identifiant"
+        ],
+        [
+          "Zéro",
+          "pub, pistage ou revente de données"
+        ],
+        [
+          "Français",
+          "et 45 autres langues"
+        ]
       ]
     },
     "know": {
@@ -93,41 +125,104 @@
       "h2": "La réparation qu'on paie <span class=\"mark\">alors qu'on était encore couvert</span>",
       "lede": "Une garantie se perd rarement sur le fond. Elle se perd sur une date que personne n'a notée et un ticket que personne ne retrouve.",
       "cards": [
-        {"label": "Le ticket de caisse", "h3": "Il s'efface au fond du tiroir", "p": "Le ticket de caisse est imprimé sur papier thermique : avec la chaleur et le temps, il pâlit jusqu'à devenir illisible. Et en caisse, on vous demande de plus en plus souvent si vous le voulez. Pour un achat qui compte, dites oui, et prenez-le en photo le jour même. Gardez aussi l'original : certaines garanties l'exigent."},
-        {"label": "L'achat en ligne", "h3": "La facture dort dans vos e-mails", "p": "Sur internet, la preuve d'achat, c'est la facture : en PDF dans l'e-mail de confirmation, ou à télécharger depuis votre espace client. Deux ans plus tard, il faut encore retrouver le bon mail, ou le bon mot de passe. Joignez le PDF à l'article dans wrnty dès la livraison."},
-        {"label": "Le bon de garantie", "h3": "La durée, mais pas la date de fin", "p": "Le bon de garantie glissé dans la boîte indique une durée, rarement une date. À vous de compter à partir du jour d'achat. Qui sait quand se termine la garantie de son frigo ou de son casque ? La question se pose toujours le jour de la panne."}
+        {
+          "label": "Le ticket de caisse",
+          "h3": "Il s'efface au fond du tiroir",
+          "p": "Le ticket de caisse est imprimé sur papier thermique : avec la chaleur et le temps, il pâlit jusqu'à devenir illisible. Et en caisse, on vous demande de plus en plus souvent si vous le voulez. Pour un achat qui compte, dites oui, et prenez-le en photo le jour même. Gardez aussi l'original : certaines garanties l'exigent."
+        },
+        {
+          "label": "L'achat en ligne",
+          "h3": "La facture dort dans vos e-mails",
+          "p": "Sur internet, la preuve d'achat, c'est la facture : en PDF dans l'e-mail de confirmation, ou à télécharger depuis votre espace client. Deux ans plus tard, il faut encore retrouver le bon mail, ou le bon mot de passe. Joignez le PDF à l'article dans wrnty dès la livraison."
+        },
+        {
+          "label": "Le bon de garantie",
+          "h3": "La durée, mais pas la date de fin",
+          "p": "Le bon de garantie glissé dans la boîte indique une durée, rarement une date. À vous de compter à partir du jour d'achat. Qui sait quand se termine la garantie de son frigo ou de son casque ? La question se pose toujours le jour de la panne."
+        }
       ],
-      "nudge": "Ce que dit la loi dans l'UE, en bref et sources à l'appui (page en anglais) : <a href=\"/rights/eu/\" hreflang=\"en\">Vos droits en matière de garantie dans l'UE (en anglais) →</a>"
+      "nudge": "Le droit de la garantie dans l'UE, résumé et sourcé : <a href=\"/rights/eu/\" hreflang=\"en\">Vos droits en matière de garantie dans l'UE (en anglais) →</a>"
     },
     "features": {
       "eyebrow": "Fonctionnalités",
       "h2": "Tout ce qu'il faut pour vos garanties, <span class=\"underline-doodle\">rien de superflu</span>",
       "lede": "Une pochette de tickets, ça marche — à condition de la tenir à jour et d'y penser à temps. wrnty se charge de la deuxième partie.",
       "cards": [
-        {"h3": "Un rappel avant l'expiration", "p": "Indiquez la date d'achat et la durée de garantie : wrnty vous prévient à temps, et ses widgets affichent la prochaine échéance sur l'écran d'accueil et l'écran verrouillé. Vous réclamez tant que vous êtes couvert."},
-        {"h3": "Le reçu, à portée de main", "p": "Photographiez le ticket de caisse, la facture, le bon de garantie et la plaque signalétique. Les PDF sont acceptés aussi, comme la facture d'une boutique en ligne."},
-        {"h3": "Vous payez une fois. Point.", "p": "Pas de mensualité, pas de renouvellement, pas d'essai gratuit qui devient un abonnement sans prévenir. Vous achetez Premium une fois, et il vous appartient."},
-        {"h3": "Vos données restent à vous", "p": "Aucun compte, aucune inscription. Vos articles restent sur votre appareil et ne se synchronisent que via votre propre iCloud — nulle part ailleurs."}
+        {
+          "h3": "Un rappel avant l'expiration",
+          "p": "Indiquez la date d'achat et la durée de garantie : wrnty vous prévient à temps, et ses widgets affichent la prochaine échéance sur l'écran d'accueil et l'écran verrouillé. Vous faites jouer la garantie tant qu'elle court."
+        },
+        {
+          "h3": "Le reçu, à portée de main",
+          "p": "Photographiez le ticket de caisse, la facture, le bon de garantie et la plaque signalétique. Les PDF sont acceptés aussi, comme la facture d'une boutique en ligne."
+        },
+        {
+          "h3": "Vous payez une fois. Point.",
+          "p": "Pas de mensualité, pas de renouvellement, pas d'essai gratuit qui devient un abonnement sans prévenir. Vous achetez Premium une fois, et il vous appartient."
+        },
+        {
+          "h3": "Vos données restent à vous",
+          "p": "Aucun compte, aucune inscription. Vos articles restent sur votre appareil et ne se synchronisent que via votre propre iCloud — nulle part ailleurs."
+        }
       ],
       "more_sep": " — ",
       "more": [
-        ["Rappels d'expiration", "avec Premium, vous choisissez quand ils arrivent"],
-        ["Reçus &amp; documents", "photos et PDF, autant qu'il en faut par article"],
-        ["Export PDF", "un dossier clair pour le magasin ou votre assureur"],
-        ["Synchronisation iCloud", "votre liste via votre propre iCloud, y compris sur votre prochain iPhone"],
-        ["Widgets", "la prochaine échéance sur l'écran d'accueil et l'écran verrouillé"],
-        ["Recherche Spotlight", "ouvrez un produit directement depuis la recherche d'iOS"],
-        ["Catégories, marques &amp; numéros de série", "classés à votre façon"],
-        ["Mode sombre &amp; VoiceOver", "une vraie app iOS, pensée pour être accessible"]
+        [
+          "Rappels d'expiration",
+          "avec Premium, vous choisissez quand ils arrivent"
+        ],
+        [
+          "Reçus &amp; documents",
+          "photos et PDF, autant qu'il en faut par article"
+        ],
+        [
+          "Export PDF",
+          "un dossier clair pour le magasin ou votre assureur"
+        ],
+        [
+          "Synchronisation iCloud",
+          "votre liste via votre propre iCloud, y compris sur votre prochain iPhone"
+        ],
+        [
+          "Widgets",
+          "la prochaine échéance sur l'écran d'accueil et l'écran verrouillé"
+        ],
+        [
+          "Recherche Spotlight",
+          "ouvrez un produit directement depuis la recherche d'iOS"
+        ],
+        [
+          "Catégories, marques &amp; numéros de série",
+          "classés à votre façon"
+        ],
+        [
+          "Mode sombre &amp; VoiceOver",
+          "une vraie app iOS, pensée pour être accessible"
+        ]
       ]
     },
     "how": {
       "eyebrow": "Comment ça marche",
       "h2": "Trois étapes. Ensuite, <span class=\"mark\">vous n'y pensez plus</span>.",
       "steps": [
-        {"badge": "Ajoutez", "h3": "Le ticket en photo, la date notée", "p": "Saisissez le produit, le magasin, la date d'achat et la durée de garantie, puis ajoutez une photo du reçu. Les durées courantes se choisissent d'un geste. L'app ne lit pas le ticket à votre place — vous savez donc exactement ce qui est enregistré.", "alt": "Le formulaire « Ajouter un article sous garantie » avec la photo du produit, son nom, la marque, le magasin, la date d'achat et le prix"},
-        {"badge": "Soyez prévenu", "h3": "wrnty garde un œil sur la date", "p": "Avant la fin de la garantie, une notification s'affiche. Pas de rappel à créer vous-même dans l'agenda, et plus de « c'était pas l'an dernier, ça ? ».", "alt": "Notification sur l'écran verrouillé : une garantie arrive bientôt à expiration"},
-        {"badge": "Réclamez", "h3": "Tout est prêt pour le SAV", "p": "D'un geste, le reçu, le numéro de série et les dates s'affichent — ou exportez un PDF pour le magasin ou votre assureur.", "alt": "L'écran « Exporter en PDF » avec un aperçu des détails de l'article, des photos du produit et des photos du reçu"}
+        {
+          "badge": "Ajoutez",
+          "h3": "Le ticket en photo, la date notée",
+          "p": "Saisissez le produit, le magasin, la date d'achat et la durée de garantie, puis ajoutez une photo du reçu. Les durées courantes se choisissent d'un geste. L'app ne lit pas le ticket à votre place — vous savez donc exactement ce qui est enregistré.",
+          "alt": "Le formulaire « Ajouter un article sous garantie » avec la photo du produit, son nom, la marque, le magasin, la date d'achat et le prix"
+        },
+        {
+          "badge": "Soyez prévenu",
+          "h3": "wrnty garde un œil sur la date",
+          "p": "Avant la fin de la garantie, une notification s'affiche. Pas de rappel à créer vous-même dans l'agenda, et plus de « c'était pas l'an dernier, ça ? ».",
+          "alt": "Notification sur l'écran verrouillé : une garantie arrive bientôt à expiration"
+        },
+        {
+          "badge": "Réclamez",
+          "h3": "Tout est prêt pour le SAV",
+          "p": "D'un geste, le reçu, le numéro de série et les dates s'affichent — ou exportez un PDF pour le magasin ou votre assureur.",
+          "alt": "L'écran « Exporter en PDF » avec un aperçu des détails de l'article, des photos du produit et des photos du reçu"
+        }
       ]
     },
     "glance": {
@@ -135,9 +230,18 @@
       "h2": "Ce qui expire, <span class=\"underline-doodle\">sans ouvrir l'app</span>",
       "lede": "Vous n'avez pas à penser à vos garanties. Seulement quand ça en vaut la peine.",
       "items": [
-        ["Widgets écran d'accueil et écran verrouillé", "La prochaine garantie qui expire, et le nombre de jours restants."],
-        ["Le total en un coup d'œil", "Ce que vaut, aujourd'hui, tout ce qui est encore sous garantie, article par article."],
-        ["Trié comme vous voulez", "Par date d'expiration, prix, date d'achat ou nom — ce qui arrive à échéance passe en premier."]
+        [
+          "Widgets écran d'accueil et écran verrouillé",
+          "La prochaine garantie qui expire, et le nombre de jours restants."
+        ],
+        [
+          "Le total en un coup d'œil",
+          "La valeur de tout ce qui est encore sous garantie aujourd'hui, article par article."
+        ],
+        [
+          "Trié comme vous voulez",
+          "Par date d'expiration, prix, date d'achat ou nom — ce qui arrive à échéance passe en premier."
+        ]
       ],
       "alt_widget": "Widget de l'écran d'accueil avec les prochaines garanties à expirer et le temps restant",
       "alt_list": "La liste des garanties avec la valeur totale et le statut de chaque article"
@@ -147,12 +251,21 @@
       "h2": "Privé dès le départ, <span class=\"underline-doodle\">pas en option</span>",
       "lede": "Vos reçus disent ce que vous possédez et combien vous l'avez payé. wrnty les traite en conséquence.",
       "items": [
-        ["Aucun compte, aucune inscription", "Rien à créer, rien à oublier, rien à pirater."],
-        ["Tout reste sur votre appareil", "Stocké en local, synchronisé uniquement via votre iCloud personnel."],
-        ["Ni pub, ni pistage, ni revente", "Les éventuelles statistiques d'utilisation sont anonymes et se désactivent d'un geste. Conçu dans l'UE, conforme au RGPD."]
+        [
+          "Aucun compte, aucune inscription",
+          "Rien à créer, rien à oublier, rien à pirater."
+        ],
+        [
+          "Tout reste sur votre appareil",
+          "Stocké en local, synchronisé uniquement via votre iCloud personnel."
+        ],
+        [
+          "Ni pub, ni pistage, ni revente",
+          "Les éventuelles statistiques d'utilisation sont anonymes et se désactivent d'un geste. Conçu dans l'UE, conforme au RGPD."
+        ]
       ],
-      "note": "Conçu au Danemark par <strong>12F ApS</strong> (CVR 45362957), avec <a href=\"/about.html\" hreflang=\"en\">une personne nommément responsable (page en anglais)</a> de chaque mot de ce site. Pas de publicité, pas de revente de données, et aucun avis publié que nous n'aurions pas reçu.",
-      "alt": "Écran de confidentialité : aucun compte ni inscription, données conservées sur l'appareil, synchronisation iCloud privée, ni publicité ni pistage"
+      "note": "Conçu au Danemark par <strong>12F ApS</strong> (CVR 45362957), avec <a href=\"/about.html\" hreflang=\"en\">une personne nommée qui répond de chaque mot de ce site (page en anglais)</a>. Pas de publicité, pas de revente de données, et nous ne publions aucun avis que nous n'avons pas reçu.",
+      "alt": "Écran de confidentialité : aucun compte ni inscription, données conservées sur l'appareil, synchronisation iCloud privée, ni publicité ni pistage"
     },
     "compare": {
       "eyebrow": "La différence",
@@ -162,11 +275,31 @@
       "col_manual": "À la main",
       "col_us": "Avec wrnty",
       "rows": [
-        ["Retrouver le ticket 20 mois plus tard", "Tiroir, classeur, boîte mail", "Un geste sur l'article"],
-        ["Savoir quand la garantie se termine", "On l'apprend une fois qu'elle est finie", "Un rappel avant l'expiration"],
-        ["Un ticket lisible", "Du papier thermique qui s'efface", "Une photo prise le jour de l'achat"],
-        ["Le dossier pour le SAV", "En espérant que tout y soit encore", "Un PDF en quelques secondes"],
-        ["Ce que ça coûte", "De temps en temps, une réparation payée pour rien", "Un seul achat, une fois pour toutes"]
+        [
+          "Retrouver le ticket 20 mois plus tard",
+          "Tiroir, classeur, boîte mail",
+          "Un geste sur l'article"
+        ],
+        [
+          "Savoir quand la garantie se termine",
+          "On l'apprend une fois qu'elle est finie",
+          "Un rappel avant l'expiration"
+        ],
+        [
+          "Un ticket lisible",
+          "Du papier thermique qui s'efface",
+          "Une photo prise le jour de l'achat"
+        ],
+        [
+          "Le dossier pour le SAV",
+          "En espérant que tout y soit encore",
+          "Un PDF en quelques secondes"
+        ],
+        [
+          "Ce que ça coûte",
+          "De temps en temps, une réparation payée pour rien",
+          "Un seul achat, une fois pour toutes"
+        ]
       ]
     },
     "pricing": {
@@ -177,7 +310,13 @@
         "name": "Gratuit",
         "price": "Gratuit",
         "note": "De quoi suivre les deux achats qui comptent le plus pour vous.",
-        "items": ["Jusqu'à 2 articles", "Photos des reçus &amp; preuves d'achat", "Détails produit, numéros de série &amp; catégories", "Rappel d'expiration pour chaque article", "Tri par marque, catégorie &amp; date"],
+        "items": [
+          "Jusqu'à 2 articles",
+          "Photos des reçus &amp; preuves d'achat",
+          "Détails produit, numéros de série &amp; catégories",
+          "Rappel d'expiration pour chaque article",
+          "Tri par marque, catégorie &amp; date"
+        ],
         "cta": "Commencer gratuitement"
       },
       "premium": {
@@ -185,7 +324,12 @@
         "name": "Premium",
         "price": "Payé une fois",
         "note": "Achetez-le une fois, il est à vous. Jamais d'abonnement.",
-        "items": ["Articles illimités", "Rappels au moment de votre choix", "Export PDF pour le SAV", "Synchronisation iCloud, partage &amp; impression"],
+        "items": [
+          "Articles illimités",
+          "Rappels au moment de votre choix",
+          "Export PDF pour le SAV",
+          "Synchronisation iCloud, partage &amp; impression"
+        ],
         "cta": "Obtenir wrnty"
       },
       "footnote": "Premium est un achat intégré unique — l'App Store affiche le prix actuel en euros. Jamais d'abonnement."
@@ -194,18 +338,40 @@
       "eyebrow": "FAQ",
       "h2": "Vos questions, nos réponses",
       "items": [
-        {"q": "wrnty est-il gratuit ?", "a": "Oui, jusqu'à deux articles, avec les photos des reçus, les détails produit, les catégories et le rappel d'expiration. Premium est un achat unique, sans abonnement : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression."},
-        {"q": "Premium, c'est vraiment un achat unique ?", "a": "Oui. Vous payez une fois et Premium vous appartient. Pas de mensualité, pas de renouvellement, pas d'essai qui se transforme en abonnement. L'App Store affiche le prix actuel."},
-        {"q": "Faut-il créer un compte ?", "a": "Non. Ni inscription ni identifiant. Vos articles restent sur votre appareil et ne se synchronisent que via votre propre iCloud, si vous l'activez."},
-        {"q": "wrnty lit-il le ticket tout seul ?", "a": "Non. Vous saisissez vous-même le produit, le magasin, la date d'achat et la durée de garantie, puis vous joignez une photo ou un PDF du reçu. Comptez moins d'une minute par article — et vous savez exactement ce qui est enregistré."},
-        {"q": "Et pour un achat en ligne, sans ticket ?", "a": "Joignez la facture en PDF, celle de l'e-mail de confirmation ou de votre espace client. wrnty accepte aussi bien les photos que les PDF, et vous pouvez en ajouter plusieurs au même article."},
-        {"q": "Faut-il quand même garder le ticket papier ?", "a": "Oui. La photo garde la date et les détails lisibles, toujours sur vous, mais les conditions de garantie de certains fabricants demandent la preuve d'achat originale. Rangez l'original dans une pochette ; avec wrnty, vous savez quand vous en aurez besoin."},
-        {"q": "Sur quels appareils wrnty fonctionne-t-il ?", "a": "Sur iPhone, avec iOS 17 ou version ultérieure. Grâce à votre propre iCloud, vos articles vous suivent quand vous changez d'iPhone. Il n'existe pas de version Android ni de version web. Notre façon de traiter vos données est décrite dans notre <a href=\"/privacy-policy.html\" hreflang=\"en\">politique de confidentialité (en anglais)</a>.", "schema": "Sur iPhone, avec iOS 17 ou version ultérieure. Grâce à votre propre iCloud, vos articles vous suivent quand vous changez d'iPhone. Il n'existe pas de version Android ni de version web."}
+        {
+          "q": "wrnty est-il gratuit ?",
+          "a": "Oui, jusqu'à deux articles, avec les photos des reçus, les détails produit, les catégories et un rappel d'expiration pour chaque article. Premium est un achat unique, sans abonnement : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression."
+        },
+        {
+          "q": "Premium, c'est vraiment un achat unique ?",
+          "a": "Oui. Vous payez une fois et Premium vous appartient. Pas de mensualité, pas de renouvellement, pas d'essai qui se transforme en abonnement. L'App Store affiche le prix actuel."
+        },
+        {
+          "q": "Faut-il créer un compte ?",
+          "a": "Non. Ni inscription ni identifiant. Vos articles restent sur votre appareil ; avec Premium, ils se synchronisent uniquement via votre propre iCloud, si vous l'activez."
+        },
+        {
+          "q": "wrnty lit-il le ticket tout seul ?",
+          "a": "Non. Vous saisissez vous-même le produit, le magasin, la date d'achat et la durée de garantie, puis vous joignez une photo ou un PDF du reçu. Comptez moins d'une minute par article — et vous savez exactement ce qui est enregistré."
+        },
+        {
+          "q": "Et pour un achat en ligne, sans ticket ?",
+          "a": "Joignez la facture en PDF, celle de l'e-mail de confirmation ou de votre espace client. wrnty accepte aussi bien les photos que les PDF, et vous pouvez en ajouter plusieurs au même article."
+        },
+        {
+          "q": "Faut-il quand même garder le ticket papier ?",
+          "a": "Oui. La photo garde la date et les détails lisibles, toujours sur vous, mais les conditions de garantie de certains fabricants demandent la preuve d'achat originale. Rangez l'original dans une pochette ; avec wrnty, vous savez quand vous en aurez besoin."
+        },
+        {
+          "q": "Sur quels appareils wrnty fonctionne-t-il ?",
+          "a": "Sur iPhone, avec iOS 17 ou version ultérieure. Avec Premium, vos articles se synchronisent via votre propre iCloud et vous suivent quand vous changez d'iPhone. Il n'existe pas de version Android ni de version web. Notre façon de traiter vos données est décrite dans notre <a href=\"/privacy-policy.html\" hreflang=\"en\">politique de confidentialité (en anglais)</a>.",
+          "schema": "Sur iPhone, avec iOS 17 ou version ultérieure. Avec Premium, vos articles se synchronisent via votre propre iCloud et vous suivent quand vous changez d'iPhone. Il n'existe pas de version Android ni de version web."
+        }
       ]
     },
     "closing": {
       "h2": "La prochaine échéance oubliée<br>pourrait vous coûter cher.",
-      "p": "Ou ce sera la réparation prise en charge sans rien chercher — parce que quelque chose comptait les jours pour vous. Ajoutez un premier produit et jugez par vous-même."
+      "p": "Ou alors, ce sera la réparation prise en charge sans avoir à chercher quoi que ce soit — parce que wrnty comptait les jours pour vous. Ajoutez un premier produit et jugez par vous-même."
     }
   }
 }

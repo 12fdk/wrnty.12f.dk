@@ -1,5 +1,5 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
     "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
     "pattern": "{d} de {month} de {y}"
@@ -90,12 +90,12 @@
     "know": {
       "id": "por-que-importa",
       "eyebrow": "Por qué importa",
-      "h2": "La reparación que pagas <span class=\"mark\">cuando todavía tenías garantía</span>",
+      "h2": "La reparación que terminas pagando <span class=\"mark\">aunque seguía en garantía</span>",
       "lede": "Casi nunca se pierde un reclamo por culpa de la garantía. Se pierde por una fecha que nadie recuerda y un ticket que nadie encuentra.",
       "cards": [
-        {"label": "La fecha", "h3": "Nadie se acuerda de cuándo vence", "p": "Cada garantía tiene su plazo y empieza a correr el día que compras. ¿Sabes cuándo vence la del refri, la del celular o la de los audífonos? Casi nadie, y la pregunta llega justo el día en que algo se descompone."},
+        {"label": "La fecha", "h3": "Nadie se acuerda de cuándo vence", "p": "Cada garantía tiene su plazo, que por lo general empieza a correr desde la compra. ¿Sabes cuándo vence la del refri, la del celular o la de los audífonos? Casi nadie, y la pregunta llega justo el día en que algo se descompone."},
         {"label": "El ticket", "h3": "El ticket se borra", "p": "El ticket de caja casi siempre sale en papel térmico, y con el calor, el sol o unos meses en la cartera se va borrando. Tómale una foto el día que compras y la fecha y el monto se quedan legibles. Guarda también el original: hay garantías que lo piden."},
-        {"label": "La póliza", "h3": "Póliza, factura y ticket, cada uno por su lado", "p": "La póliza de garantía viene en la caja, a veces sellada por la tienda; la factura de la compra en línea llega al correo; el número de serie está en una etiqueta atrás del aparato. Para hacer válida la garantía se necesita todo junto, y si ya lo tienes reunido, es cosa de minutos."}
+        {"label": "La póliza", "h3": "Póliza, factura y ticket, cada uno por su lado", "p": "La póliza de garantía viene en la caja, a veces sellada por la tienda; la factura de la compra en línea llega al correo; el número de serie está en una etiqueta en la parte de atrás del aparato. Para hacer válida la garantía se necesita todo junto, y si ya lo tienes reunido, es cosa de minutos."}
       ]
     },
     "features": {
@@ -103,7 +103,7 @@
       "h2": "Todo lo que una garantía necesita, <span class=\"underline-doodle\">nada de relleno</span>",
       "lede": "Una carpeta con tickets funciona mientras la mantengas al día y te acuerdes de revisarla a tiempo. De eso último se encarga wrnty.",
       "cards": [
-        {"h3": "Un aviso antes de que venza", "p": "Registra la fecha de vencimiento y wrnty te avisa con tiempo, incluso en la pantalla de inicio y en la pantalla bloqueada, para que hagas tu reclamo mientras la garantía sigue vigente."},
+        {"h3": "Un aviso antes de que venza", "p": "Registra cuánto dura la garantía y wrnty te avisa con tiempo para que hagas tu reclamo mientras sigue vigente. Y con los widgets ves qué vence primero."},
         {"h3": "El recibo, a un toque", "p": "Toma foto del ticket, la factura, la póliza de garantía o la etiqueta con los datos del aparato. También puedes agregar PDF, como la factura de una tienda en línea."},
         {"h3": "Pagas una vez y ya", "p": "Sin mensualidades, sin renovaciones y sin pruebas gratis que terminan en suscripción. Compras Premium una sola vez y es tuyo."},
         {"h3": "Tus datos son tuyos", "p": "Sin cuenta ni registro. Tus artículos se guardan en tu dispositivo y solo se sincronizan con tu propio iCloud, en ningún otro lado."}
@@ -124,7 +124,7 @@
       "eyebrow": "Cómo funciona",
       "h2": "Tres pasos. Y te puedes <span class=\"mark\">olvidar del asunto</span>.",
       "steps": [
-        {"badge": "Agrégalo", "h3": "Foto al recibo y fecha lista", "p": "Escribe el producto, la tienda, la fecha de compra y cuánto dura la garantía, y agrega una foto del recibo. Las duraciones más comunes se eligen con un toque. La app no lee el recibo por ti: así sabes exactamente qué guardaste.", "alt": "El formulario “Agregar artículo de garantía” con foto del producto, nombre, marca, tienda, fecha de compra y precio"},
+        {"badge": "Agrégalo", "h3": "Foto al recibo y fecha lista", "p": "Escribe el producto, la tienda, la fecha de compra y cuánto dura la garantía, y agrega una foto del recibo. Los plazos más comunes están a un toque. La app no lee el recibo por ti: así sabes exactamente qué guardaste.", "alt": "El formulario “Agregar artículo de garantía” con foto del producto, nombre, marca, tienda, fecha de compra y precio"},
         {"badge": "Recibe el aviso", "h3": "wrnty está al pendiente de la fecha", "p": "Antes de que venza una garantía, te llega una notificación. Sin recordatorios en el calendario y sin el clásico “¿qué no lo compré apenas el año pasado?”.", "alt": "Notificación en la pantalla bloqueada: una garantía está por vencer"},
         {"badge": "Reclama", "h3": "Todo junto para tu reclamo", "p": "Con un toque ves el recibo, el número de serie y las fechas. O exporta un PDF para la tienda o la aseguradora.", "alt": "La pantalla “Exportar a PDF” con la vista previa de los datos del artículo, sus fotos y las fotos del recibo"}
       ]
@@ -144,13 +144,13 @@
     "privacy": {
       "eyebrow": "Privacidad",
       "h2": "Privada de fábrica, <span class=\"underline-doodle\">no escondida en la configuración</span>",
-      "lede": "Tus recibos dicen qué tienes y cuánto te costó. wrnty los cuida como tal.",
+      "lede": "Tus recibos dicen qué tienes y cuánto te costó. wrnty los cuida como se merecen.",
       "items": [
         ["Sin cuenta ni registro", "Nada que crear, nada que olvidar, nada que puedan hackear."],
         ["Se queda en tu dispositivo", "Guardado localmente y sincronizado solo con tu iCloud personal."],
         ["Sin anuncios, sin rastreo, sin venta de datos", "Las estadísticas de uso son anónimas y se desactivan con un toque. Hecha en la Unión Europea, cumple con el RGPD."]
       ],
-      "note": "Hecha en Dinamarca por <strong>12F ApS</strong> (CVR 45362957), con <a href=\"/about.html\" hreflang=\"en\">una persona responsable, con nombre (página en inglés)</a>, de cada palabra de este sitio. No ponemos anuncios, no vendemos datos y no publicamos reseñas que no hayamos recibido.",
+      "note": "Hecha en Dinamarca por <strong>12F ApS</strong> (CVR 45362957). Detrás de cada palabra de este sitio hay <a href=\"/about.html\" hreflang=\"en\">una persona con nombre y apellido (página en inglés)</a>. No ponemos anuncios, no vendemos datos y no inventamos reseñas.",
       "alt": "Pantalla de privacidad: sin cuenta ni registro, los datos se quedan en el dispositivo, sincronización privada con iCloud, sin anuncios y sin rastreo"
     },
     "compare": {
@@ -161,10 +161,10 @@
       "col_manual": "A mano",
       "col_us": "Con wrnty",
       "rows": [
-        ["Encontrar el ticket 20 meses después", "Cajón, folder, correo", "Un toque en el artículo"],
+        ["Encontrar el ticket 20 meses después", "Cajón, fólder, correo", "Un toque en el artículo"],
         ["Saber cuándo vence la garantía", "No lo sabes hasta que ya venció", "Un aviso antes de que venza"],
         ["Un recibo que se pueda leer", "Papel térmico que se borra", "Una foto del día de la compra"],
-        ["Los papeles para el reclamo", "Esperar que todo siga ahí", "Un PDF en segundos"],
+        ["Los papeles para el reclamo", "Rezar para que no falte nada", "Un PDF en segundos"],
         ["Lo que cuesta", "De vez en cuando, un reclamo perdido", "Un solo pago"]
       ]
     },
@@ -191,14 +191,14 @@
     },
     "faq": {
       "eyebrow": "Preguntas",
-      "h2": "Preguntas que vale la pena hacer",
+      "h2": "Lo que más nos preguntan",
       "items": [
         {"q": "¿wrnty es gratis?", "a": "Hasta dos artículos, sí, con fotos del recibo, datos del producto, categorías y el aviso de vencimiento. Premium es un pago único, sin suscripción: artículos ilimitados, eliges cuándo llega cada aviso, sincronización iCloud, exportación a PDF y la opción de compartir e imprimir."},
         {"q": "¿De verdad Premium se paga una sola vez?", "a": "Sí. Pagas una vez y Premium es tuyo. No hay mensualidad, ni renovación, ni prueba gratis que se convierta en suscripción sin que te des cuenta. El precio actual lo ves en el App Store."},
         {"q": "¿Necesito crear una cuenta?", "a": "No. No hay registro ni inicio de sesión. Tus artículos se quedan en tu dispositivo y, si activas la sincronización, solo pasan por tu propio iCloud."},
         {"q": "¿wrnty lee el ticket automáticamente?", "a": "No. Tú escribes el producto, la tienda, la fecha de compra y cuánto dura la garantía, y agregas una foto del ticket o el PDF de la factura, por ejemplo el que te llega al correo. Te toma menos de un minuto por artículo y sabes exactamente qué quedó guardado."},
-        {"q": "¿Tengo que seguir guardando el ticket en papel?", "a": "Sí. La foto mantiene la fecha y los datos legibles y siempre contigo, pero las condiciones de garantía de algunos fabricantes piden el comprobante original. Guárdalo en un folder; wrnty se encarga de que sepas dónde está y cuándo lo vas a necesitar."},
-        {"q": "¿En qué dispositivos funciona wrnty?", "a": "En iPhone con iOS 17 o posterior. Con tu propio iCloud tus artículos se mantienen iguales en tus dispositivos, por ejemplo cuando cambias de iPhone. No hay versión para Android ni para web. Cómo manejamos tus datos lo explicamos en nuestro <a href=\"/privacy-policy.html\" hreflang=\"en\">aviso de privacidad (en inglés)</a>.", "schema": "En iPhone con iOS 17 o posterior. Con tu propio iCloud tus artículos se mantienen iguales en tus dispositivos, por ejemplo cuando cambias de iPhone. No hay versión para Android ni para web."}
+        {"q": "¿Tengo que seguir guardando el ticket en papel?", "a": "Sí. La foto mantiene la fecha y los datos legibles y siempre contigo, pero las condiciones de garantía de algunos fabricantes piden el comprobante original. Guárdalo en un fólder; wrnty se encarga de que sepas dónde está y cuándo lo vas a necesitar."},
+        {"q": "¿En qué dispositivos funciona wrnty?", "a": "En iPhone con iOS 17 o posterior. Con tu propio iCloud, tus artículos se pasan contigo cuando cambias de iPhone. No hay versión para Android ni para web. Cómo manejamos tus datos lo explicamos en nuestro <a href=\"/privacy-policy.html\" hreflang=\"en\">aviso de privacidad (en inglés)</a>.", "schema": "En iPhone con iOS 17 o posterior. Con tu propio iCloud, tus artículos se pasan contigo cuando cambias de iPhone. No hay versión para Android ni para web."}
       ]
     },
     "closing": {

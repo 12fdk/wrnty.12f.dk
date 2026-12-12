@@ -1,5 +1,5 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
     "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
     "pattern": "{d} de {month} de {y}"
@@ -90,12 +90,12 @@
     "know": {
       "id": "porque-importa",
       "eyebrow": "Porque importa",
-      "h2": "A reparação que paga <span class=\"mark\">quando ainda estava na garantia</span>",
+      "h2": "A reparação que acaba por pagar <span class=\"mark\">com a garantia ainda válida</span>",
       "lede": "Pedir fatura com contribuinte já é hábito. Encontrá-la meses depois é outra história: uma reclamação raramente falha pela garantia em si, mas por uma data esquecida e um talão que ninguém encontra.",
       "cards": [
-        {"label": "A data", "h3": "Ninguém se lembra de quando acaba", "p": "Cada garantia tem o seu prazo e começa a contar no dia da compra. Sabe dizer quando termina a do frigorífico, a do telemóvel ou a dos auscultadores? Pouca gente sabe, e a pergunta só surge no dia em que alguma coisa avaria."},
+        {"label": "A data", "h3": "Ninguém se lembra de quando acaba", "p": "Cada garantia tem o seu prazo, que normalmente começa a contar a partir da compra. Sabe dizer quando termina a do frigorífico, a do telemóvel ou a dos auscultadores? Pouca gente sabe, e a pergunta só surge no dia em que alguma coisa avaria."},
         {"label": "O talão", "h3": "O talão apaga-se", "p": "O talão que sai da caixa é normalmente impresso em papel térmico, que se apaga com o calor, a luz e o tempo na carteira. Uma fotografia no dia da compra mantém a data e o valor legíveis. Guarde também o original: há garantias que o pedem."},
-        {"label": "A papelada", "h3": "Cada papel para o seu lado", "p": "A fatura da loja online chega por e-mail, o certificado de garantia vem dentro da caixa e o número de série está numa etiqueta nas costas do aparelho. Para acionar a garantia é preciso tudo junto. Se já estiver junto, é coisa de minutos."}
+        {"label": "A papelada", "h3": "Cada papel para o seu lado", "p": "A fatura da loja online chega por e-mail, o certificado de garantia vem dentro da caixa e o número de série está numa etiqueta na parte de trás do aparelho. Para acionar a garantia é preciso tudo junto. Se já estiver junto, é coisa de minutos."}
       ],
       "nudge": "O que diz a lei na UE, em resumo e com fontes (em inglês): <a href=\"/rights/eu/\" hreflang=\"en\">Os seus direitos de garantia na UE (em inglês) →</a>"
     },
@@ -104,7 +104,7 @@
       "h2": "Tudo o que uma garantia pede, <span class=\"underline-doodle\">nada a mais</span>",
       "lede": "Uma pasta de talões funciona enquanto a mantiver em dia e se lembrar de a abrir a tempo. Dessa segunda parte trata o wrnty.",
       "cards": [
-        {"h3": "Um aviso antes de expirar", "p": "Indique a data de expiração e o wrnty avisa-o com antecedência, também no ecrã principal e no ecrã bloqueado, para que reclame enquanto a garantia ainda está válida."},
+        {"h3": "Um aviso antes de expirar", "p": "Indique a duração da garantia e o wrnty avisa-o com antecedência, para que reclame enquanto ainda está válida. E os widgets mostram o que expira a seguir."},
         {"h3": "O talão à distância de um toque", "p": "Fotografe o talão, a fatura, o certificado de garantia e a placa de características do aparelho. Também aceita PDF, como a fatura de uma compra online."},
         {"h3": "Paga uma vez e pronto", "p": "Sem mensalidades, sem renovações e sem períodos experimentais que se transformam em subscrição. Compra o Premium uma vez e fica seu."},
         {"h3": "Os seus dados são seus", "p": "Sem conta nem registo. Os seus artigos ficam no seu dispositivo e só sincronizam através do seu próprio iCloud, em mais lado nenhum."}
@@ -117,7 +117,7 @@
         ["Sincronização iCloud", "a sua lista no seu próprio iCloud, também no próximo iPhone"],
         ["Widgets", "o que expira a seguir, no ecrã principal e no ecrã bloqueado"],
         ["Pesquisa Spotlight", "abra um produto diretamente a partir da pesquisa do iOS"],
-        ["Categorias, marcas e números de série", "organizados como faz as suas compras"],
+        ["Categorias, marcas e números de série", "arrumados como lhe der mais jeito"],
         ["Modo escuro e VoiceOver", "uma app nativa de iOS, pensada para ser acessível"]
       ]
     },
@@ -125,7 +125,7 @@
       "eyebrow": "Como funciona",
       "h2": "Três passos. Depois pode <span class=\"mark\">esquecer o assunto</span>.",
       "steps": [
-        {"badge": "Adicionar", "h3": "Fotografia ao talão, data registada", "p": "Escreva o produto, a loja, a data de compra e a duração da garantia, e junte uma fotografia do talão. As durações mais comuns ficam a um toque. A app não lê o talão por si: assim sabe exatamente o que ficou guardado.", "alt": "O formulário «Adicionar artigo de garantia» com fotografia do produto, nome, marca, loja, data de compra e preço"},
+        {"badge": "Adicionar", "h3": "Talão fotografado, data registada", "p": "Escreva o produto, a loja, a data de compra e a duração da garantia, e junte uma fotografia do talão. As durações mais comuns ficam a um toque. A app não lê o talão por si: assim sabe exatamente o que ficou guardado.", "alt": "O formulário «Adicionar artigo de garantia» com fotografia do produto, nome, marca, loja, data de compra e preço"},
         {"badge": "Receber o aviso", "h3": "O wrnty vigia a data", "p": "Antes de uma garantia expirar, recebe uma notificação. Sem lembretes para marcar no calendário e sem o famoso «então isto não foi no ano passado?».", "alt": "Notificação no ecrã bloqueado: uma garantia está quase a expirar"},
         {"badge": "Reclamar", "h3": "Tudo junto para a reclamação", "p": "Com um toque vê o talão, o número de série e as datas. Ou exporta um PDF para a loja ou para a seguradora.", "alt": "O ecrã «Exportar para PDF» com a pré-visualização dos dados do artigo, das fotografias do artigo e das do talão"}
       ]
@@ -151,12 +151,12 @@
         ["Fica no seu dispositivo", "Guardado localmente e sincronizado apenas através do seu iCloud pessoal."],
         ["Sem anúncios, sem rastreio, sem venda de dados", "As estatísticas de utilização são anónimas e desativam-se com um toque. Feita na UE, em conformidade com o RGPD."]
       ],
-      "note": "Feita na Dinamarca pela <strong>12F ApS</strong> (CVR 45362957), com <a href=\"/about.html\" hreflang=\"en\">uma pessoa responsável identificada (página em inglês)</a> por cada palavra deste site. Não mostramos anúncios, não vendemos dados e não publicamos opiniões que não tenhamos recebido.",
+      "note": "Feita na Dinamarca pela <strong>12F ApS</strong> (CVR 45362957). Por trás de cada palavra deste site está <a href=\"/about.html\" hreflang=\"en\">uma pessoa identificada, com nome e apelido (página em inglês)</a>. Não mostramos anúncios, não vendemos dados e não inventamos opiniões.",
       "alt": "Ecrã de privacidade: sem conta nem registo, dados no dispositivo, sincronização privada com o iCloud, sem anúncios e sem rastreio"
     },
     "compare": {
       "eyebrow": "A diferença",
-      "h2": "A gaveta dos talões contra o wrnty",
+      "h2": "Gaveta dos talões ou wrnty?",
       "lede": "Guardar talões só ajuda se os encontrar e se souber a data antes de ela passar.",
       "caption": "Gerir garantias à mão comparado com o wrnty",
       "col_manual": "À mão",
@@ -199,12 +199,12 @@
         {"q": "Preciso de criar uma conta?", "a": "Não. Não há registo nem início de sessão. Os seus artigos ficam no seu dispositivo e, se ativar a sincronização, passam apenas pelo seu próprio iCloud."},
         {"q": "O wrnty lê o talão automaticamente?", "a": "Não. Escreve o produto, a loja, a data de compra e a duração da garantia, e junta uma fotografia do talão ou o PDF da fatura, por exemplo a que recebeu por e-mail. Demora menos de um minuto por artigo e sabe exatamente o que ficou guardado."},
         {"q": "Continuo a ter de guardar o talão em papel?", "a": "Sim. A fotografia mantém a data e os dados legíveis e sempre consigo, mas as condições de garantia de alguns fabricantes pedem o comprovativo original. Guarde o original numa pasta; o wrnty garante que sabe onde está e quando vai precisar dele."},
-        {"q": "Em que dispositivos funciona o wrnty?", "a": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos mantêm-se iguais nos seus dispositivos, por exemplo quando muda de iPhone. Não existe versão para Android nem para a web. A forma como tratamos os dados está na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.", "schema": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos mantêm-se iguais nos seus dispositivos, por exemplo quando muda de iPhone. Não existe versão para Android nem para a web."}
+        {"q": "Em que dispositivos funciona o wrnty?", "a": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web. A forma como tratamos os dados está na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.", "schema": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web."}
       ]
     },
     "closing": {
       "h2": "O próximo prazo que lhe escapar<br>pode sair caro.",
-      "p": "Ou pode ser a reclamação que faz sem procurar nada, porque a app foi contando os dias por si. Adicione um produto e veja com os seus próprios olhos."
+      "p": "Ou pode ser a reclamação que faz sem procurar nada, porque a app foi contando os dias por si. Adicione um produto e experimente."
     }
   }
 }

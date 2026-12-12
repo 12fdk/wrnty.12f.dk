@@ -1,5 +1,5 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
     "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
     "pattern": "{d} de {month} de {y}"
@@ -93,9 +93,9 @@
       "h2": "O conserto que você paga <span class=\"mark\">ainda dentro da garantia</span>",
       "lede": "Quase nunca é a garantia que falha. O que falha é a data que ninguém lembra e a nota que ninguém acha.",
       "cards": [
-        {"label": "A data", "h3": "Ninguém lembra quando acaba", "p": "Cada garantia tem seu prazo, e ele começa a contar no dia da compra. Você sabe quando vence a da geladeira, a do celular ou a do fone de ouvido? Quase ninguém sabe, e a dúvida só aparece no dia em que alguma coisa dá defeito."},
+        {"label": "A data", "h3": "Ninguém lembra quando acaba", "p": "Cada garantia tem seu prazo, que normalmente começa a contar a partir da compra. Você sabe quando vence a da geladeira, a do celular ou a do fone de ouvido? Quase ninguém sabe, e a dúvida só aparece no dia em que alguma coisa dá defeito."},
         {"label": "A nota", "h3": "A nota da loja apaga", "p": "A nota que sai do caixa costuma ser impressa em papel térmico, que desbota com o calor, a luz e o tempo dentro da carteira. Tire uma foto no dia da compra e a data e o valor continuam legíveis. Guarde o original também: algumas garantias pedem."},
-        {"label": "A papelada", "h3": "Cada coisa num canto", "p": "O certificado de garantia vem junto com o manual, a nota fiscal da compra on-line chega por e-mail e o número de série está numa etiqueta atrás do aparelho. Para acionar a garantia, você precisa de tudo junto. Se já estiver junto, é coisa de minutos."}
+        {"label": "A papelada", "h3": "Cada coisa num canto", "p": "O certificado de garantia costuma vir junto com o manual, a nota fiscal da compra on-line chega por e-mail e o número de série está numa etiqueta na parte de trás do aparelho. Para acionar a garantia, você precisa de tudo junto. Se já estiver junto, é coisa de minutos."}
       ]
     },
     "features": {
@@ -103,7 +103,7 @@
       "h2": "Tudo o que uma garantia precisa, <span class=\"underline-doodle\">nada além disso</span>",
       "lede": "Uma pasta de notas funciona enquanto você mantém tudo em dia e lembra de olhar a tempo. Essa segunda parte o wrnty faz por você.",
       "cards": [
-        {"h3": "Um aviso antes de vencer", "p": "Informe a data de vencimento e o wrnty avisa com antecedência, inclusive na Tela de Início e na Tela Bloqueada, para você acionar a garantia enquanto ela ainda vale."},
+        {"h3": "Um aviso antes de vencer", "p": "Informe o prazo da garantia e o wrnty avisa com antecedência, para você acionar enquanto ela ainda vale. E os widgets mostram o que vence primeiro."},
         {"h3": "A nota a um toque", "p": "Fotografe a nota fiscal, o cupom, o certificado de garantia e a etiqueta de especificações do aparelho. PDF também serve, como a nota fiscal eletrônica que a loja on-line manda por e-mail."},
         {"h3": "Pagou uma vez, pronto", "p": "Sem mensalidade, sem renovação e sem teste grátis que vira assinatura sem você perceber. Você compra o Premium uma vez e ele é seu."},
         {"h3": "Seus dados são seus", "p": "Sem conta e sem cadastro. Seus itens ficam no seu aparelho e só sincronizam pelo seu próprio iCloud, em nenhum outro lugar."}
@@ -130,12 +130,12 @@
       ]
     },
     "glance": {
-      "eyebrow": "Num relance",
+      "eyebrow": "De relance",
       "h2": "Veja o que está vencendo <span class=\"underline-doodle\">sem abrir o app</span>",
       "lede": "Você não deveria precisar pensar em garantia. Só quando vale a pena.",
       "items": [
         ["Widgets na Tela de Início e na Tela Bloqueada", "O que vence primeiro e quantos dias faltam."],
-        ["O total num relance", "Quanto do que você comprou está na garantia agora, item por item."],
+        ["O total de relance", "Quanto do que você comprou está na garantia agora, item por item."],
         ["Do seu jeito", "Por vencimento, preço, data da compra ou nome: o que vence logo fica em cima."]
       ],
       "alt_widget": "Um widget na Tela de Início com as próximas garantias a vencer e o tempo restante",
@@ -144,13 +144,13 @@
     "privacy": {
       "eyebrow": "Privacidade",
       "h2": "Privacidade de fábrica, <span class=\"underline-doodle\">não escondida nas configurações</span>",
-      "lede": "Suas notas mostram o que você tem e quanto pagou. O wrnty trata essas informações com esse cuidado.",
+      "lede": "Suas notas mostram o que você tem e quanto pagou. O wrnty trata tudo isso com o cuidado que merece.",
       "items": [
         ["Sem conta, sem cadastro", "Nada para criar, nada para esquecer, nada para ser hackeado."],
         ["Fica no seu aparelho", "Armazenado localmente e sincronizado só pelo seu iCloud pessoal."],
         ["Sem anúncios, sem rastreamento, sem venda de dados", "As estatísticas de uso são anônimas e podem ser desligadas com um toque. Feito na União Europeia, em conformidade com o GDPR."]
       ],
-      "note": "Feito na Dinamarca pela <strong>12F ApS</strong> (CVR 45362957), com <a href=\"/about.html\" hreflang=\"en\">uma pessoa responsável, com nome e sobrenome (página em inglês)</a>, por cada palavra deste site. Não exibimos anúncios, não vendemos dados e não publicamos avaliações que não recebemos.",
+      "note": "Feito na Dinamarca pela <strong>12F ApS</strong> (CVR 45362957). Por trás de cada palavra deste site existe <a href=\"/about.html\" hreflang=\"en\">uma pessoa com nome e sobrenome (página em inglês)</a>. Não exibimos anúncios, não vendemos dados e não inventamos avaliações.",
       "alt": "Tela de privacidade: sem conta nem cadastro, dados no aparelho, sincronização privada pelo iCloud, sem anúncios e sem rastreamento"
     },
     "compare": {
@@ -198,7 +198,7 @@
         {"q": "Preciso criar uma conta?", "a": "Não. Não tem cadastro nem login. Seus itens ficam no seu aparelho e, se você ativar a sincronização, passam só pelo seu próprio iCloud."},
         {"q": "O wrnty lê a nota fiscal automaticamente?", "a": "Não. Você digita o produto, a loja, a data da compra e o prazo da garantia e anexa uma foto da nota ou o PDF da nota fiscal eletrônica que chegou por e-mail. Leva menos de um minuto por item, e você sabe exatamente o que ficou salvo."},
         {"q": "Ainda preciso guardar a nota em papel?", "a": "Sim. A foto deixa a data e os dados legíveis e sempre com você, mas as condições de garantia de alguns fabricantes pedem o comprovante original. Guarde o original numa pasta; o wrnty garante que você saiba onde ele está e quando vai precisar dele."},
-        {"q": "Em quais aparelhos o wrnty funciona?", "a": "No iPhone com iOS 17 ou posterior. Pelo seu próprio iCloud, seus itens continuam iguais nos seus aparelhos, por exemplo quando você troca de iPhone. Não existe versão para Android nem para web. Como tratamos os dados está na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.", "schema": "No iPhone com iOS 17 ou posterior. Pelo seu próprio iCloud, seus itens continuam iguais nos seus aparelhos, por exemplo quando você troca de iPhone. Não existe versão para Android nem para web."}
+        {"q": "Em quais aparelhos o wrnty funciona?", "a": "No iPhone com iOS 17 ou posterior. Pelo seu próprio iCloud, seus itens vão junto quando você troca de iPhone. Não existe versão para Android nem para web. Explicamos como tratamos os dados na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.", "schema": "No iPhone com iOS 17 ou posterior. Pelo seu próprio iCloud, seus itens vão junto quando você troca de iPhone. Não existe versão para Android nem para web."}
       ]
     },
     "closing": {

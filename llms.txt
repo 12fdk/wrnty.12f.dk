@@ -117,6 +117,9 @@ The app itself is localised into 46 languages. Besides English, this site has a 
 - [हिन्दी](https://wrnty.12f.dk/hi/) — `hi`
 - [বাংলা](https://wrnty.12f.dk/bn/) — `bn`
 - [मराठी](https://wrnty.12f.dk/mr/) — `mr`
+- [ગુજરાતી](https://wrnty.12f.dk/gu/) — `gu`
+- [ਪੰਜਾਬੀ](https://wrnty.12f.dk/pa/) — `pa`
+- [ଓଡ଼ିଆ](https://wrnty.12f.dk/or/) — `or`
 - [தமிழ்](https://wrnty.12f.dk/ta/) — `ta`
 - [తెలుగు](https://wrnty.12f.dk/te/) — `te`
 - [ಕನ್ನಡ](https://wrnty.12f.dk/kn/) — `kn`
