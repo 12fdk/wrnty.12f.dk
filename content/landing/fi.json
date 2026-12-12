@@ -1,7 +1,20 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
-    "months": ["tammikuuta", "helmikuuta", "maaliskuuta", "huhtikuuta", "toukokuuta", "kesäkuuta", "heinäkuuta", "elokuuta", "syyskuuta", "lokakuuta", "marraskuuta", "joulukuuta"],
+    "months": [
+      "tammikuuta",
+      "helmikuuta",
+      "maaliskuuta",
+      "huhtikuuta",
+      "toukokuuta",
+      "kesäkuuta",
+      "heinäkuuta",
+      "elokuuta",
+      "syyskuuta",
+      "lokakuuta",
+      "marraskuuta",
+      "joulukuuta"
+    ],
     "pattern": "{d}. {month} {y}"
   },
   "strings": {
@@ -71,8 +84,15 @@
     "hero": {
       "h1": "Kun jokin hajoaa,<br><span class=\"mark\">kuitti on jo tallessa.</span>",
       "sub": "wrnty on takuusovellus iPhonelle: kuitti, ostopäivä ja takuun pituus samassa paikassa, muistutus ennen kuin takuu päättyy – ja kaikki valmiina, kun viet laitteen takaisin kauppaan.",
-      "secondary": {"href": "#kuitit", "text": "Miksi kuitti katoaa? ↓"},
-      "trust": ["Kertamaksu, ei tilausta", "Ei tiliä", "Tiedot pysyvät laitteellasi"],
+      "secondary": {
+        "href": "#kuitit",
+        "text": "Miksi kuitti katoaa? ↓"
+      },
+      "trust": [
+        "Kertamaksu, ei tilausta",
+        "Ei tiliä",
+        "Tiedot pysyvät laitteellasi"
+      ],
       "shots_label": "Kuvakaappauksia wrnty-sovelluksesta",
       "alt_detail": "Tuotenäkymä: iPhone 15 Pro, myyjä, hinta, ostopäivä, 24 kuukauden takuu ja jäljellä oleva aika",
       "alt_list": "wrntyn takuulista: takuun piirissä olevien tuotteiden yhteisarvo ja neljä voimassa olevaa takuuta",
@@ -81,10 +101,22 @@
     "strip": {
       "label": "Lyhyesti",
       "items": [
-        ["Kertamaksu", "ei koskaan tilausta"],
-        ["Ei tiliä", "ei rekisteröitymistä eikä kirjautumista"],
-        ["Ei mainoksia", "ei seurantaa eikä tietojen myyntiä"],
-        ["Suomeksi", "ja 45 muulla kielellä"]
+        [
+          "Kertamaksu",
+          "ei koskaan tilausta"
+        ],
+        [
+          "Ei tiliä",
+          "ei rekisteröitymistä eikä kirjautumista"
+        ],
+        [
+          "Ei mainoksia",
+          "ei seurantaa eikä tietojen myyntiä"
+        ],
+        [
+          "Suomeksi",
+          "ja 45 muulla kielellä"
+        ]
       ]
     },
     "know": {
@@ -93,41 +125,104 @@
       "h2": "Maksat korjauksen itse, <span class=\"mark\">vaikka takuu olisi voimassa</span>",
       "lede": "Harva reklamaatio kaatuu takuuehtoihin. Useimmiten se kaatuu päivämäärään, jota kukaan ei muista, ja kuittiin, jota ei löydy.",
       "cards": [
-        {"label": "Kassakuitti", "h3": "Lämpöpaperi haalistuu", "p": "Kaupan kassalta saa yleensä kuitin lämpöpaperille, ja sen teksti haalistuu ajan, valon ja lämmön myötä. Kuva ostopäivänä pitää päivämäärän ja hinnan luettavina. Säilytä silti myös alkuperäinen: jotkin takuuehdot edellyttävät sitä."},
-        {"label": "Takuutodistus", "h3": "Takuukortti jää pakkaukseen", "p": "Osassa tuotteista on oma takuukortti tai takuutodistus, toisissa takuu löytyy vain valmistajan ehdoista. Tarvittavat tiedot ovat silti samat: ostopäivä, myyjä ja takuun pituus. Ne kannattaa kirjata talteen heti, ennen kuin pahvilaatikko lähtee kierrätykseen."},
-        {"label": "Verkko-ostokset", "h3": "Lasku on jossain sähköpostissa", "p": "Verkkokaupasta ostetun tuotteen ostotodiste on tilausvahvistus tai lasku sähköpostissa, ja monessa kaupassa kuitin saa nykyään myös sähköisenä. Kahden vuoden päästä sitä on vaikea löytää uutiskirjeiden seasta. Tallenna PDF suoraan tuotteen yhteyteen."}
+        {
+          "label": "Kassakuitti",
+          "h3": "Lämpöpaperi haalistuu",
+          "p": "Kaupan kassalta saa yleensä kuitin lämpöpaperille, ja sen teksti haalistuu ajan, valon ja lämmön myötä. Ostopäivänä otettu kuva pitää päivämäärän ja hinnan luettavina. Säilytä silti myös alkuperäinen: jotkin takuuehdot edellyttävät sitä."
+        },
+        {
+          "label": "Takuutodistus",
+          "h3": "Takuukortti jää pakkaukseen",
+          "p": "Osassa tuotteista on oma takuukortti tai takuutodistus, toisissa takuu löytyy vain valmistajan ehdoista. Tarvittavat tiedot ovat silti samat: ostopäivä, myyjä ja takuun pituus. Ne kannattaa kirjata talteen heti, ennen kuin pahvilaatikko lähtee kierrätykseen."
+        },
+        {
+          "label": "Verkko-ostokset",
+          "h3": "Lasku on jossain sähköpostissa",
+          "p": "Verkkokaupasta ostetun tuotteen ostotodiste on tilausvahvistus tai lasku sähköpostissa, ja monessa kaupassa kuitin saa nykyään myös sähköisenä. Kahden vuoden päästä sitä on vaikea löytää uutiskirjeiden seasta. Tallenna PDF suoraan tuotteen tietoihin."
+        }
       ],
       "nudge": "Mitä EU:n kuluttajansuoja sanoo, lyhyesti ja lähteineen: <a href=\"/rights/eu/\" hreflang=\"en\">Kuluttajan oikeudet EU:ssa (englanniksi) →</a>"
     },
     "features": {
       "eyebrow": "Ominaisuudet",
-      "h2": "Kaikki mitä takuu vaatii, <span class=\"underline-doodle\">ei mitään turhaa</span>",
+      "h2": "Kaikki, mitä takuu vaatii, <span class=\"underline-doodle\">ei mitään turhaa</span>",
       "lede": "Kuittikansio toimii, kunhan sitä pitää ajan tasalla ja muistaa avata ajoissa. wrnty hoitaa jälkimmäisen puolestasi.",
       "cards": [
-        {"h3": "Muistutus ennen vanhenemista", "p": "Kirjaa takuun pituus, niin wrnty muistuttaa hyvissä ajoin – ja widgetit näyttävät koti- ja lukitusnäytöllä, mikä vanhenee seuraavaksi. Ehdit reklamoida, kun takuu on vielä voimassa."},
-        {"h3": "Kuitti yhden napautuksen päässä", "p": "Kuvaa kuitti, lasku, takuutodistus ja laitteen tyyppikilpi. Myös PDF-tiedostot käyvät, esimerkiksi verkkokaupan lasku."},
-        {"h3": "Maksa kerran. Valmista.", "p": "Ei kuukausimaksua, ei uusimista eikä kokeilujaksoa, joka muuttuu huomaamatta tilaukseksi. Ostat Premiumin kerran, ja se on sinun."},
-        {"h3": "Tietosi pysyvät sinulla", "p": "Ei tiliä, ei rekisteröitymistä. Tuotteesi ovat laitteellasi ja synkronoituvat vain omaan iCloudiisi – ei minnekään muualle."}
+        {
+          "h3": "Muistutus ennen vanhenemista",
+          "p": "Kirjaa ostopäivä ja takuun pituus, niin wrnty laskee vanhenemispäivän ja muistuttaa ilmoituksella hyvissä ajoin. Ehdit reklamoida, kun takuu on vielä voimassa. Widgetit taas näyttävät koti- ja lukitusnäytöllä, mikä vanhenee seuraavaksi."
+        },
+        {
+          "h3": "Kuitti yhden napautuksen päässä",
+          "p": "Kuvaa kuitti, lasku, takuutodistus ja laitteen tyyppikilpi. Myös PDF-tiedostot käyvät, esimerkiksi verkkokaupan lasku."
+        },
+        {
+          "h3": "Maksa kerran. Sillä selvä.",
+          "p": "Ei kuukausimaksua, ei uusimista eikä kokeilujaksoa, joka muuttuu huomaamatta tilaukseksi. Ostat Premiumin kerran, ja se on sinun."
+        },
+        {
+          "h3": "Tietosi pysyvät sinulla",
+          "p": "Ei tiliä, ei rekisteröitymistä. Tuotteesi ovat laitteellasi, ja Premiumilla ne synkronoituvat vain omaan iCloudiisi – ei minnekään muualle."
+        }
       ],
       "more_sep": " – ",
       "more": [
-        ["Vanhenemismuistutukset", "Premiumilla valitset itse, milloin ne tulevat"],
-        ["Kuitit ja asiakirjat", "kuva tai PDF suoraan tuotteen tietoihin"],
-        ["PDF-vienti", "selkeä yhteenveto kauppaa tai vakuutusyhtiötä varten"],
-        ["iCloud-synkronointi", "listasi omassa iCloudissasi, myös seuraavassa iPhonessa"],
-        ["Widgetit", "seuraavaksi vanhenevat takuut koti- ja lukitusnäytöllä"],
-        ["Spotlight-haku", "avaa tuote suoraan iPhonen hausta"],
-        ["Kategoriat, merkit ja sarjanumerot", "järjestyksessä niin kuin itse haluat"],
-        ["Tumma tila ja VoiceOver", "aito iOS-sovellus, saavutettavuus mukana alusta asti"]
+        [
+          "Vanhenemismuistutukset",
+          "Premiumilla valitset itse, milloin ne tulevat"
+        ],
+        [
+          "Kuitit ja asiakirjat",
+          "kuva tai PDF suoraan tuotteen tietoihin"
+        ],
+        [
+          "PDF-vienti",
+          "selkeä yhteenveto kauppaa tai vakuutusyhtiötä varten"
+        ],
+        [
+          "iCloud-synkronointi",
+          "listasi omassa iCloudissasi, myös seuraavassa iPhonessa"
+        ],
+        [
+          "Widgetit",
+          "seuraavaksi vanhenevat takuut koti- ja lukitusnäytöllä"
+        ],
+        [
+          "Spotlight-haku",
+          "avaa tuote suoraan iPhonen hausta"
+        ],
+        [
+          "Kategoriat, merkit ja sarjanumerot",
+          "järjestyksessä niin kuin itse haluat"
+        ],
+        [
+          "Tumma tila ja VoiceOver",
+          "aito iOS-sovellus, saavutettavuus mukana alusta asti"
+        ]
       ]
     },
     "how": {
       "eyebrow": "Näin se toimii",
       "h2": "Kolme vaihetta. Sitten voit <span class=\"mark\">unohtaa koko asian</span>.",
       "steps": [
-        {"badge": "Lisää", "h3": "Kuvaa kuitti, kirjaa päivä", "p": "Kirjoita tuote, kauppa, ostopäivä ja takuun pituus ja liitä kuva kuitista. Yleisimmät takuuajat valitset yhdellä napautuksella. Sovellus ei lue kuittia puolestasi – näin tiedät tarkalleen, mitä on tallessa.", "alt": "Lisää takuutuote -näkymä: tuotekuva, tuotteen nimi, merkki, myyjä, ostopäivä ja hinta"},
-        {"badge": "Muistutus", "h3": "wrnty pitää päivämäärää silmällä", "p": "Ennen kuin takuu päättyy, saat ilmoituksen. Ei itse asetettuja kalenterimuistutuksia eikä ”eikös tuo ostettu vasta viime vuonna?”.", "alt": "Ilmoitus lukitusnäytöllä: takuu on päättymässä"},
-        {"badge": "Reklamoi", "h3": "Kaikki koossa reklamaatiota varten", "p": "Yhdellä napautuksella näet kuitin, sarjanumeron ja päivämäärät – tai viet tiedot PDF-tiedostoon kauppaa tai vakuutusyhtiötä varten.", "alt": "Vie PDF-tiedostoon -näkymä, jossa esikatseluna tuotteen tiedot, tuotekuvat ja kuittien kuvat"}
+        {
+          "badge": "Lisää",
+          "h3": "Kuvaa kuitti, kirjaa päivä",
+          "p": "Kirjoita tuote, kauppa, ostopäivä ja takuun pituus ja liitä kuva kuitista. Yleisimmät takuuajat valitset yhdellä napautuksella. Sovellus ei lue kuittia puolestasi – näin tiedät tarkalleen, mitä on tallessa.",
+          "alt": "Lisää takuutuote -näkymä: tuotekuva, tuotteen nimi, merkki, myyjä, ostopäivä ja hinta"
+        },
+        {
+          "badge": "Muistutus",
+          "h3": "wrnty pitää päivämäärää silmällä",
+          "p": "Ennen kuin takuu päättyy, saat ilmoituksen. Ei itse asetettuja kalenterimuistutuksia eikä ”eikös se ostettu vasta viime vuonna?”.",
+          "alt": "Ilmoitus lukitusnäytöllä: takuu on päättymässä"
+        },
+        {
+          "badge": "Reklamoi",
+          "h3": "Kaikki koossa reklamaatiota varten",
+          "p": "Yhdellä napautuksella näet kuitin, sarjanumeron ja päivämäärät – tai viet tiedot PDF-tiedostoon kauppaa tai vakuutusyhtiötä varten.",
+          "alt": "Vie PDF-tiedostoon -näkymä, jossa esikatseluna tuotteen tiedot, tuotekuvat ja kuittien kuvat"
+        }
       ]
     },
     "glance": {
@@ -135,9 +230,18 @@
       "h2": "Näe, mikä vanhenee, <span class=\"underline-doodle\">avaamatta sovellusta</span>",
       "lede": "Takuita ei tarvitse miettiä. Vain silloin, kun siitä on hyötyä.",
       "items": [
-        ["Widgetit koti- ja lukitusnäytölle", "Mikä vanhenee seuraavaksi ja montako päivää on jäljellä."],
-        ["Kokonaisarvo yhdellä silmäyksellä", "Paljonko ostoksistasi on juuri nyt takuun piirissä, tuote tuotteelta."],
-        ["Järjestys, joka sopii sinulle", "Vanhenemisen, hinnan, ostopäivän tai nimen mukaan – pian vanhenevat ylimpänä."]
+        [
+          "Widgetit koti- ja lukitusnäytölle",
+          "Mikä vanhenee seuraavaksi ja montako päivää on jäljellä."
+        ],
+        [
+          "Kokonaisarvo yhdellä silmäyksellä",
+          "Paljonko ostoksistasi on juuri nyt takuun piirissä, tuote tuotteelta."
+        ],
+        [
+          "Järjestys, joka sopii sinulle",
+          "Vanhenemisen, hinnan, ostopäivän tai nimen mukaan – pian vanhenevat ylimpänä."
+        ]
       ],
       "alt_widget": "Kotinäytön widget: seuraavaksi vanhenevat takuut ja jäljellä oleva aika",
       "alt_list": "Takuulista: kokonaisarvo ja jokaisen tuotteen tila"
@@ -147,11 +251,20 @@
       "h2": "Yksityinen alusta asti, <span class=\"underline-doodle\">ei asetuksen takana</span>",
       "lede": "Kuiteistasi näkee, mitä omistat ja mitä se maksoi. wrnty kohtelee niitä sen mukaisesti.",
       "items": [
-        ["Ei tiliä, ei rekisteröitymistä", "Ei mitään luotavaa, muistettavaa tai murrettavaa."],
-        ["Pysyy laitteellasi", "Tallennetaan paikallisesti ja synkronoidaan vain omaan iCloudiisi."],
-        ["Ei mainoksia, ei seurantaa, ei myyntiä", "Mahdollinen analytiikka on anonyymia, ja sen saa pois päältä yhdellä napautuksella. Tehty EU:ssa, EU:n tietosuoja-asetuksen (GDPR) mukainen."]
+        [
+          "Ei tiliä, ei rekisteröitymistä",
+          "Ei mitään luotavaa, muistettavaa tai murrettavaa."
+        ],
+        [
+          "Pysyy laitteellasi",
+          "Tallennetaan paikallisesti ja synkronoidaan vain omaan iCloudiisi."
+        ],
+        [
+          "Ei mainoksia, ei seurantaa, ei myyntiä",
+          "Mahdollinen analytiikka on anonyymia, ja sen saa pois päältä yhdellä napautuksella. Tehty EU:ssa, EU:n tietosuoja-asetuksen (GDPR) mukainen."
+        ]
       ],
-      "note": "Tekijä on tanskalainen <strong>12F ApS</strong> (CVR 45362957), ja jokaisesta tämän sivuston sanasta vastaa <a href=\"/about.html\" hreflang=\"en\">nimetty henkilö (sivu englanniksi)</a>. Emme näytä mainoksia, emme myy tietoja emmekä julkaise arvosteluja, joita emme ole saaneet.",
+      "note": "Sovelluksen tekijä on tanskalainen <strong>12F ApS</strong> (CVR 45362957), ja jokaisesta tämän sivuston sanasta vastaa <a href=\"/about.html\" hreflang=\"en\">nimetty henkilö (sivu englanniksi)</a>. Emme näytä mainoksia, emme myy tietoja emmekä julkaise keksittyjä arvosteluja.",
       "alt": "Yksityisyysnäkymä: ei tiliä eikä rekisteröitymistä, tiedot pysyvät laitteella, yksityinen iCloud-synkronointi, ei mainoksia eikä seurantaa"
     },
     "compare": {
@@ -162,22 +275,48 @@
       "col_manual": "Itse",
       "col_us": "wrntyllä",
       "rows": [
-        ["Kuitin löytäminen 20 kuukauden päästä", "Laatikko, kansio, sähköposti", "Yksi napautus tuotteeseen"],
-        ["Tieto takuun päättymisestä", "Selviää vasta, kun on myöhäistä", "Muistutus ennen vanhenemista"],
-        ["Luettava kuitti", "Haalistuva lämpöpaperi", "Kuva ostopäivältä"],
-        ["Paperit reklamaatiota varten", "Toivottavasti kaikki on vielä tallessa", "PDF sekunneissa"],
-        ["Mitä se maksaa", "Silloin tällöin menetetty reklamaatio", "Yksi kertaosto"]
+        [
+          "Kuitin löytäminen 20 kuukauden päästä",
+          "Laatikko, kansio, sähköposti",
+          "Yksi napautus tuotteeseen"
+        ],
+        [
+          "Tieto takuun päättymisestä",
+          "Selviää vasta, kun on myöhäistä",
+          "Muistutus ennen vanhenemista"
+        ],
+        [
+          "Luettava kuitti",
+          "Haalistuva lämpöpaperi",
+          "Kuva ostopäivältä"
+        ],
+        [
+          "Paperit reklamaatiota varten",
+          "Toivottavasti kaikki on vielä tallessa",
+          "PDF sekunneissa"
+        ],
+        [
+          "Mitä se maksaa",
+          "Silloin tällöin menetetty reklamaatio",
+          "Yksi kertaosto"
+        ]
       ]
     },
     "pricing": {
       "eyebrow": "Hinnat",
       "h2": "Aloita ilmaiseksi. Päivitä kerran, jos tarvitset enemmän.",
-      "lede": "Ei maksukorttia aloittaessa, ei aikarajaa. Päivitä vasta, kun kaksi tuotetta ei enää riitä.",
+      "lede": "Aloittamiseen ei tarvita maksukorttia, eikä aikarajaa ole. Päivitä vasta, kun kaksi tuotetta ei enää riitä.",
       "free": {
         "name": "Ilmainen",
         "price": "Maksuton",
         "note": "Riittää kahdelle sinulle tärkeimmälle tuotteelle.",
-        "items": ["Enintään 2 tuotetta", "Kuvat kuiteista ja ostotodisteista", "Tuotetiedot, sarjanumerot ja kategoriat", "Vanhenemismuistutus jokaiselle tuotteelle", "Järjestys merkin, kategorian ja päivämäärän mukaan"],
+        "items": [
+          "Enintään 2 tuotetta",
+          "Kuvat kuiteista ja ostotodisteista",
+          "Tuotetiedot, sarjanumerot ja kategoriat",
+          "Vanhenemismuistutus jokaiselle tuotteelle",
+          "Järjestys merkin, kategorian ja päivämäärän mukaan"
+        ],
         "cta": "Aloita ilmaiseksi"
       },
       "premium": {
@@ -185,7 +324,12 @@
         "name": "Premium",
         "price": "Maksa kerran",
         "note": "Osta kerran, pidä aina. Ei koskaan tilausta.",
-        "items": ["Rajattomasti tuotteita", "Valitse, milloin kukin muistutus tulee", "PDF-vienti reklamaatiota varten", "iCloud-synkronointi, jakaminen ja tulostus"],
+        "items": [
+          "Rajattomasti tuotteita",
+          "Valitse, milloin kukin muistutus tulee",
+          "PDF-vienti reklamaatiota varten",
+          "iCloud-synkronointi, jakaminen ja tulostus"
+        ],
         "cta": "Lataa wrnty"
       },
       "footnote": "Premium on kertaluonteinen sovelluksen sisäinen osto – App Store näyttää ajantasaisen hinnan. Ei koskaan tilausta."
@@ -194,12 +338,31 @@
       "eyebrow": "Kysymyksiä",
       "h2": "Hyviä kysymyksiä",
       "items": [
-        {"q": "Onko wrnty ilmainen?", "a": "Kahden tuotteen seuranta on ilmaista, ja mukana ovat kuittien kuvat, tuotetiedot, kategoriat ja vanhenemismuistutus. Premium on kertaosto ilman tilausta: rajattomasti tuotteita, itse valittu muistutusaika, iCloud-synkronointi, PDF-vienti sekä jakaminen ja tulostus."},
-        {"q": "Onko Premium todella kertaosto?", "a": "On. Maksat kerran, ja Premium on sinun. Ei kuukausimaksua, ei uusimista eikä kokeilujaksoa, joka muuttuu huomaamatta tilaukseksi. Ajantasainen hinta näkyy App Storessa."},
-        {"q": "Tarvitsenko tilin?", "a": "Et. Rekisteröitymistä tai kirjautumista ei ole. Tuotteesi pysyvät laitteellasi ja synkronoituvat vain omaan iCloudiisi, jos otat synkronoinnin käyttöön."},
-        {"q": "Lukeeko wrnty kuitin automaattisesti?", "a": "Ei. Kirjoitat tuotteen, kaupan, ostopäivän ja takuun pituuden itse ja liität kuvan tai PDF-tiedoston kuitista. Siihen menee alle minuutti tuotetta kohden, ja tiedät tarkalleen, mitä on tallennettu."},
-        {"q": "Kannattaako paperikuitti silti säilyttää?", "a": "Kannattaa. Kuva pitää päivämäärän ja tiedot luettavina ja aina mukana, mutta osa valmistajien takuuehdoista edellyttää alkuperäistä ostotodistetta. Pidä alkuperäinen kansiossa – wrnty muistuttaa ajoissa, kun takuu on päättymässä."},
-        {"q": "Millä laitteilla wrnty toimii?", "a": "iPhonessa, jossa on iOS 17 tai uudempi. Oman iCloudisi kautta tuotteesi siirtyvät mukana, esimerkiksi kun vaihdat uuteen iPhoneen. Android- tai verkkoversiota ei ole. Tietojen käsittelystä kerrotaan <a href=\"/privacy-policy.html\" hreflang=\"en\">tietosuojaselosteessa (englanniksi)</a>.", "schema": "iPhonessa, jossa on iOS 17 tai uudempi. Oman iCloudisi kautta tuotteesi siirtyvät mukana, esimerkiksi kun vaihdat uuteen iPhoneen. Android- tai verkkoversiota ei ole."}
+        {
+          "q": "Onko wrnty ilmainen?",
+          "a": "Kahden tuotteen seuranta on ilmaista, ja mukana ovat kuittien kuvat, tuotetiedot, kategoriat sekä vanhenemismuistutus jokaiselle tuotteelle. Premium on kertaosto ilman tilausta: rajattomasti tuotteita, itse valittu muistutusaika, iCloud-synkronointi, PDF-vienti sekä jakaminen ja tulostus."
+        },
+        {
+          "q": "Onko Premium todella kertaosto?",
+          "a": "On. Maksat kerran, ja Premium on sinun. Ei kuukausimaksua, ei uusimista eikä kokeilujaksoa, joka muuttuu huomaamatta tilaukseksi. Ajantasainen hinta näkyy App Storessa."
+        },
+        {
+          "q": "Tarvitsenko tilin?",
+          "a": "Et. Rekisteröitymistä tai kirjautumista ei ole. Tuotteesi pysyvät laitteellasi. Premiumilla voit synkronoida ne omaan iCloudiisi, ei minnekään muualle."
+        },
+        {
+          "q": "Lukeeko wrnty kuitin automaattisesti?",
+          "a": "Ei. Kirjoitat tuotteen, kaupan, ostopäivän ja takuun pituuden itse ja liität kuvan tai PDF-tiedoston kuitista. Siihen menee alle minuutti tuotetta kohden, ja tiedät tarkalleen, mitä on tallennettu."
+        },
+        {
+          "q": "Kannattaako paperikuitti silti säilyttää?",
+          "a": "Kannattaa. Kuva pitää päivämäärän ja tiedot luettavina ja aina mukana, mutta osa valmistajien takuuehdoista edellyttää alkuperäistä ostotodistetta. Pidä alkuperäinen kansiossa – wrnty muistuttaa ajoissa, kun takuu on päättymässä."
+        },
+        {
+          "q": "Millä laitteilla wrnty toimii?",
+          "a": "iPhonessa, jossa on iOS 17 tai uudempi. Premiumilla tuotteesi siirtyvät oman iCloudisi kautta mukana, esimerkiksi kun vaihdat uuteen iPhoneen. Android- tai verkkoversiota ei ole. Tietojen käsittelystä kerrotaan <a href=\"/privacy-policy.html\" hreflang=\"en\">tietosuojaselosteessa (englanniksi)</a>.",
+          "schema": "iPhonessa, jossa on iOS 17 tai uudempi. Premiumilla tuotteesi siirtyvät oman iCloudisi kautta mukana, esimerkiksi kun vaihdat uuteen iPhoneen. Android- tai verkkoversiota ei ole."
+        }
       ]
     },
     "closing": {

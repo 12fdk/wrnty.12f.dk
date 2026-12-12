@@ -1,5 +1,5 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
     "months": ["januarja", "februarja", "marca", "aprila", "maja", "junija", "julija", "avgusta", "septembra", "oktobra", "novembra", "decembra"],
     "pattern": "{d}. {month} {y}"
@@ -12,12 +12,12 @@
     "nav_pricing": "Cene",
     "nav_blog": "Blog",
     "nav_faq": "Vprašanja",
-    "nav_get_app": "Prenesi aplikacijo",
-    "nav_cta": "Prenesi wrnty",
+    "nav_get_app": "Prenesite aplikacijo",
+    "nav_cta": "Prenesite wrnty",
     "crumb_home": "Domov",
     "crumb_blog": "Blog",
     "min_read": "{n} min branja",
-    "read_it": "Preberi →",
+    "read_it": "Preberite →",
     "by": "Avtor:",
     "edited_by": "Urednik:",
     "all_posts": "← Vsi prispevki",
@@ -28,7 +28,7 @@
     "keep_reading": "Preberite še",
     "common_questions": "Pogosta vprašanja",
     "sources": "Viri",
-    "footer_about": "Vse garancije, računi in datumi poteka na enem mestu – da ob okvari uveljavite reklamacijo, namesto da plačate dvakrat. Enkraten nakup, brez registracije. Ustvarja 12F ApS iz Danske.",
+    "footer_about": "Vse garancije, računi in datumi poteka na enem mestu – da ob okvari uveljavite reklamacijo, namesto da plačate dvakrat. Enkraten nakup, brez registracije. Aplikacijo razvija danska družba 12F ApS.",
     "footer_product": "Aplikacija",
     "footer_more": "Več",
     "footer_app_store": "App Store",
@@ -53,14 +53,14 @@
   },
   "landing": {
     "meta_title": "Aplikacija za garancije in račune na iPhonu | wrnty",
-    "description": "Hranite garancije in račune v iPhonu, prejmite opomnik, preden garancija poteče, in izvozite PDF za reklamacijo. Enkraten nakup, brez registracije.",
+    "description": "Hranite garancije in račune na iPhonu, prejmite opomnik, preden garancija poteče, in izvozite PDF za reklamacijo. Enkraten nakup, brez registracije.",
     "keywords": "aplikacija za garancije, računi, garancijski list, opomnik za garancijo, dokazilo o nakupu, reklamacija, iPhone",
     "og_title": "wrnty – ko se pokvari, je račun že pri roki.",
-    "og_description": "Garancije, računi in datumi poteka na enem mestu v iPhonu, opomnik pred potekom garancije in PDF za reklamacijo. Enkraten nakup, brez naročnine.",
+    "og_description": "Garancije, računi in datumi poteka na enem mestu na iPhonu, opomnik pred potekom garancije in PDF za reklamacijo. Enkraten nakup, brez naročnine.",
     "og_image_alt": "wrnty – aplikacija za garancije in račune na iPhonu",
     "schema": {
       "app_name": "Wrnty: Garancija in računi",
-      "description": "Garancije in računi v iPhonu, opomnik pred potekom garancije in izvoz v PDF za reklamacijo. Enkraten nakup, brez naročnine. Podatki ostanejo v vaši napravi.",
+      "description": "Garancije in računi na iPhonu, opomnik pred potekom garancije in izvoz v PDF za reklamacijo. Enkraten nakup, brez naročnine. Podatki ostanejo v vaši napravi.",
       "feature_list": "Spremljanje garancij, shranjevanje računov in dokumentov, opomniki o poteku, gradniki na začetnem in zaklenjenem zaslonu, izvoz v PDF za reklamacijo, sinhronizacija iCloud, iskanje Spotlight, podatki shranjeni v napravi",
       "requirements": "iOS 17 ali novejši, iPhone",
       "currency": "EUR",
@@ -82,7 +82,7 @@
       "label": "Na kratko",
       "items": [
         ["Enkratno", "plačate enkrat, brez naročnine"],
-        ["Brez prijave", "ni uporabniškega računa ne registracije"],
+        ["Brez prijave", "ne potrebujete uporabniškega računa"],
         ["Brez oglasov", "in brez sledenja ali prodaje podatkov"],
         ["V slovenščini", "in v 45 drugih jezikih"]
       ]
@@ -91,9 +91,9 @@
       "id": "racun",
       "eyebrow": "Zakaj je to pomembno",
       "h2": "Popravilo, ki ga plačate, <span class=\"mark\">čeprav garancija še velja</span>",
-      "lede": "Reklamacija le redko pade zaradi same garancije. Pade zaradi datuma, ki se ga nihče ne spomni, in računa, ki ga nihče ne najde.",
+      "lede": "Garancija le redko propade zaradi drobnega tiska. Propade zaradi datuma, ki se ga nihče ne spomni, in računa, ki ga nihče ne najde.",
       "cards": [
-        {"label": "Račun", "h3": "Račun zbledi", "p": "Blagajniški računi so večinoma natisnjeni na termični papir, ki sčasoma, na toploti in svetlobi bledi. Fotografija na dan nakupa ohrani datum in znesek berljiva. Original vseeno shranite – nekatere garancije ga zahtevajo."},
+        {"label": "Račun", "h3": "Račun zbledi", "p": "Blagajniški računi so večinoma natisnjeni na termični papir, ki sčasoma zbledi – na toploti in svetlobi še hitreje. Fotografija na dan nakupa ohrani datum in znesek berljiva. Original vseeno shranite – nekateri proizvajalci ga zahtevajo."},
         {"label": "Garancijski list", "h3": "Garancijski list ostane v škatli", "p": "Številnim aparatom je priložen garancijski list, pogosto s prostorom za žig trgovine in datum prodaje. Konča v škatli ali v predalu z navodili – potrebujete pa ga ravno takrat, ko se nihče ne spomni, kje je."},
         {"label": "Spletni nakupi", "h3": "Račun nekje v e-pošti", "p": "Pri spletnem nakupu je dokazilo o nakupu običajno račun ali potrdilo o naročilu v e-pošti. Po dveh letih ga v nabiralniku, polnem e-novic, le stežka najdete. PDF zato takoj shranite k izdelku."}
       ],
@@ -102,21 +102,21 @@
     "features": {
       "eyebrow": "Funkcije",
       "h2": "Vse, kar garancija potrebuje, <span class=\"underline-doodle\">in nič več</span>",
-      "lede": "Mapa z računi deluje, dokler zanjo skrbite in vanjo pravočasno pogledate. Drugi del namesto vas opravi wrnty.",
+      "lede": "Mapa z računi deluje, če jo urejate in vanjo pogledate pravočasno. Na pravi trenutek pa namesto vas pazi wrnty.",
       "cards": [
-        {"h3": "Opomnik pred potekom", "p": "Vnesite dolžino garancije in wrnty vas pravočasno opozori, da reklamacijo uveljavite, dokler garancija še velja. Gradniki na začetnem in zaklenjenem zaslonu pokažejo, kaj poteče najprej."},
+        {"h3": "Opomnik pred potekom", "p": "Vnesite datum nakupa in dolžino garancije – wrnty izračuna datum poteka in vas z obvestilom opomni, dokler je še čas za reklamacijo. Gradniki na začetnem in zaklenjenem zaslonu pa pokažejo, kaj poteče najprej."},
         {"h3": "Račun z enim dotikom", "p": "Fotografirajte račun, garancijski list in tipsko ploščico. Primerne so tudi datoteke PDF, na primer račun iz spletne trgovine."},
-        {"h3": "Plačate enkrat. In to je to.", "p": "Brez mesečnine, brez podaljšanj, brez preizkusnega obdobja, ki se potiho spremeni v naročnino. Premium kupite enkrat in ostane vaš."},
-        {"h3": "Vaši podatki ostanejo pri vas", "p": "Brez uporabniškega računa in registracije. Vaši izdelki so v vaši napravi in se sinhronizirajo samo prek vašega lastnega iClouda – nikamor drugam."}
+        {"h3": "Plačate enkrat – in to je vse.", "p": "Brez mesečnine, brez podaljšanj, brez preizkusnega obdobja, ki se potiho spremeni v naročnino. Premium kupite enkrat in ostane vaš."},
+        {"h3": "Vaši podatki ostanejo pri vas", "p": "Brez uporabniškega računa in registracije. Vaši izdelki ostanejo v napravi. S Premiumom se sinhronizirajo samo prek vašega lastnega iClouda – nikamor drugam."}
       ],
       "more_sep": " – ",
       "more": [
-        ["Opomniki o poteku", "v Premiumu izberete, kdaj pridejo"],
+        ["Opomniki o poteku", "za vsak izdelek; s Premiumom izberete, kdaj pridejo"],
         ["Računi in dokumenti", "fotografija ali PDF kar pri izdelku"],
         ["Izvoz v PDF", "pregleden seznam za trgovino ali zavarovalnico"],
         ["Sinhronizacija iCloud", "vaš seznam v vašem iCloudu, tudi na naslednjem iPhonu"],
         ["Gradniki", "kaj poteče najprej, na začetnem in zaklenjenem zaslonu"],
-        ["Iskanje Spotlight", "izdelek odprete kar iz iskanja v iOS"],
+        ["Iskanje Spotlight", "izdelek odprete kar iz iskanja na iPhonu"],
         ["Kategorije, znamke in serijske številke", "urejeno tako, kot kupujete"],
         ["Temni način in VoiceOver", "izvorna aplikacija za iOS, zasnovana z mislijo na dostopnost"]
       ]
@@ -132,12 +132,12 @@
     },
     "glance": {
       "eyebrow": "Na prvi pogled",
-      "h2": "Kaj poteka, vidite <span class=\"underline-doodle\">brez odpiranja aplikacije</span>",
-      "lede": "Na garancije vam ni treba misliti. Samo takrat, ko se splača.",
+      "h2": "Kaj kmalu poteče, vidite <span class=\"underline-doodle\">brez odpiranja aplikacije</span>",
+      "lede": "Na garancije vam ni treba misliti – razen takrat, ko se splača.",
       "items": [
         ["Gradniki na začetnem in zaklenjenem zaslonu", "Kaj poteče najprej in koliko dni je še ostalo."],
         ["Skupna vrednost na prvi pogled", "Koliko so vredne vaše stvari, ki so trenutno v garanciji – izdelek za izdelkom."],
-        ["Vrstni red po vaše", "Po datumu poteka, ceni, datumu nakupa ali imenu – kar kmalu poteče, je na vrhu."]
+        ["Razvrstite po svoje", "Po datumu poteka, ceni, datumu nakupa ali imenu – kar kmalu poteče, je na vrhu."]
       ],
       "alt_widget": "Gradnik na začetnem zaslonu z garancijami, ki potečejo najprej, in preostalim časom",
       "alt_list": "Seznam garancij s skupno vrednostjo in stanjem vsakega izdelka"
@@ -148,10 +148,10 @@
       "lede": "Računi povedo, kaj imate in koliko je stalo. wrnty z njimi ravna z ustrezno skrbnostjo.",
       "items": [
         ["Brez uporabniškega računa in registracije", "Ničesar vam ni treba ustvariti ali si zapomniti – in ni ničesar, v kar bi kdo vdrl."],
-        ["Ostane v napravi", "Shranjeno lokalno, sinhronizirano samo prek vašega zasebnega iClouda."],
+        ["Ostane v napravi", "Shranjeno lokalno. Sinhronizacija s Premiumom poteka samo prek vašega zasebnega iClouda."],
         ["Brez oglasov, sledenja in prodaje podatkov", "Morebitna statistika je anonimna in jo izklopite z enim dotikom. Narejeno v EU, skladno z GDPR."]
       ],
-      "note": "Ustvarja <strong>12F ApS</strong> (CVR 45362957) iz Danske, za vsako besedo na tej strani pa stoji <a href=\"/about.html\" hreflang=\"en\">konkretna oseba (stran v angleščini)</a>. Ne prikazujemo oglasov, ne prodajamo podatkov in ne objavljamo mnenj, ki jih nismo prejeli.",
+      "note": "wrnty razvija danska družba <strong>12F ApS</strong> (CVR 45362957), za vsako besedo na tej strani pa stoji <a href=\"/about.html\" hreflang=\"en\">resnična oseba (stran v angleščini)</a>. Ne prikazujemo oglasov, ne prodajamo podatkov in ne objavljamo izmišljenih mnenj uporabnikov.",
       "alt": "Zaslon zasebnosti: brez uporabniškega računa in registracije, podatki ostanejo v napravi, zasebna sinhronizacija iCloud, brez oglasov in sledenja"
     },
     "compare": {
@@ -166,13 +166,13 @@
         ["Vedeti, kdaj garancija poteče", "Izveste, ko je že prepozno", "Opomnik pred potekom"],
         ["Berljiv račun", "Bledeč termični papir", "Fotografija z dneva nakupa"],
         ["Dokumenti za reklamacijo", "Upanje, da se je vse ohranilo", "PDF v nekaj sekundah"],
-        ["Koliko stane", "Tu in tam popravilo, ki bi lahko bilo brezplačno", "En sam enkraten nakup"]
+        ["Koliko stane", "Tu in tam popravilo, ki bi lahko bilo brezplačno", "Enkraten nakup"]
       ]
     },
     "pricing": {
       "eyebrow": "Cene",
       "h2": "Začnite brezplačno. Ko potrebujete več, nadgradite enkrat.",
-      "lede": "Za začetek ne potrebujete kartice in nič se ne odšteva. Na Premium preklopite šele, ko vam dva izdelka ne bosta več dovolj.",
+      "lede": "Za začetek ne potrebujete plačilne kartice in nič se vam ne zaračuna. Na Premium preklopite šele, ko vam dva izdelka ne bosta več dovolj.",
       "free": {
         "name": "Osnovna različica",
         "price": "Brezplačno",
@@ -184,7 +184,7 @@
         "flag": "Enkratno",
         "name": "Premium",
         "price": "Plačate enkrat",
-        "note": "Kupite enkrat in je vaše za vedno. Nikoli naročnina.",
+        "note": "Kupite enkrat in je vaš za vedno. Nikoli naročnina.",
         "items": ["Neomejeno izdelkov", "Izbira, kdaj pride vsak opomnik", "Izvoz v PDF za reklamacijo", "Sinhronizacija iCloud, deljenje in tiskanje"],
         "cta": "Prenesite wrnty"
       },
@@ -194,17 +194,17 @@
       "eyebrow": "Vprašanja",
       "h2": "Iskrena vprašanja",
       "items": [
-        {"q": "Ali lahko wrnty uporabljam brezplačno?", "a": "Da. Dva izdelka lahko vodite brezplačno – s fotografijami računov, podrobnostmi izdelka, kategorijami in opomnikom o poteku. Premium je enkraten nakup brez naročnine: neomejeno izdelkov, izbira časa vsakega opomnika, sinhronizacija iCloud, izvoz v PDF, deljenje in tiskanje."},
+        {"q": "Ali lahko wrnty uporabljam brezplačno?", "a": "Da. Dva izdelka lahko vodite brezplačno – s fotografijami računov, podrobnostmi izdelka, kategorijami in opomnikom o poteku za vsak izdelek. Premium je enkraten nakup brez naročnine: neomejeno izdelkov, izbira časa vsakega opomnika, sinhronizacija iCloud, izvoz v PDF, deljenje in tiskanje."},
         {"q": "Je Premium res enkraten nakup?", "a": "Da. Plačate enkrat in Premium je vaš. Brez mesečnih stroškov, brez podaljšanj in brez preizkusnega obdobja, ki se potiho spremeni v naročnino. Trenutno ceno prikaže App Store."},
-        {"q": "Ali potrebujem uporabniški račun?", "a": "Ne. Ni registracije ne prijave. Vaši izdelki ostanejo v napravi in se sinhronizirajo samo prek vašega lastnega iClouda – če sinhronizacijo vklopite."},
+        {"q": "Ali potrebujem uporabniški račun?", "a": "Ne. Ni ne registracije ne prijave. Vaši izdelki ostanejo v napravi. S Premiumom se lahko sinhronizirajo prek vašega lastnega iClouda – in nikamor drugam."},
         {"q": "Ali wrnty račune bere samodejno?", "a": "Ne. Izdelek, trgovino, datum nakupa in dolžino garancije vnesete sami ter priložite fotografijo ali PDF računa. Za en izdelek potrebujete manj kot minuto in natanko veste, kaj je shranjeno."},
         {"q": "Ali naj papirnati račun vseeno shranim?", "a": "Da. S fotografijo so datum in podrobnosti berljivi in vedno pri roki, vendar garancijski pogoji nekaterih proizvajalcev zahtevajo izvirno dokazilo o nakupu. Original hranite v mapi – wrnty pa vas bo pravočasno opomnil, da garancija poteka."},
-        {"q": "Na katerih napravah deluje wrnty?", "a": "Na iPhonu z iOS 17 ali novejšim. Prek vašega iClouda gredo izdelki z vami, na primer na nov iPhone. Različice za Android ali splet ni. Kako obdelujemo podatke, opisuje <a href=\"/privacy-policy.html\" hreflang=\"en\">pravilnik o zasebnosti (v angleščini)</a>.", "schema": "Na iPhonu z iOS 17 ali novejšim. Prek vašega iClouda gredo izdelki z vami, na primer na nov iPhone. Različice za Android ali splet ni."}
+        {"q": "Na katerih napravah deluje wrnty?", "a": "Na iPhonu z iOS 17 ali novejšim. S Premiumom gredo izdelki prek vašega iClouda z vami, na primer na nov iPhone. Različice za Android ali splet ni. Kako obdelujemo podatke, opisuje <a href=\"/privacy-policy.html\" hreflang=\"en\">pravilnik o zasebnosti (v angleščini)</a>.", "schema": "Na iPhonu z iOS 17 ali novejšim. S Premiumom gredo izdelki prek vašega iClouda z vami, na primer na nov iPhone. Različice za Android ali splet ni."}
       ]
     },
     "closing": {
       "h2": "Naslednji zamujeni rok<br>je lahko drag.",
-      "p": "Lahko pa bo to reklamacija brez iskanja – ker je aplikacija namesto vas potiho štela dneve. Dodajte en izdelek in preizkusite, kako deluje."
+      "p": "Ali pa reklamacija brez iskanja – ker je wrnty namesto vas potiho štel dneve. Dodajte en izdelek in preizkusite, kako deluje."
     }
   }
 }

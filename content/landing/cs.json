@@ -1,7 +1,20 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
-    "months": ["ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince"],
+    "months": [
+      "ledna",
+      "února",
+      "března",
+      "dubna",
+      "května",
+      "června",
+      "července",
+      "srpna",
+      "září",
+      "října",
+      "listopadu",
+      "prosince"
+    ],
     "pattern": "{d}. {month} {y}"
   },
   "strings": {
@@ -71,8 +84,15 @@
     "hero": {
       "h1": "Když se něco rozbije,<br><span class=\"mark\">účtenku už máte po ruce.</span>",
       "sub": "wrnty je aplikace na záruky pro iPhone: účtenka, datum nákupu a délka záruky na jednom místě, připomenutí dřív, než záruka vyprší – a všechno po ruce, až budete v obchodě reklamovat.",
-      "secondary": {"href": "#how-it-works", "text": "Jak to funguje ↓"},
-      "trust": ["Jednorázový nákup, žádné předplatné", "Bez účtu", "Data zůstávají ve vašem zařízení"],
+      "secondary": {
+        "href": "#how-it-works",
+        "text": "Jak to funguje ↓"
+      },
+      "trust": [
+        "Jednorázový nákup, žádné předplatné",
+        "Bez účtu",
+        "Data zůstávají ve vašem zařízení"
+      ],
       "shots_label": "Snímky obrazovky wrnty",
       "alt_detail": "Detail položky iPhone 15 Pro s prodejcem, cenou, datem nákupu, zárukou 24 měsíců a zbývajícím časem",
       "alt_list": "Seznam záruk ve wrnty s celkovou hodnotou v záruce a čtyřmi aktivními položkami",
@@ -81,10 +101,22 @@
     "strip": {
       "label": "Ve zkratce",
       "items": [
-        ["Jednorázově", "zaplatíte jednou, nikdy předplatné"],
-        ["Bez účtu", "žádná registrace, žádné přihlašování"],
-        ["Nula", "reklam, sledování a prodeje dat"],
-        ["Čeština", "a dalších 45 jazyků"]
+        [
+          "Jednorázově",
+          "zaplatíte jednou, žádné předplatné"
+        ],
+        [
+          "Bez účtu",
+          "žádná registrace, žádné přihlašování"
+        ],
+        [
+          "Nula",
+          "reklam, sledování a prodeje dat"
+        ],
+        [
+          "Čeština",
+          "a dalších 45 jazyků"
+        ]
       ]
     },
     "know": {
@@ -93,51 +125,123 @@
       "h2": "Účtenka, která <span class=\"mark\">v šuplíku bledne</span>",
       "lede": "Reklamace málokdy ztroskotá na samotné záruce. Spíš na datu, které si nikdo nepamatuje, a na účtence, kterou nikdo nenajde.",
       "cards": [
-        {"label": "Účtenka z pokladny", "h3": "Termopapír nevydrží", "p": "Účtenka z pokladny bývá vytištěná na termopapíru, který časem bledne – a v teple nebo na slunci ještě rychleji. Vyfoťte ji hned v den nákupu, ať jsou datum a cena čitelné i za pár let. Originál si ale schovejte také: některé záruky ho vyžadují."},
-        {"label": "Nákup na e-shopu", "h3": "Faktura se ztratí v e-mailu", "p": "Když nakupujete přes internet, doklad o koupi obvykle dorazí e-mailem jako faktura, často v PDF. Za dva roky pak musíte právě ten e-mail dohledat – nebo si vzpomenout na přihlášení do e-shopu. Jakmile dorazí balík, vložte PDF do wrnty a máte ho u produktu."},
-        {"label": "Záruční list", "h3": "Je tam doba, ne datum", "p": "Záruční list v krabici obvykle uvádí, jak dlouho záruka platí, ale ne, kdy skončí. To si musíte dopočítat od data nákupu sami. Sériové číslo najdete na typovém štítku, často na zadní straně. Ve wrnty máte všechno pohromadě u dané položky."}
+        {
+          "label": "Účtenka z pokladny",
+          "h3": "Termopapír nevydrží",
+          "p": "Účtenka z pokladny bývá vytištěná na termopapíru, který časem bledne – a v teple nebo na slunci ještě rychleji. Vyfoťte ji hned v den nákupu, ať jsou datum a cena čitelné i za pár let. Originál si ale schovejte také: některé záruky ho vyžadují."
+        },
+        {
+          "label": "Nákup na e-shopu",
+          "h3": "Faktura se ztratí v e-mailu",
+          "p": "Když nakupujete přes internet, doklad o koupi obvykle dorazí e-mailem jako faktura, často v PDF. Za dva roky pak musíte právě ten e-mail dohledat – nebo si vzpomenout na přihlášení do e-shopu. Jakmile dorazí balík, vložte PDF do wrnty a máte ho přímo u položky."
+        },
+        {
+          "label": "Záruční list",
+          "h3": "Je tam doba, ne datum",
+          "p": "Záruční list v krabici často uvádí, jak dlouho záruka platí, ale ne, kdy skončí. To si musíte dopočítat od data nákupu sami. Sériové číslo najdete na typovém štítku, často na zadní straně. Ve wrnty máte všechno pohromadě u dané položky."
+        }
       ],
-      "nudge": "Co v EU říká zákon, stručně a se zdroji (anglicky): <a href=\"/rights/eu/\" hreflang=\"en\">Your warranty rights in the EU →</a>"
+      "nudge": "Co v EU říká zákon, stručně a se zdroji: <a href=\"/rights/eu/\" hreflang=\"en\">Vaše práva v EU (anglicky) →</a>"
     },
     "features": {
       "eyebrow": "Funkce",
       "h2": "Všechno, co záruka potřebuje – <span class=\"underline-doodle\">nic navíc</span>",
       "lede": "Šanon s účtenkami funguje, dokud ho udržujete v pořádku a podíváte se do něj včas. To druhé za vás pohlídá wrnty.",
       "cards": [
-        {"h3": "Připomenutí, než záruka vyprší", "p": "Zadejte datum nákupu a délku záruky a wrnty pohlídá datum vypršení a včas vám dá vědět – i na ploše a zamčené obrazovce. Stihnete tak reklamovat, dokud záruka ještě platí."},
-        {"h3": "Účtenka na jedno klepnutí", "p": "Vyfoťte účtenku, fakturu, záruční list i typový štítek. Fungují i PDF, třeba faktura z e-shopu."},
-        {"h3": "Zaplatíte jednou. Hotovo.", "p": "Žádný měsíční poplatek, žádné obnovování a žádná zkušební verze, která se potichu změní v předplatné. Premium koupíte jednou a zůstane vám."},
-        {"h3": "Vaše data patří vám", "p": "Bez účtu, bez registrace. Vaše položky jsou uložené ve vašem zařízení a synchronizují se jen přes váš vlastní iCloud – nikam jinam."}
+        {
+          "h3": "Připomenutí, než záruka vyprší",
+          "p": "Zadejte datum nákupu a délku záruky, wrnty z nich spočítá datum vypršení a včas vám pošle oznámení. Stihnete tak reklamovat, dokud záruka ještě platí. Co vyprší nejdřív, ukážou i widgety na ploše a zamčené obrazovce."
+        },
+        {
+          "h3": "Účtenka na jedno klepnutí",
+          "p": "Vyfoťte účtenku, fakturu, záruční list i typový štítek. Přidat můžete i PDF, třeba fakturu z e-shopu."
+        },
+        {
+          "h3": "Zaplatíte jednou. Hotovo.",
+          "p": "Žádný měsíční poplatek, žádné obnovování a žádná zkušební verze, která se potichu změní v předplatné. Premium koupíte jednou a zůstane vám."
+        },
+        {
+          "h3": "Vaše data patří vám",
+          "p": "Bez účtu, bez registrace. Vaše položky jsou uložené ve vašem zařízení a s Premium se synchronizují jen přes váš vlastní iCloud – nikam jinam."
+        }
       ],
       "more_sep": " – ",
       "more": [
-        ["Připomenutí vypršení", "s Premium si sami zvolíte, kdy přijdou"],
-        ["Účtenky a doklady", "fotky a PDF, kolik jich položka potřebuje"],
-        ["Export do PDF", "přehledný podklad pro obchod nebo pojišťovnu"],
-        ["iCloud synchronizace", "váš seznam přes váš vlastní iCloud – i na dalším iPhonu"],
-        ["Widgety", "co vyprší nejdřív, na ploše i zamčené obrazovce"],
-        ["Vyhledávání Spotlight", "otevřete produkt přímo z hledání v iOS"],
-        ["Kategorie, značky a sériová čísla", "seřazené tak, jak vám to vyhovuje"],
-        ["Tmavý režim a VoiceOver", "nativní aplikace pro iOS, myslí i na přístupnost"]
+        [
+          "Připomenutí vypršení",
+          "s Premium si sami zvolíte, kdy přijdou"
+        ],
+        [
+          "Účtenky a doklady",
+          "fotky a PDF, kolik jich položka potřebuje"
+        ],
+        [
+          "Export do PDF",
+          "přehledný podklad pro obchod nebo pojišťovnu"
+        ],
+        [
+          "iCloud synchronizace",
+          "váš seznam přes váš vlastní iCloud – i na dalším iPhonu"
+        ],
+        [
+          "Widgety",
+          "co vyprší nejdřív, na ploše i zamčené obrazovce"
+        ],
+        [
+          "Vyhledávání Spotlight",
+          "otevřete produkt přímo z hledání v iOS"
+        ],
+        [
+          "Kategorie, značky a sériová čísla",
+          "seřazené tak, jak vám to vyhovuje"
+        ],
+        [
+          "Tmavý režim a VoiceOver",
+          "nativní aplikace pro iOS, myslí i na přístupnost"
+        ]
       ]
     },
     "how": {
       "eyebrow": "Jak to funguje",
       "h2": "Tři kroky. Pak na to můžete <span class=\"mark\">klidně zapomenout</span>.",
       "steps": [
-        {"badge": "Přidejte", "h3": "Vyfoťte účtenku, zadejte datum", "p": "Vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Běžné délky záruky vyberete jedním klepnutím. Aplikace účtenku sama nečte – takže přesně víte, co v ní máte.", "alt": "Formulář Přidat záruční položku s fotkou produktu, názvem, značkou, prodejcem, datem nákupu a cenou"},
-        {"badge": "Připomenutí", "h3": "wrnty hlídá datum za vás", "p": "Než záruka vyprší, přijde vám oznámení. Žádná událost v kalendáři, kterou byste museli zakládat sami, a žádné „nebylo to teprve loni?“.", "alt": "Oznámení na zamčené obrazovce: záruka brzy vyprší"},
-        {"badge": "Reklamace", "h3": "Všechno pohromadě k reklamaci", "p": "Jedním klepnutím zobrazíte účtenku, sériové číslo a data – nebo vyexportujete PDF pro obchod či pojišťovnu.", "alt": "Obrazovka Exportovat do PDF s náhledem údajů o položce, fotek produktu a fotek účtenky"}
+        {
+          "badge": "Přidejte",
+          "h3": "Vyfoťte účtenku, zadejte datum",
+          "p": "Vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Běžné délky záruky vyberete jedním klepnutím. Aplikace účtenku sama nečte – takže přesně víte, co v ní máte.",
+          "alt": "Formulář Přidat záruční položku s fotkou produktu, názvem, značkou, prodejcem, datem nákupu a cenou"
+        },
+        {
+          "badge": "Připomenutí",
+          "h3": "wrnty hlídá datum za vás",
+          "p": "Než záruka vyprší, přijde vám oznámení. Žádná událost v kalendáři, kterou byste museli zakládat sami, a žádné „nebylo to teprve loni?“.",
+          "alt": "Oznámení na zamčené obrazovce: záruka brzy vyprší"
+        },
+        {
+          "badge": "Reklamace",
+          "h3": "Všechno pohromadě k reklamaci",
+          "p": "Jedním klepnutím zobrazíte účtenku, sériové číslo a data – nebo vyexportujete PDF pro obchod či pojišťovnu.",
+          "alt": "Obrazovka Exportovat do PDF s náhledem údajů o položce, fotek produktu a fotek účtenky"
+        }
       ]
     },
     "glance": {
       "eyebrow": "Přehled",
       "h2": "Co brzy vyprší, uvidíte <span class=\"underline-doodle\">bez otevření aplikace</span>",
-      "lede": "Na záruky byste neměli muset myslet. Jen tehdy, když se to vyplatí.",
+      "lede": "Na záruky byste neměli muset myslet – leda když se to vyplatí.",
       "items": [
-        ["Widgety na ploše a zamčené obrazovce", "Co vyprší nejdřív a kolik dní zbývá."],
-        ["Celková hodnota", "Kolik z toho, co jste koupili, je právě teď v záruce – položku po položce."],
-        ["Řazení podle vás", "Podle data vypršení, ceny, data nákupu nebo názvu – co brzy vyprší, je nahoře."]
+        [
+          "Widgety na ploše a zamčené obrazovce",
+          "Co vyprší nejdřív a kolik dní zbývá."
+        ],
+        [
+          "Celková hodnota",
+          "Kolik z toho, co jste koupili, je právě teď v záruce – položku po položce."
+        ],
+        [
+          "Řazení podle vás",
+          "Podle data vypršení, ceny, data nákupu nebo názvu – co brzy vyprší, je nahoře."
+        ]
       ],
       "alt_widget": "Widget na ploše se zárukami, které vyprší nejdřív, a zbývajícím časem",
       "alt_list": "Seznam záruk s celkovou hodnotou a stavem každé položky"
@@ -147,11 +251,20 @@
       "h2": "Soukromí od začátku, <span class=\"underline-doodle\">ne jako nastavení</span>",
       "lede": "Z vašich účtenek je vidět, co vlastníte a kolik to stálo. Podle toho s nimi wrnty zachází.",
       "items": [
-        ["Bez účtu a registrace", "Nic k zakládání, nic k zapomenutí, nic, co by šlo hacknout."],
-        ["Zůstává ve vašem zařízení", "Uloženo lokálně, synchronizováno jen přes váš osobní iCloud."],
-        ["Žádné reklamy, sledování ani prodej dat", "Případná analytika je anonymní a dá se jedním klepnutím vypnout. Vyrobeno v EU, v souladu s GDPR."]
+        [
+          "Bez účtu a registrace",
+          "Nic k zakládání, nic k zapomenutí, nic, co by šlo hacknout."
+        ],
+        [
+          "Zůstává ve vašem zařízení",
+          "Uloženo lokálně, synchronizováno jen přes váš osobní iCloud."
+        ],
+        [
+          "Žádné reklamy, sledování ani prodej dat",
+          "Případná analytika je anonymní a dá se jedním klepnutím vypnout. Vyrobeno v EU, v souladu s GDPR."
+        ]
       ],
-      "note": "Vyrobeno v Dánsku společností <strong>12F ApS</strong> (CVR 45362957), s <a href=\"/about.html\" hreflang=\"en\">konkrétní odpovědnou osobou (anglicky)</a> za každé slovo na tomto webu. Nezobrazujeme reklamy, neprodáváme data a nezveřejňujeme recenze, které jsme nedostali.",
+      "note": "Aplikaci vyvíjí dánská společnost <strong>12F ApS</strong> (CVR 45362957) a za každé slovo na tomto webu ručí <a href=\"/about.html\" hreflang=\"en\">konkrétní člověk (stránka v angličtině)</a>. Nezobrazujeme reklamy, neprodáváme data a nezveřejňujeme vymyšlené recenze.",
       "alt": "Obrazovka soukromí: bez účtu, bez registrace, data zůstávají v zařízení, soukromá synchronizace přes iCloud, žádné reklamy a žádné sledování"
     },
     "compare": {
@@ -162,11 +275,31 @@
       "col_manual": "Ručně",
       "col_us": "S wrnty",
       "rows": [
-        ["Najít účtenku po 20 měsících", "Šuplík, šanon, e-mail", "Jedno klepnutí na položku"],
-        ["Vědět, kdy záruka končí", "Nevíte – dokud neskončí", "Připomenutí s předstihem"],
-        ["Čitelná účtenka", "Termopapír, který bledne", "Fotka ze dne nákupu"],
-        ["Podklady k reklamaci", "Doufat, že je vše ještě k nalezení", "PDF za pár vteřin"],
-        ["Kolik to stojí", "Občas propásnutá reklamace", "Jeden jednorázový nákup"]
+        [
+          "Najít účtenku po 20 měsících",
+          "Šuplík, šanon, e-mail",
+          "Jedno klepnutí na položku"
+        ],
+        [
+          "Vědět, kdy záruka končí",
+          "Nevíte – dokud neskončí",
+          "Připomenutí s předstihem"
+        ],
+        [
+          "Čitelná účtenka",
+          "Termopapír, který bledne",
+          "Fotka ze dne nákupu"
+        ],
+        [
+          "Podklady k reklamaci",
+          "Doufat, že je vše ještě k nalezení",
+          "PDF za pár vteřin"
+        ],
+        [
+          "Kolik to stojí",
+          "Občas propásnutá reklamace",
+          "Jeden jednorázový nákup"
+        ]
       ]
     },
     "pricing": {
@@ -177,30 +310,63 @@
         "name": "Zdarma",
         "price": "Zdarma",
         "note": "Stačí na dvě věci, na kterých vám záleží nejvíc.",
-        "items": ["Až 2 položky", "Fotky účtenek a dokladů o koupi", "Údaje o produktu, sériová čísla a kategorie", "Připomenutí vypršení u každé položky", "Třídění podle značky, kategorie a data"],
+        "items": [
+          "Až 2 položky",
+          "Fotky účtenek a dokladů o koupi",
+          "Údaje o produktu, sériová čísla a kategorie",
+          "Připomenutí vypršení u každé položky",
+          "Třídění podle značky, kategorie a data"
+        ],
         "cta": "Začít zdarma"
       },
       "premium": {
         "flag": "Jednorázově",
         "name": "Premium",
         "price": "Zaplatíte jednou",
-        "note": "Koupíte jednou a máte navždy. Nikdy předplatné.",
-        "items": ["Neomezený počet položek", "Vlastní čas každého připomenutí", "Export do PDF k reklamaci", "iCloud synchronizace, sdílení a tisk"],
+        "note": "Koupíte jednou a máte navždy. Nikdy žádné předplatné.",
+        "items": [
+          "Neomezený počet položek",
+          "Vlastní čas každého připomenutí",
+          "Export do PDF k reklamaci",
+          "iCloud synchronizace, sdílení a tisk"
+        ],
         "cta": "Stáhnout wrnty"
       },
-      "footnote": "Premium je jednorázový nákup v aplikaci – aktuální cenu v korunách uvidíte v App Storu. Nikdy předplatné."
+      "footnote": "Premium je jednorázový nákup v aplikaci – aktuální cenu v korunách uvidíte v App Storu. Nikdy žádné předplatné."
     },
     "faq": {
       "eyebrow": "Otázky",
       "h2": "Na co se lidé ptají",
       "items": [
-        {"q": "Je wrnty zdarma?", "a": "Až dvě položky máte zdarma – s fotkami účtenek, údaji o produktu, kategoriemi a připomenutím vypršení. Premium je jednorázový nákup bez předplatného: neomezený počet položek, vlastní čas každého připomenutí, iCloud synchronizace, export do PDF, sdílení a tisk."},
-        {"q": "Je Premium opravdu jednorázový nákup?", "a": "Ano. Zaplatíte jednou a Premium je vaše. Žádný měsíční poplatek, žádné obnovování a žádná zkušební verze, která se potichu změní v předplatné. Aktuální cenu ukazuje App Store."},
-        {"q": "Potřebuji účet?", "a": "Ne. Žádná registrace ani přihlašování. Vaše položky zůstávají ve vašem zařízení a synchronizují se jen přes váš vlastní iCloud, pokud si to zapnete."},
-        {"q": "Přečte wrnty účtenku automaticky?", "a": "Ne. Produkt, obchod, datum nákupu a délku záruky zadáte sami a přiložíte fotku nebo PDF účtenky. U jedné položky vám to zabere necelou minutu a přesně víte, co máte uložené."},
-        {"q": "Můžu si uložit faktury z e-shopů?", "a": "Ano. Když vám faktura nebo účtenka přijde e-mailem v PDF, jednoduše ji připojíte k položce ve wrnty. Bude pak u data nákupu a záruky a nemusíte ji ve chvíli, kdy ji potřebujete, hledat ve schránce."},
-        {"q": "Mám si papírovou účtenku přesto schovat?", "a": "Ano. Fotka udrží datum a údaje čitelné a vždy po ruce, ale záruční podmínky některých výrobců vyžadují originální doklad o koupi. Originál si založte do šanonu – wrnty se postará, abyste věděli, kdy ho budete potřebovat."},
-        {"q": "Na jakých zařízeních wrnty funguje?", "a": "Na iPhonu se systémem iOS 17 nebo novějším. Přes váš vlastní iCloud se položky přenesou, třeba když přejdete na nový iPhone. Verze pro Android ani pro web neexistuje. Jak zacházíme s daty, popisují naše <a href=\"/privacy-policy.html\" hreflang=\"en\">zásady ochrany soukromí (anglicky)</a>.", "schema": "Na iPhonu se systémem iOS 17 nebo novějším. Přes váš vlastní iCloud se položky přenesou, třeba když přejdete na nový iPhone. Verze pro Android ani pro web neexistuje."}
+        {
+          "q": "Je wrnty zdarma?",
+          "a": "Až dvě položky máte zdarma – s fotkami účtenek, údaji o produktu, kategoriemi a připomenutím vypršení u každé položky. Premium je jednorázový nákup bez předplatného: neomezený počet položek, vlastní čas každého připomenutí, iCloud synchronizace, export do PDF, sdílení a tisk."
+        },
+        {
+          "q": "Je Premium opravdu jednorázový nákup?",
+          "a": "Ano. Zaplatíte jednou a Premium je vaše. Žádný měsíční poplatek, žádné obnovování a žádná zkušební verze, která se potichu změní v předplatné. Aktuální cenu ukazuje App Store."
+        },
+        {
+          "q": "Potřebuji účet?",
+          "a": "Ne. Žádná registrace ani přihlašování. Vaše položky zůstávají ve vašem zařízení. S Premium je můžete synchronizovat přes váš vlastní iCloud – a nikam jinam."
+        },
+        {
+          "q": "Přečte wrnty účtenku automaticky?",
+          "a": "Ne. Produkt, obchod, datum nákupu a délku záruky zadáte sami a přiložíte fotku nebo PDF účtenky. U jedné položky vám to zabere necelou minutu a přesně víte, co máte uložené."
+        },
+        {
+          "q": "Můžu si uložit faktury z e-shopů?",
+          "a": "Ano. Když vám faktura nebo účtenka přijde e-mailem v PDF, jednoduše ji připojíte k položce ve wrnty. Bude pak u data nákupu a záruky a nemusíte ji ve chvíli, kdy ji potřebujete, hledat ve schránce."
+        },
+        {
+          "q": "Mám si papírovou účtenku přesto schovat?",
+          "a": "Ano. Fotka udrží datum a údaje čitelné a vždy po ruce, ale záruční podmínky některých výrobců vyžadují originální doklad o koupi. Originál si založte do šanonu – wrnty se postará, abyste věděli, kdy ho budete potřebovat."
+        },
+        {
+          "q": "Na jakých zařízeních wrnty funguje?",
+          "a": "Na iPhonu se systémem iOS 17 nebo novějším. S Premium se položky přes váš vlastní iCloud přenesou, třeba když přejdete na nový iPhone. Verze pro Android ani pro web neexistuje. Jak zacházíme s daty, popisují naše <a href=\"/privacy-policy.html\" hreflang=\"en\">zásady ochrany soukromí (anglicky)</a>.",
+          "schema": "Na iPhonu se systémem iOS 17 nebo novějším. S Premium se položky přes váš vlastní iCloud přenesou, třeba když přejdete na nový iPhone. Verze pro Android ani pro web neexistuje."
+        }
       ]
     },
     "closing": {
