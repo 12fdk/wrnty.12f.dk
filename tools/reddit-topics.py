@@ -9,6 +9,9 @@ whatever the model imagines shoppers worry about.
     python3 tools/reddit-topics.py --json          # same data, machine-readable
     python3 tools/reddit-topics.py --refresh       # ignore the cache
 
+SINCE 2026-12 THE POSTS COME FROM ARCTIC SHIFT (see arctic_top): Reddit closed
+its RSS feeds and issues no new API apps (spark#263). The RSS notes below are history.
+
 WHY RSS AND NOT THE JSON API: reddit.com/r/<sub>/top.json returns 403 to both a
 datacenter IP and a home IP now. The Atom feed at /r/<sub>/top/.rss is still
 served, so that is what this uses. It is rate-limited though: hammer it and you
@@ -33,6 +36,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -145,6 +149,63 @@ def save_cache(path: Path, body: str, verbose: bool) -> None:
             print(f"  (cache not written: {e.__class__.__name__})", file=sys.stderr)
 
 
+ARCTIC = "https://arctic-shift.photon-reddit.com/api/posts/search"
+ARCTIC_DAYS = {"day": 1, "week": 7, "month": 30, "year": 365}
+ARCTIC_PAGES = 8      # newest-first pages of up to ~1000 posts; a busy sub's month fits
+
+
+def arctic_top(sub: str, window: str, verbose: bool, deadline: float) -> str | None:
+    """The window's top 25 posts of r/<sub> as an Atom feed, or None.
+
+    Reddit closed its RSS feeds (Nov 2026) and issues no new API apps, so the
+    posts come from Arctic Shift, a free Reddit archive that needs no key
+    (spark#263). It has no "top" sort: page newest-first through the window and
+    rank by score locally. Scores settle after ~36h, which a month window absorbs.
+    The output is the same Atom shape the RSS feed had, so the cache, the digest
+    and the Hermes warm job's `<feed` check all stay as they were.
+    """
+    import html
+    since = int(time.time()) - ARCTIC_DAYS.get(window, 30) * 86400
+    posts, before = {}, None
+    for _ in range(ARCTIC_PAGES):
+        data = None
+        for attempt in range(3):
+            if time.time() > deadline:
+                return None
+            # A big page can time out on a busy server ("slow down"): retry smaller.
+            q = {"subreddit": sub, "after": since, "limit": "auto" if attempt == 0 else 100,
+                 "fields": "id,title,score,created_utc"}
+            if before:
+                q["before"] = before
+            url = ARCTIC + "?" + urllib.parse.urlencode(q)
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "spark-blog-topics/1.0"})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    data = json.loads(r.read()).get("data")
+            except (urllib.error.URLError, ValueError, OSError) as e:
+                data = None
+                if verbose:
+                    print(f"  r/{sub:<16} [{window}] {getattr(e, 'code', type(e).__name__)}, retrying",
+                          file=sys.stderr)
+            if data is not None:
+                break
+            time.sleep(min(10 * (attempt + 1), max(0.0, deadline - time.time())))
+        if data is None:
+            break
+        for p in data:
+            posts[p["id"]] = p
+        if len(data) < (100 if q["limit"] == "auto" else q["limit"]):
+            break
+        before = min(p["created_utc"] for p in data)
+        time.sleep(2)
+    if not posts:
+        return None
+    top = sorted(posts.values(), key=lambda p: -(p.get("score") or 0))[:25]
+    entries = "".join(f"<entry><title>{html.escape(p.get('title') or '')}</title></entry>"
+                      for p in top)
+    return f'<feed xmlns="http://www.w3.org/2005/Atom">{entries}</feed>'
+
+
 def fetch(sub: str, window: str, pace: float, ttl: int, refresh: bool,
           verbose: bool, deadline: float) -> tuple[str | None, bool]:
     """Return (xml, from_cache). None means this feed is unavailable.
@@ -162,38 +223,15 @@ def fetch(sub: str, window: str, pace: float, ttl: int, refresh: bool,
                 print(f"  r/{sub:<16} [{window}] cached", file=sys.stderr)
             return cached, True
 
-    url = f"https://www.reddit.com/r/{sub}/top/.rss?t={window}"
-    for attempt in range(4):
-        if time.time() > deadline:
-            if verbose:
-                print(f"  r/{sub:<16} [{window}] skipped (time budget spent)", file=sys.stderr)
-            break
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA,
-                                                       "Accept": "application/atom+xml"})
-            with urllib.request.urlopen(req, timeout=25) as r:
-                body = r.read().decode("utf-8", "replace")
-            save_cache(path, body, verbose)
-            if verbose:
-                print(f"  r/{sub:<16} [{window}] ok", file=sys.stderr)
-            time.sleep(pace)
-            return body, False
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 503) and attempt < 3:
-                wait = 30 * (attempt + 1)
-                if verbose:
-                    print(f"  r/{sub:<16} [{window}] {e.code} — waiting {wait}s",
-                          file=sys.stderr)
-                time.sleep(min(wait, max(0.0, deadline - time.time())))
-                continue
-            if verbose:
-                print(f"  r/{sub:<16} [{window}] unavailable (HTTP {e.code})", file=sys.stderr)
-            break
-        except Exception as e:                                    # network, DNS, timeout
-            if verbose:
-                print(f"  r/{sub:<16} [{window}] unavailable ({type(e).__name__})",
-                      file=sys.stderr)
-            break
+    body = arctic_top(sub, window, verbose, deadline)
+    if body:
+        save_cache(path, body, verbose)
+        if verbose:
+            print(f"  r/{sub:<16} [{window}] ok", file=sys.stderr)
+        time.sleep(pace)
+        return body, False
+    if verbose:
+        print(f"  r/{sub:<16} [{window}] unavailable", file=sys.stderr)
 
     stale = read_cache(path) if path.exists() else None            # stale beats nothing
     if stale:
@@ -259,7 +297,7 @@ def main() -> int:
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--subs", help="comma-separated subreddits (default: the consumer set)")
     ap.add_argument("--windows", default=",".join(WINDOWS), help="top windows: month,year")
-    ap.add_argument("--pace", type=float, default=8.0, help="seconds between requests")
+    ap.add_argument("--pace", type=float, default=3.0, help="seconds between requests")
     ap.add_argument("--max-seconds", type=float, default=600.0,
                     help="total time budget; stops fetching and reports what it has")
     ap.add_argument("--ttl", type=int, default=20 * 3600, help="cache lifetime in seconds")
