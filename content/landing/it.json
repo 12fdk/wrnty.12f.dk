@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "nav_features": "Funzionalità",
+    "nav_how": "Come funziona",
+    "nav_pricing": "Prezzi",
+    "nav_blog": "Blog",
+    "nav_faq": "Domande frequenti",
+    "nav_get_app": "Scarica l'app",
+    "nav_cta": "Scarica wrnty",
+    "crumb_home": "Home",
+    "crumb_blog": "Blog",
+    "min_read": "Lettura: {n} min",
+    "read_it": "Leggi l'articolo →",
+    "by": "Di",
+    "edited_by": "Revisione di",
+    "all_posts": "← Tutti gli articoli",
+    "cta_title": "Smetti di pagare riparazioni che erano ancora in garanzia",
+    "cta_text": "wrnty tiene tutte le garanzie e gli scontrini in un unico posto e ti avvisa prima di ogni scadenza. Pagamento una tantum, nessun abbonamento.",
+    "badge_aria": "Scarica wrnty dall'App Store",
+    "badge_alt": "Scarica su App Store",
+    "keep_reading": "Leggi anche",
+    "common_questions": "Domande frequenti",
+    "sources": "Le nostre fonti",
+    "footer_about": "Ogni garanzia, ogni scontrino e ogni data di scadenza in un unico posto: così, quando qualcosa si rompe, fai valere la garanzia invece di pagare due volte. Pagamento una tantum, nessun account. Realizzata da 12F ApS in Danimarca.",
+    "footer_product": "L'app",
+    "footer_more": "Altro",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Feed RSS",
+    "footer_about_link": "Chi siamo (in inglese)",
+    "footer_warranty": "Garanzie dei marchi (in inglese)",
+    "footer_rights": "I tuoi diritti (in inglese)",
+    "footer_tools": "Strumenti gratuiti (in inglese)",
+    "footer_contact": "Contatti (in inglese)",
+    "footer_privacy": "Informativa sulla privacy (in inglese)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danimarca · Conforme al GDPR",
+    "footer_req": "Richiede iOS 17 o versioni successive · iPhone",
+    "lang_switch": "Lingua",
+    "blog_name": "Il blog di wrnty",
+    "blog_desc": "Consigli pratici su garanzie, scontrini e acquisti fatti con la testa.",
+    "feed_desc": "Consigli pratici su garanzie, scontrini e acquisti fatti con la testa, dal team di wrnty.",
+    "redirect_title": "Questo articolo si è spostato",
+    "tag_warranty-tips": "Consigli sulla garanzia",
+    "tag_organizing": "Mettere ordine",
+    "tag_buying-guides": "Guide all'acquisto"
+  },
+  "landing": {
+    "meta_title": "App per garanzie e scontrini su iPhone | wrnty",
+    "description": "Tieni garanzie e scontrini sul tuo iPhone, ricevi un promemoria prima di ogni scadenza ed esporta un PDF per l'assistenza. Pagamento una tantum, senza account.",
+    "keywords": "app garanzia, app scontrini, scadenza garanzia, promemoria garanzia, prova d'acquisto, fattura, certificato di garanzia, assistenza, iPhone",
+    "og_title": "wrnty — quando si rompe, lo scontrino è già lì.",
+    "og_description": "Garanzie, scontrini e date di scadenza in un unico posto sul tuo iPhone, un promemoria prima di ogni scadenza e un PDF per l'assistenza. Una tantum, niente abbonamento.",
+    "og_image_alt": "wrnty — l'app per garanzie e scontrini su iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garanzie e Scontrini",
+      "description": "Tieni garanzie e scontrini sul tuo iPhone, ricevi un promemoria prima di ogni scadenza ed esporta un PDF per far valere la garanzia. Pagamento una tantum, nessun abbonamento. I tuoi dati restano sul tuo dispositivo.",
+      "feature_list": "Gestione delle garanzie, archivio di scontrini e documenti, promemoria di scadenza, widget per la schermata Home e la schermata di blocco, esportazione PDF per l'assistenza, sincronizzazione iCloud, ricerca Spotlight, dati salvati sul dispositivo",
+      "requirements": "iOS 17 o versioni successive, iPhone",
+      "currency": "EUR",
+      "offer_description": "Gratis fino a 2 articoli, promemoria di scadenza inclusi. Premium è un acquisto una tantum: articoli illimitati, promemoria nel momento che scegli tu, sincronizzazione iCloud, esportazione PDF, condivisione e stampa.",
+      "webpage_name": "wrnty — l'app per le garanzie su iPhone"
+    },
+    "nav_label": "Menu principale",
+    "hero": {
+      "h1": "Quando si rompe,<br><span class=\"mark\">lo scontrino è già lì.</span>",
+      "sub": "wrnty è l'app per le garanzie su iPhone: scontrino, data d'acquisto e durata della garanzia in un unico posto, un promemoria prima che scada e tutto a portata di mano quando torni in negozio o chiami l'assistenza.",
+      "secondary": {"href": "#perche", "text": "Perché serve ↓"},
+      "trust": ["Pagamento una tantum, niente abbonamento", "Nessun account", "I tuoi dati restano sul tuo dispositivo"],
+      "shots_label": "Schermate di wrnty",
+      "alt_detail": "Scheda di un iPhone 15 Pro con negozio, prezzo, data d'acquisto, garanzia di 24 mesi e tempo rimanente",
+      "alt_list": "L'elenco delle garanzie in wrnty, con il valore totale in garanzia e quattro articoli attivi",
+      "alt_reminder": "Notifica sulla schermata di blocco: la garanzia dell'iPhone 15 Pro sta per scadere, c'è ancora tempo per farla valere"
+    },
+    "strip": {
+      "label": "In breve",
+      "items": [
+        ["Una tantum", "paghi una volta, mai un abbonamento"],
+        ["Nessun account", "niente registrazione, niente login"],
+        ["Zero", "pubblicità, tracciamento o vendita di dati"],
+        ["Italiano", "e altre 45 lingue"]
+      ]
+    },
+    "know": {
+      "id": "perche",
+      "eyebrow": "Perché serve",
+      "h2": "La riparazione che paghi <span class=\"mark\">quando eri ancora coperto</span>",
+      "lede": "Raramente una garanzia si perde nel merito. Si perde per una data che nessuno ha segnato e uno scontrino che nessuno trova più.",
+      "cards": [
+        {"label": "Lo scontrino", "h3": "Sbiadisce nel cassetto", "p": "Lo scontrino è stampato su carta termica: con il caldo e il tempo sbiadisce fino a diventare illeggibile, e chi lo tiene nel portafoglio lo sa bene. Per un acquisto che conta, fotografalo il giorno stesso. Conserva anche l'originale: alcune garanzie lo richiedono."},
+        {"label": "L'acquisto online", "h3": "La fattura è sepolta nella posta", "p": "Quando compri online, la prova d'acquisto è la fattura o la conferma d'ordine: un PDF nell'email o da scaricare dall'area clienti del negozio. Due anni dopo devi ritrovare la mail giusta, o la password giusta. Allegala all'articolo in wrnty appena arriva il pacco."},
+        {"label": "Il certificato di garanzia", "h3": "C'è la durata, non la scadenza", "p": "Il certificato o tagliando di garanzia nella scatola indica per quanto tempo il prodotto è coperto, quasi mai fino a quando. Il conto parte dalla data sullo scontrino. Chi sa quando scade la garanzia della lavatrice o delle cuffie? La domanda arriva sempre il giorno del guasto."}
+      ],
+      "nudge": "Cosa dice la legge nell'UE, in breve e con le fonti (pagina in inglese): <a href=\"/rights/eu/\" hreflang=\"en\">I tuoi diritti di garanzia nell'UE (in inglese) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funzionalità",
+      "h2": "Tutto quello che serve a una garanzia, <span class=\"underline-doodle\">niente di più</span>",
+      "lede": "Una cartellina di scontrini funziona, se la tieni aggiornata e la apri in tempo. wrnty pensa alla seconda parte.",
+      "cards": [
+        {"h3": "Un promemoria prima della scadenza", "p": "Inserisci la data d'acquisto e la durata della garanzia: wrnty ti avvisa per tempo, e i widget mostrano la prossima scadenza sulla schermata Home e sulla schermata di blocco. Così fai valere la garanzia finché sei coperto."},
+        {"h3": "Lo scontrino sempre a portata di mano", "p": "Fotografa lo scontrino, la fattura, il certificato di garanzia e la targhetta con il numero di serie. Vanno bene anche i PDF, come la fattura di un negozio online."},
+        {"h3": "Paghi una volta. Fine.", "p": "Nessun canone mensile, nessun rinnovo, nessuna prova gratuita che si trasforma in abbonamento senza che te ne accorga. Compri Premium una volta e resta tuo."},
+        {"h3": "I tuoi dati restano tuoi", "p": "Nessun account, nessuna registrazione. I tuoi articoli restano sul tuo dispositivo e si sincronizzano solo tramite il tuo iCloud, da nessun'altra parte."}
+      ],
+      "more_sep": " — ",
+      "more": [
+        ["Promemoria di scadenza", "con Premium scegli tu quando arrivano"],
+        ["Scontrini &amp; documenti", "foto e PDF, quanti ne servono per ogni articolo"],
+        ["Esportazione PDF", "un riepilogo ordinato per il negozio o l'assicurazione"],
+        ["Sincronizzazione iCloud", "il tuo elenco tramite il tuo iCloud, anche sul prossimo iPhone"],
+        ["Widget", "cosa scade per primo, sulla schermata Home e di blocco"],
+        ["Ricerca Spotlight", "apri un prodotto direttamente dalla ricerca di iOS"],
+        ["Categorie, marche &amp; numeri di serie", "organizzati a modo tuo"],
+        ["Modalità scura &amp; VoiceOver", "una vera app iOS, pensata per essere accessibile"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Come funziona",
+      "h2": "Tre passaggi. Poi <span class=\"mark\">non ci pensi più</span>.",
+      "steps": [
+        {"badge": "Aggiungi", "h3": "Foto allo scontrino, data segnata", "p": "Inserisci prodotto, negozio, data d'acquisto e durata della garanzia, poi aggiungi una foto dello scontrino. Le durate più comuni si scelgono con un tocco. L'app non legge lo scontrino al posto tuo: così sai esattamente cosa c'è salvato.", "alt": "Il modulo «Aggiungi articolo garanzia» con foto del prodotto, nome, marca, negozio, data d'acquisto e prezzo"},
+        {"badge": "Ricevi l'avviso", "h3": "wrnty tiene d'occhio la data", "p": "Prima che la garanzia scada, arriva una notifica. Nessun promemoria da impostare a mano in calendario, e niente più «ma non l'avevamo comprata l'anno scorso?».", "alt": "Notifica sulla schermata di blocco: una garanzia sta per scadere"},
+        {"badge": "Fai valere", "h3": "Tutto pronto per l'assistenza", "p": "Con un tocco hai scontrino, numero di serie e date, oppure esporti un PDF per il negozio o l'assicurazione.", "alt": "La schermata «Esporta in PDF» con l'anteprima dei dettagli dell'articolo, delle foto del prodotto e delle foto dello scontrino"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "A colpo d'occhio",
+      "h2": "Cosa sta per scadere, <span class=\"underline-doodle\">senza aprire l'app</span>",
+      "lede": "Alle garanzie non dovresti pensare. Solo quando ne vale la pena.",
+      "items": [
+        ["Widget per Home e schermata di blocco", "La prossima garanzia in scadenza e quanti giorni mancano."],
+        ["Il totale a colpo d'occhio", "Quanto vale oggi tutto ciò che è ancora in garanzia, articolo per articolo."],
+        ["Ordinati come vuoi tu", "Per scadenza, prezzo, data d'acquisto o nome: ciò che scade a breve sta in cima."]
+      ],
+      "alt_widget": "Widget della schermata Home con le prossime garanzie in scadenza e il tempo rimanente",
+      "alt_list": "L'elenco delle garanzie con il valore totale e lo stato di ogni articolo"
+    },
+    "privacy": {
+      "eyebrow": "Privacy",
+      "h2": "Privata fin dall'inizio, <span class=\"underline-doodle\">non per impostazione</span>",
+      "lede": "I tuoi scontrini raccontano cosa possiedi e quanto l'hai pagato. wrnty li tratta di conseguenza.",
+      "items": [
+        ["Nessun account, nessuna registrazione", "Niente da creare, niente da ricordare, niente da violare."],
+        ["Tutto resta sul tuo dispositivo", "Salvato in locale, sincronizzato solo tramite il tuo iCloud personale."],
+        ["Niente pubblicità, tracciamento o vendita di dati", "Le eventuali statistiche d'uso sono anonime e si disattivano con un tocco. Realizzata nell'UE, conforme al GDPR."]
+      ],
+      "note": "Realizzata in Danimarca da <strong>12F ApS</strong> (CVR 45362957), con <a href=\"/about.html\" hreflang=\"en\">una persona con nome e cognome (pagina in inglese)</a> che risponde di ogni parola di questo sito. Niente pubblicità, niente vendita di dati e nessuna recensione pubblicata che non abbiamo ricevuto davvero.",
+      "alt": "Schermata sulla privacy: nessun account né registrazione, dati sul dispositivo, sincronizzazione iCloud privata, niente pubblicità e niente tracciamento"
+    },
+    "compare": {
+      "eyebrow": "La differenza",
+      "h2": "Il cassetto degli scontrini o wrnty",
+      "lede": "Conservare gli scontrini serve solo se li ritrovi, e se conosci la scadenza prima che sia passata.",
+      "caption": "Gestire le garanzie a mano a confronto con wrnty",
+      "col_manual": "A mano",
+      "col_us": "Con wrnty",
+      "rows": [
+        ["Ritrovare lo scontrino dopo 20 mesi", "Cassetto, cartellina, posta in arrivo", "Un tocco sull'articolo"],
+        ["Sapere quando scade la garanzia", "Lo scopri quando è già scaduta", "Un promemoria prima della scadenza"],
+        ["Uno scontrino leggibile", "Carta termica che sbiadisce", "Una foto scattata il giorno dell'acquisto"],
+        ["I documenti per l'assistenza", "Sperando che ci sia ancora tutto", "Un PDF in pochi secondi"],
+        ["Quanto ti costa", "Ogni tanto una riparazione pagata per niente", "Un solo acquisto, una volta per tutte"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Prezzi",
+      "h2": "Inizia gratis. Paghi una volta se ti serve di più.",
+      "lede": "Nessuna carta per iniziare, nessun conto alla rovescia. Passa a Premium solo quando due articoli non bastano più.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Quanto basta per i due acquisti a cui tieni di più.",
+        "items": ["Fino a 2 articoli", "Foto di scontrini &amp; prove d'acquisto", "Dettagli prodotto, numeri di serie &amp; categorie", "Promemoria di scadenza per ogni articolo", "Ordina per marca, categoria &amp; data"],
+        "cta": "Inizia gratis"
+      },
+      "premium": {
+        "flag": "Una tantum",
+        "name": "Premium",
+        "price": "Paghi una volta",
+        "note": "Lo compri una volta ed è tuo. Mai un abbonamento.",
+        "items": ["Articoli illimitati", "Scegli quando arriva ogni promemoria", "Esportazione PDF per l'assistenza", "Sincronizzazione iCloud, condivisione &amp; stampa"],
+        "cta": "Scarica wrnty"
+      },
+      "footnote": "Premium è un acquisto in-app una tantum: l'App Store mostra il prezzo aggiornato in euro. Mai un abbonamento."
+    },
+    "faq": {
+      "eyebrow": "Domande frequenti",
+      "h2": "Le domande giuste",
+      "items": [
+        {"q": "wrnty è gratis?", "a": "Sì, fino a due articoli, con foto degli scontrini, dettagli del prodotto, categorie e promemoria di scadenza. Premium è un acquisto una tantum, senza abbonamento: articoli illimitati, promemoria nel momento che scegli tu, sincronizzazione iCloud, esportazione PDF, condivisione e stampa."},
+        {"q": "Premium si paga davvero una volta sola?", "a": "Sì. Paghi una volta e Premium è tuo. Nessun canone mensile, nessun rinnovo, nessuna prova che diventa un abbonamento. Il prezzo aggiornato lo trovi sull'App Store."},
+        {"q": "Devo creare un account?", "a": "No. Niente registrazione e niente login. I tuoi articoli restano sul tuo dispositivo e si sincronizzano solo tramite il tuo iCloud, se lo attivi."},
+        {"q": "wrnty legge lo scontrino da solo?", "a": "No. Inserisci tu prodotto, negozio, data d'acquisto e durata della garanzia, poi alleghi una foto o un PDF dello scontrino. Ci vuole meno di un minuto per articolo, e sai esattamente cosa è salvato."},
+        {"q": "Devo comunque conservare lo scontrino di carta?", "a": "Sì. La foto tiene leggibili la data e i dettagli e ce l'hai sempre con te, ma le condizioni di garanzia di alcuni produttori chiedono la prova d'acquisto originale. Tieni l'originale in una cartellina; con wrnty sai dove si trova e quando ti serve."},
+        {"q": "Su quali dispositivi funziona wrnty?", "a": "Su iPhone con iOS 17 o versioni successive. Con il tuo iCloud i tuoi articoli ti seguono, per esempio quando passi a un nuovo iPhone. Non esiste una versione Android né una versione web. Come trattiamo i dati è spiegato nella nostra <a href=\"/privacy-policy.html\" hreflang=\"en\">informativa sulla privacy (in inglese)</a>.", "schema": "Su iPhone con iOS 17 o versioni successive. Con il tuo iCloud i tuoi articoli ti seguono, per esempio quando passi a un nuovo iPhone. Non esiste una versione Android né una versione web."}
+      ]
+    },
+    "closing": {
+      "h2": "La prossima scadenza dimenticata<br>potrebbe costarti cara.",
+      "p": "Oppure sarà la riparazione in garanzia ottenuta senza cercare niente, perché qualcosa contava i giorni al posto tuo. Aggiungi un primo prodotto e giudica tu."
+    }
+  }
+}

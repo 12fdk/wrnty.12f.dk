@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"],
+    "pattern": "{d}. {month} {y}"
+  },
+  "strings": {
+    "skip": "Hopp til innholdet",
+    "menu": "Meny",
+    "nav_features": "Funksjoner",
+    "nav_how": "Slik fungerer det",
+    "nav_pricing": "Pris",
+    "nav_blog": "Blogg",
+    "nav_faq": "Spørsmål",
+    "nav_get_app": "Last ned appen",
+    "nav_cta": "Last ned wrnty",
+    "crumb_home": "Forside",
+    "crumb_blog": "Blogg",
+    "min_read": "{n} min lesetid",
+    "read_it": "Les mer →",
+    "by": "Av",
+    "edited_by": "Redigert av",
+    "all_posts": "← Alle innlegg",
+    "cta_title": "Mist aldri en garanti igjen",
+    "cta_text": "wrnty samler alle garantiene og kvitteringene dine på ett sted og minner deg på dem før de utløper. Engangskjøp, ikke abonnement.",
+    "badge_aria": "Last ned wrnty fra App Store",
+    "badge_alt": "Last ned fra App Store",
+    "keep_reading": "Les videre",
+    "common_questions": "Vanlige spørsmål",
+    "sources": "Kilder",
+    "footer_about": "Alle garantier, kvitteringer og utløpsdatoer på ett sted – så når noe går i stykker, reklamerer du i stedet for å betale to ganger. Engangskjøp, ingen konto. Utviklet av 12F ApS i Danmark.",
+    "footer_product": "App",
+    "footer_more": "Mer",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blogg",
+    "footer_rss": "RSS-feed",
+    "footer_about_link": "Om oss (på engelsk)",
+    "footer_warranty": "Produsentenes garantier (på engelsk)",
+    "footer_rights": "Dine rettigheter (på engelsk)",
+    "footer_tools": "Gratis verktøy (på engelsk)",
+    "footer_contact": "Kontakt (på engelsk)",
+    "footer_privacy": "Personvernerklæring (på engelsk)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danmark · Følger GDPR",
+    "footer_req": "Krever iOS 17 eller nyere · iPhone",
+    "lang_switch": "Språk",
+    "blog_name": "wrnty-bloggen",
+    "blog_desc": "Praktiske råd om garantier, kvitteringer og lure kjøp.",
+    "feed_desc": "Praktiske råd om garantier, kvitteringer og lure kjøp – fra folkene bak wrnty.",
+    "redirect_title": "Innlegget har flyttet",
+    "tag_warranty-tips": "Garantitips",
+    "tag_organizing": "Orden på papirene",
+    "tag_buying-guides": "Kjøpsguider"
+  },
+  "landing": {
+    "meta_title": "Garanti- og kvitteringsapp for iPhone | wrnty",
+    "description": "Ta vare på alle garantier og kvitteringer på iPhonen, få et varsel før de utløper, og lag en PDF når du skal reklamere. Engangskjøp, ingen konto.",
+    "keywords": "garantiapp, kvitteringsapp, ta vare på kvitteringer, garantibevis, kjøpsbevis, påminnelse garanti, reklamasjon, iPhone",
+    "og_title": "wrnty – når noe går i stykker, ligger kvitteringen klar.",
+    "og_description": "Garantier, kvitteringer og utløpsdatoer samlet på iPhonen, en påminnelse før de utløper og en PDF når du skal reklamere. Engangskjøp, ikke abonnement.",
+    "og_image_alt": "wrnty – app for garantier og kvitteringer på iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garanti & Kvittering",
+      "description": "Ta vare på garantier og kvitteringer på iPhonen, få en påminnelse før de utløper, og eksporter en PDF når du skal reklamere. Engangskjøp, ikke abonnement. Dataene dine blir på enheten din.",
+      "feature_list": "Oversikt over garantier, kvitteringer og dokumenter, påminnelser før utløp, widgets for Hjem-skjerm og låseskjerm, PDF-eksport, iCloud-synkronisering, Spotlight-søk, lagring på enheten",
+      "requirements": "iOS 17 eller nyere, iPhone",
+      "currency": "NOK",
+      "offer_description": "Gratis for opptil 2 ting, med påminnelse før utløp. Premium er et engangskjøp med ubegrenset antall ting, valgfritt tidspunkt for hver påminnelse, iCloud-synkronisering, PDF-eksport samt deling og utskrift.",
+      "webpage_name": "wrnty – garantiapp for iPhone"
+    },
+    "nav_label": "Hovedmeny",
+    "hero": {
+      "h1": "Når noe går i stykker,<br><span class=\"mark\">ligger kvitteringen klar.</span>",
+      "sub": "wrnty er garantiappen for iPhone: kvittering, kjøpsdato og garantitid samlet på ett sted, en påminnelse før garantien utløper – og alt lett tilgjengelig når du står i butikken og skal reklamere.",
+      "secondary": {"href": "#how-it-works", "text": "Slik fungerer det ↓"},
+      "trust": ["Engangskjøp, ikke abonnement", "Ingen konto", "Dataene dine blir på enheten din"],
+      "shots_label": "Skjermbilder fra wrnty",
+      "alt_detail": "Detaljvisning for en iPhone 15 Pro med forhandler, pris, kjøpsdato, 24 måneders garanti og tiden som er igjen",
+      "alt_list": "Garantilisten i wrnty med samlet verdi under garanti og fire aktive ting",
+      "alt_reminder": "Varsel på låseskjermen: garantien på iPhone 15 Pro utløper snart, og det er fortsatt tid til å reklamere"
+    },
+    "strip": {
+      "label": "Kort fortalt",
+      "items": [
+        ["Engangskjøp", "betal én gang – aldri abonnement"],
+        ["Ingen konto", "ingen registrering, ingen innlogging"],
+        ["Null", "reklame, sporing eller salg av data"],
+        ["Norsk", "og 45 språk til"]
+      ]
+    },
+    "know": {
+      "id": "hvorfor",
+      "eyebrow": "Greit å vite",
+      "h2": "Kvitteringen som <span class=\"mark\">blekner i skuffen</span>",
+      "lede": "Det er sjelden garantien som svikter. Det er datoen ingen husker, og kvitteringen ingen finner.",
+      "cards": [
+        {"label": "Kvitteringen fra kassa", "h3": "Termopapir varer ikke", "p": "Kvitteringen fra kassa er som regel skrevet ut på termopapir, og den blekner med tiden – fortere hvis den ligger varmt eller i sola. Ta et bilde av den samme dag, så kan dato og pris fortsatt leses om et par år. Ta vare på originalen også: Noen garantier krever den."},
+        {"label": "Digitale kvitteringer", "h3": "Kvitteringen havner i innboksen eller en app", "p": "Mange butikker tilbyr digitale kvitteringer, og handler du på nett, kommer ordrebekreftelsen eller fakturaen på e-post, ofte som PDF. To år senere skal akkurat den e-posten finnes igjen. Legg PDF-en inn i wrnty når pakken har kommet, så ligger den sammen med produktet."},
+        {"label": "Garantibeviset", "h3": "Det står en periode – ikke en dato", "p": "Garantibeviset i esken sier som regel hvor lenge garantien gjelder, men ikke når den går ut. Det må du regne ut selv fra kjøpsdatoen. Serienummeret står på et typeskilt, ofte bak på apparatet. I wrnty ligger alt samlet på produktet."}
+      ]
+    },
+    "features": {
+      "eyebrow": "Funksjoner",
+      "h2": "Alt en garanti trenger – <span class=\"underline-doodle\">ikke noe mer</span>",
+      "lede": "En perm med kvitteringer fungerer så lenge du holder den i orden og ser i den i tide. Den siste delen tar wrnty seg av.",
+      "cards": [
+        {"h3": "En påminnelse før den utløper", "p": "Legg inn kjøpsdato og garantitid, så holder wrnty øye med utløpsdatoen og sier ifra i god tid – også på Hjem-skjermen og låseskjermen. Da rekker du å reklamere mens garantien fortsatt gjelder."},
+        {"h3": "Kvitteringen er ett trykk unna", "p": "Ta bilde av kvitteringen, fakturaen, garantibeviset og typeskiltet. PDF-er fungerer også, for eksempel fakturaen fra nettbutikken."},
+        {"h3": "Betal én gang. Ferdig.", "p": "Ingen månedspris, ingen fornyelse og ingen prøveperiode som i det stille blir til et abonnement. Du kjøper Premium én gang, og så er det ditt."},
+        {"h3": "Dataene dine er dine", "p": "Ingen konto, ingen registrering. Tingene dine ligger på enheten din og synkroniseres bare via din egen iCloud – ingen andre steder."}
+      ],
+      "more_sep": " – ",
+      "more": [
+        ["Påminnelser før utløp", "med Premium velger du selv når de kommer"],
+        ["Kvitteringer &amp; dokumenter", "bilder og PDF-er, så mange produktet trenger"],
+        ["PDF-eksport", "en ryddig oversikt til butikken eller forsikringsselskapet"],
+        ["iCloud-synkronisering", "listen din via din egen iCloud – også på neste iPhone"],
+        ["Widgets", "det som utløper først, på Hjem-skjermen og låseskjermen"],
+        ["Spotlight-søk", "åpne et produkt rett fra søket i iOS"],
+        ["Kategorier, merker &amp; serienumre", "sortert slik det passer deg"],
+        ["Mørk modus &amp; VoiceOver", "en ekte iOS-app, laget for å være tilgjengelig"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Slik fungerer det",
+      "h2": "Tre steg. Så kan du <span class=\"mark\">glemme det</span>.",
+      "steps": [
+        {"badge": "Legg til", "h3": "Ta bilde av kvitteringen, sett datoen", "p": "Skriv inn produkt, butikk, kjøpsdato og garantitid, og legg til et bilde av kvitteringen. De vanligste garantitidene er ett trykk unna. Appen leser ikke av kvitteringen for deg – så du vet nøyaktig hva som står der.", "alt": "Skjemaet Legg til garantivare med produktbilde, produktnavn, merke, forhandler, kjøpsdato og pris"},
+        {"badge": "Få varsel", "h3": "wrnty holder øye med datoen", "p": "Før en garanti utløper, får du et varsel. Ingen kalenderavtale du må huske å legge inn selv, og ikke noe «var ikke det bare i fjor?».", "alt": "Varsel på låseskjermen: en garanti utløper snart"},
+        {"badge": "Reklamer", "h3": "Alt samlet når du skal reklamere", "p": "Ett trykk viser kvittering, serienummer og datoer – eller eksporter en PDF til butikken eller forsikringsselskapet.", "alt": "Skjermen Eksporter til PDF med forhåndsvisning av produktdetaljer, produktbilder og bilder av kvitteringen"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Oversikt",
+      "h2": "Se hva som utløper <span class=\"underline-doodle\">uten å åpne appen</span>",
+      "lede": "Du skal ikke måtte gå og tenke på garantier. Bare når det lønner seg.",
+      "items": [
+        ["Widgets for Hjem-skjerm og låseskjerm", "Hva som utløper først, og hvor mange dager som er igjen."],
+        ["Samlet verdi", "Hvor mye av det du har kjøpt som har garanti akkurat nå, produkt for produkt."],
+        ["Sortert slik du vil", "Etter utløpsdato, pris, kjøpsdato eller navn – det som snart utløper, ligger øverst."]
+      ],
+      "alt_widget": "En widget på Hjem-skjermen med garantiene som utløper først, og tiden som er igjen",
+      "alt_list": "Garantilisten med samlet verdi og status for hver ting"
+    },
+    "privacy": {
+      "eyebrow": "Personvern",
+      "h2": "Privat fra starten – <span class=\"underline-doodle\">ikke en innstilling</span>",
+      "lede": "Kvitteringene dine viser hva du eier, og hva det kostet. Det tar wrnty på alvor.",
+      "items": [
+        ["Ingen konto, ingen registrering", "Ingenting å opprette, ingenting å glemme, ingenting som kan hackes."],
+        ["Blir på enheten din", "Lagret lokalt og bare synkronisert via din personlige iCloud."],
+        ["Ingen reklame, ingen sporing, intet salg", "Eventuell statistikk er anonym og kan slås av med ett trykk. Laget i EU og følger GDPR."]
+      ],
+      "note": "Laget i Danmark av <strong>12F ApS</strong> (CVR 45362957), med <a href=\"/about.html\" hreflang=\"en\">en navngitt ansvarlig person (på engelsk)</a> for hvert ord på siden. Vi viser ikke reklame, selger ikke data og publiserer ingen anmeldelser vi ikke har fått.",
+      "alt": "Personvernskjermen: ingen konto, ingen registrering, dataene blir på enheten, privat iCloud-synkronisering, ingen reklame og ingen sporing"
+    },
+    "compare": {
+      "eyebrow": "Forskjellen",
+      "h2": "En skuff full av kvitteringer vs. wrnty",
+      "lede": "Kvitteringer du har tatt vare på, hjelper bare hvis du finner dem – og vet datoen før den har passert.",
+      "caption": "Å holde styr på garantier for hånd sammenlignet med wrnty",
+      "col_manual": "For hånd",
+      "col_us": "Med wrnty",
+      "rows": [
+        ["Finne kvitteringen etter 20 måneder", "Skuff, perm, innboks", "Ett trykk på produktet"],
+        ["Vite når garantien går ut", "Det gjør du ikke – før den har gått ut", "En påminnelse i god tid"],
+        ["En lesbar kvittering", "Termopapir som blekner", "Et bilde fra kjøpsdagen"],
+        ["Papirene til reklamasjonen", "Håpe at alt fortsatt finnes", "En PDF på få sekunder"],
+        ["Hva det koster", "Av og til en reklamasjon du gikk glipp av", "Ett enkelt engangskjøp"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pris",
+      "h2": "Start gratis. Oppgrader én gang hvis du trenger mer.",
+      "lede": "Ikke noe kort for å komme i gang, ingen nedtelling. Oppgrader først når to ting ikke lenger er nok.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Nok til de to tingene som betyr mest for deg.",
+        "items": ["Opptil 2 ting", "Bilder av kvitteringer &amp; kjøpsbevis", "Produktdetaljer, serienumre &amp; kategorier", "Påminnelse før utløp for hver ting", "Sorter etter merke, kategori &amp; dato"],
+        "cta": "Start gratis"
+      },
+      "premium": {
+        "flag": "Engangskjøp",
+        "name": "Premium",
+        "price": "Betal én gang",
+        "note": "Kjøp det én gang, og behold det. Aldri abonnement.",
+        "items": ["Ubegrenset antall ting", "Velg selv når hver påminnelse kommer", "PDF-eksport når du skal reklamere", "iCloud-synkronisering, deling &amp; utskrift"],
+        "cta": "Last ned wrnty"
+      },
+      "footnote": "Premium er et engangskjøp i appen – App Store viser gjeldende pris i kroner. Aldri abonnement."
+    },
+    "faq": {
+      "eyebrow": "Spørsmål",
+      "h2": "Det folk lurer på",
+      "items": [
+        {"q": "Er wrnty gratis?", "a": "Opptil to ting er gratis – med bilder av kvitteringer, produktdetaljer, kategorier og påminnelse før utløp. Premium er et engangskjøp uten abonnement: ubegrenset antall ting, valgfritt tidspunkt for hver påminnelse, iCloud-synkronisering, PDF-eksport samt deling og utskrift."},
+        {"q": "Er Premium virkelig et engangskjøp?", "a": "Ja. Du betaler én gang, og så er Premium ditt. Det er ingen månedspris, ingen fornyelse og ingen prøveperiode som i det stille blir til et abonnement. App Store viser gjeldende pris."},
+        {"q": "Må jeg opprette en konto?", "a": "Nei. Det er ingen registrering og ingen innlogging. Tingene dine blir på enheten din og synkroniseres bare via din egen iCloud, hvis du slår det på."},
+        {"q": "Leser wrnty av kvitteringen automatisk?", "a": "Nei. Du skriver selv inn produkt, butikk, kjøpsdato og garantitid og legger ved et bilde eller en PDF av kvitteringen. Det tar under ett minutt per ting, og du vet nøyaktig hva som er lagret."},
+        {"q": "Kan jeg lagre digitale kvitteringer og fakturaer fra nettbutikker?", "a": "Ja. Får du kvitteringen eller fakturaen som PDF, legger du den bare ved produktet i wrnty. Da ligger den sammen med kjøpsdato og garanti, og du slipper å lete i innboksen når du trenger den."},
+        {"q": "Bør jeg fortsatt ta vare på papirkvitteringen?", "a": "Ja. Bildet holder dato og detaljer lesbare og alltid for hånden, men noen produsenters garantivilkår krever det originale kjøpsbeviset. Legg originalen i en perm – wrnty sørger for at du vet når du trenger den."},
+        {"q": "Hvilke enheter fungerer wrnty på?", "a": "På iPhone med iOS 17 eller nyere. Via din egen iCloud følger tingene dine med, for eksempel når du bytter til en ny iPhone. Det finnes ingen versjon for Android eller nettleser. Hvordan vi behandler data, står i <a href=\"/privacy-policy.html\" hreflang=\"en\">personvernerklæringen vår (på engelsk)</a>.", "schema": "På iPhone med iOS 17 eller nyere. Via din egen iCloud følger tingene dine med, for eksempel når du bytter til en ny iPhone. Det finnes ingen versjon for Android eller nettleser."}
+      ]
+    },
+    "closing": {
+      "h2": "Den neste fristen du glemmer,<br>kan bli dyr.",
+      "p": "Eller så blir det reklamasjonen du ordner uten å lete – fordi noe i det stille holdt øye med datoen. Legg til ett produkt, og se selv."
+    }
+  }
+}

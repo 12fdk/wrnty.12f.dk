@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Przejdź do treści",
+    "menu": "Menu",
+    "nav_features": "Funkcje",
+    "nav_how": "Jak to działa",
+    "nav_pricing": "Cennik",
+    "nav_blog": "Blog",
+    "nav_faq": "Pytania",
+    "nav_get_app": "Pobierz aplikację",
+    "nav_cta": "Pobierz wrnty",
+    "crumb_home": "Strona główna",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min czytania",
+    "read_it": "Czytaj →",
+    "by": "Autor:",
+    "edited_by": "Redakcja:",
+    "all_posts": "← Wszystkie wpisy",
+    "cta_title": "Nie płać za naprawę, którą pokryłaby gwarancja",
+    "cta_text": "wrnty trzyma wszystkie gwarancje i paragony w jednym miejscu i przypomina, zanim któraś wygaśnie. Jednorazowa płatność, bez subskrypcji.",
+    "badge_aria": "Pobierz wrnty z App Store",
+    "badge_alt": "Pobierz z App Store",
+    "keep_reading": "Czytaj dalej",
+    "common_questions": "Częste pytania",
+    "sources": "Źródła",
+    "footer_about": "Wszystkie gwarancje, paragony i daty wygaśnięcia w jednym miejscu – żeby, gdy coś się zepsuje, zgłosić reklamację zamiast płacić drugi raz. Jednorazowy zakup, bez konta. Tworzy 12F ApS z Danii.",
+    "footer_product": "Aplikacja",
+    "footer_more": "Więcej",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Kanał RSS",
+    "footer_about_link": "O nas (po angielsku)",
+    "footer_warranty": "Gwarancje producentów (po angielsku)",
+    "footer_rights": "Twoje prawa (po angielsku)",
+    "footer_tools": "Darmowe narzędzia (po angielsku)",
+    "footer_contact": "Kontakt (po angielsku)",
+    "footer_privacy": "Polityka prywatności (po angielsku)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Dania · zgodność z RODO",
+    "footer_req": "Wymaga iOS 17 lub nowszego · iPhone",
+    "lang_switch": "Język",
+    "blog_name": "Blog wrnty",
+    "blog_desc": "Praktyczne porady o gwarancjach, paragonach i rozsądnych zakupach.",
+    "feed_desc": "Praktyczne porady o gwarancjach, paragonach i rozsądnych zakupach – od twórców wrnty.",
+    "redirect_title": "Ten wpis został przeniesiony",
+    "tag_warranty-tips": "Porady gwarancyjne",
+    "tag_organizing": "Porządek w papierach",
+    "tag_buying-guides": "Poradniki zakupowe"
+  },
+  "landing": {
+    "meta_title": "Aplikacja do gwarancji i paragonów na iPhone’a | wrnty",
+    "description": "Trzymaj gwarancje i paragony w iPhonie, otrzymuj przypomnienie, zanim gwarancja wygaśnie, i eksportuj PDF do reklamacji. Jednorazowy zakup, bez konta.",
+    "keywords": "aplikacja do gwarancji, paragony, karta gwarancyjna, przypomnienie o gwarancji, dowód zakupu, reklamacja, iPhone",
+    "og_title": "wrnty – gdy coś się zepsuje, paragon już czeka.",
+    "og_description": "Gwarancje, paragony i daty wygaśnięcia w jednym miejscu na iPhonie, przypomnienie przed końcem gwarancji i PDF do reklamacji. Jednorazowy zakup, bez subskrypcji.",
+    "og_image_alt": "wrnty – aplikacja do gwarancji i paragonów na iPhone’a",
+    "schema": {
+      "app_name": "Wrnty: Gwarancje i Paragony",
+      "description": "Gwarancje i paragony w iPhonie, przypomnienie przed wygaśnięciem gwarancji i eksport do PDF na potrzeby reklamacji. Jednorazowy zakup, bez subskrypcji. Dane zostają na Twoim urządzeniu.",
+      "feature_list": "Śledzenie gwarancji, przechowywanie paragonów i dokumentów, przypomnienia o wygaśnięciu, widżety na ekranie głównym i ekranie blokady, eksport do PDF na potrzeby reklamacji, synchronizacja iCloud, wyszukiwanie Spotlight, dane przechowywane na urządzeniu",
+      "requirements": "iOS 17 lub nowszy, iPhone",
+      "currency": "PLN",
+      "offer_description": "Za darmo do 2 pozycji, z przypomnieniami o wygaśnięciu. Premium to jednorazowy zakup: bez limitu pozycji, wybór momentu każdego przypomnienia, synchronizacja iCloud, eksport do PDF, udostępnianie i drukowanie.",
+      "webpage_name": "wrnty – aplikacja do gwarancji na iPhone’a"
+    },
+    "nav_label": "Menu główne",
+    "hero": {
+      "h1": "Gdy coś się zepsuje,<br><span class=\"mark\">paragon już czeka.</span>",
+      "sub": "wrnty to aplikacja do gwarancji na iPhone’a: paragon, data zakupu i okres gwarancji w jednym miejscu, przypomnienie, zanim gwarancja się skończy – i wszystko pod ręką, gdy idziesz z reklamacją do sklepu.",
+      "secondary": {"href": "#paragon", "text": "Dlaczego to ważne ↓"},
+      "trust": ["Jednorazowy zakup, bez subskrypcji", "Bez konta", "Dane zostają na Twoim urządzeniu"],
+      "shots_label": "Zrzuty ekranu aplikacji wrnty",
+      "alt_detail": "Szczegóły iPhone’a 15 Pro: sklep, cena, data zakupu, 24 miesiące gwarancji i pozostały czas",
+      "alt_list": "Lista gwarancji w aplikacji wrnty z łączną wartością sprzętu na gwarancji i czterema aktywnymi pozycjami",
+      "alt_reminder": "Powiadomienie na ekranie blokady: gwarancja na iPhone’a 15 Pro wkrótce wygaśnie, jest jeszcze czas na reklamację"
+    },
+    "strip": {
+      "label": "W skrócie",
+      "items": [
+        ["Jednorazowo", "płacisz raz, bez subskrypcji"],
+        ["Bez konta", "bez rejestracji i logowania"],
+        ["Zero", "reklam, śledzenia i handlu danymi"],
+        ["Po polsku", "i w 45 innych językach"]
+      ]
+    },
+    "know": {
+      "id": "paragon",
+      "eyebrow": "Dlaczego to ważne",
+      "h2": "Naprawa, za którą płacisz, <span class=\"mark\">choć gwarancja jeszcze trwa</span>",
+      "lede": "Reklamacje rzadko rozbijają się o samą gwarancję. Rozbijają się o datę, której nikt nie pamięta, i o paragon, którego nie można znaleźć.",
+      "cards": [
+        {"label": "Paragon", "h3": "Paragon blednie", "p": "Paragony ze sklepowej kasy drukuje się zwykle na papierze termicznym, który z czasem, od ciepła i światła traci kolor. Zdjęcie z dnia zakupu zachowa czytelną datę i kwotę. Oryginał i tak zachowaj – niektóre gwarancje go wymagają."},
+        {"label": "Karta gwarancyjna", "h3": "Karta ginie w kartonie", "p": "Do wielu sprzętów dołączona jest karta gwarancyjna, często z miejscem na pieczątkę sklepu i datę sprzedaży. Zostaje w pudełku albo w szufladzie z instrukcjami – a potrzebna jest akurat wtedy, gdy nikt nie pamięta, gdzie leży."},
+        {"label": "Zakupy w sieci", "h3": "Faktura gdzieś w skrzynce", "p": "Przy zakupach w internecie dowodem zakupu jest zwykle faktura albo potwierdzenie zamówienia w e-mailu, a coraz więcej sklepów wydaje też e-paragony. Po dwóch latach trudno je znaleźć w skrzynce pełnej newsletterów. Zapisz PDF od razu przy produkcie."}
+      ],
+      "nudge": "Co mówi prawo UE, krótko i ze źródłami: <a href=\"/rights/eu/\" hreflang=\"en\">Prawa konsumenta w UE (po angielsku) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funkcje",
+      "h2": "Wszystko, czego wymaga gwarancja, <span class=\"underline-doodle\">i nic ponad to</span>",
+      "lede": "Segregator z paragonami działa, dopóki o niego dbasz i zajrzysz do niego na czas. Tę drugą część wrnty robi za Ciebie.",
+      "cards": [
+        {"h3": "Przypomnienie przed wygaśnięciem", "p": "Wpisz okres gwarancji, a wrnty uprzedzi Cię z wyprzedzeniem, żeby reklamację dało się zgłosić, póki gwarancja trwa. Widżety na ekranie głównym i ekranie blokady pokazują, co wygasa najbliżej."},
+        {"h3": "Paragon na jedno dotknięcie", "p": "Sfotografuj paragon, fakturę, kartę gwarancyjną i tabliczkę znamionową. Pliki PDF też się nadają, na przykład faktura ze sklepu internetowego."},
+        {"h3": "Płacisz raz. I tyle.", "p": "Bez abonamentu, bez odnowień, bez okresu próbnego, który po cichu zamienia się w subskrypcję. Kupujesz Premium raz i zostaje Twoje."},
+        {"h3": "Twoje dane zostają u Ciebie", "p": "Bez konta i rejestracji. Twoje produkty są na Twoim urządzeniu i synchronizują się tylko przez Twój własny iCloud – nigdzie indziej."}
+      ],
+      "more_sep": " – ",
+      "more": [
+        ["Przypomnienia o wygaśnięciu", "w Premium wybierasz, kiedy przychodzą"],
+        ["Paragony i dokumenty", "zdjęcie lub PDF od razu przy produkcie"],
+        ["Eksport do PDF", "przejrzyste zestawienie dla sklepu lub ubezpieczyciela"],
+        ["Synchronizacja iCloud", "Twoja lista w Twoim iCloud, także na kolejnym iPhonie"],
+        ["Widżety", "co wygasa najbliżej, na ekranie głównym i ekranie blokady"],
+        ["Wyszukiwanie Spotlight", "otwórz produkt prosto z wyszukiwarki iOS"],
+        ["Kategorie, marki i numery seryjne", "uporządkowane tak, jak kupujesz"],
+        ["Tryb ciemny i VoiceOver", "natywna aplikacja na iOS, zaprojektowana z myślą o dostępności"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Jak to działa",
+      "h2": "Trzy kroki. Potem możesz <span class=\"mark\">o tym zapomnieć</span>.",
+      "steps": [
+        {"badge": "Dodaj", "h3": "Zrób zdjęcie paragonu, wpisz datę", "p": "Wpisz produkt, sklep, datę zakupu i okres gwarancji, a do tego dodaj zdjęcie paragonu. Typowe okresy gwarancji wybierasz jednym dotknięciem. Aplikacja nie odczytuje paragonu za Ciebie – dzięki temu wiesz dokładnie, co w niej jest.", "alt": "Formularz „Dodaj pozycję gwarancyjną” ze zdjęciem produktu, nazwą, marką, sklepem, datą zakupu i ceną"},
+        {"badge": "Przypomnienie", "h3": "wrnty pilnuje daty", "p": "Zanim gwarancja wygaśnie, pojawi się powiadomienie. Żadnych wpisów w kalendarzu do ustawiania samemu i żadnego „przecież kupiliśmy to dopiero w zeszłym roku”.", "alt": "Powiadomienie na ekranie blokady: gwarancja wkrótce wygaśnie"},
+        {"badge": "Reklamacja", "h3": "Wszystko gotowe do reklamacji", "p": "Jedno dotknięcie pokazuje paragon, numer seryjny i daty – albo wyeksportuj PDF dla sklepu lub ubezpieczyciela.", "alt": "Ekran „Eksportuj do PDF” z podglądem szczegółów pozycji, zdjęć produktu i zdjęć paragonów"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Na pierwszy rzut oka",
+      "h2": "Zobacz, co wygasa, <span class=\"underline-doodle\">bez otwierania aplikacji</span>",
+      "lede": "Nie musisz myśleć o gwarancjach. Tylko wtedy, gdy to się opłaca.",
+      "items": [
+        ["Widżety na ekranie głównym i ekranie blokady", "Co wygasa najbliżej i ile dni zostało."],
+        ["Łączna wartość od razu", "Ile warte są Twoje rzeczy objęte teraz gwarancją – produkt po produkcie."],
+        ["Kolejność, jaką lubisz", "Według daty wygaśnięcia, ceny, daty zakupu lub nazwy – to, co wkrótce wygasa, jest na górze."]
+      ],
+      "alt_widget": "Widżet na ekranie głównym z najbliżej wygasającymi gwarancjami i pozostałym czasem",
+      "alt_list": "Lista gwarancji z łączną wartością i statusem każdej pozycji"
+    },
+    "privacy": {
+      "eyebrow": "Prywatność",
+      "h2": "Prywatność od początku, <span class=\"underline-doodle\">a nie w ustawieniach</span>",
+      "lede": "Z paragonów widać, co masz i ile to kosztowało. wrnty traktuje je z należytą ostrożnością.",
+      "items": [
+        ["Bez konta i rejestracji", "Nic do zakładania, nic do zapamiętania, nic do zhakowania."],
+        ["Zostaje na urządzeniu", "Zapisane lokalnie, synchronizowane tylko przez Twój prywatny iCloud."],
+        ["Bez reklam, śledzenia i handlu danymi", "Ewentualne statystyki są anonimowe i wyłączysz je jednym dotknięciem. Stworzone w UE, zgodne z RODO."]
+      ],
+      "note": "Tworzy <strong>12F ApS</strong> (CVR 45362957) z Danii, a za każde słowo na tej stronie odpowiada <a href=\"/about.html\" hreflang=\"en\">konkretna osoba (strona po angielsku)</a>. Nie wyświetlamy reklam, nie sprzedajemy danych i nie publikujemy opinii, których nie dostaliśmy.",
+      "alt": "Ekran prywatności: bez konta i rejestracji, dane zostają na urządzeniu, prywatna synchronizacja iCloud, bez reklam i śledzenia"
+    },
+    "compare": {
+      "eyebrow": "Różnica",
+      "h2": "Szuflada z paragonami kontra wrnty",
+      "lede": "Zachowane paragony pomagają tylko wtedy, gdy da się je znaleźć – i gdy znasz datę, zanim minie.",
+      "caption": "Ręczne przechowywanie gwarancji w porównaniu z wrnty",
+      "col_manual": "Ręcznie",
+      "col_us": "Z wrnty",
+      "rows": [
+        ["Znalezienie paragonu po 20 miesiącach", "Szuflada, segregator, skrzynka mailowa", "Jedno dotknięcie produktu"],
+        ["Wiedza, kiedy kończy się gwarancja", "Dowiadujesz się, gdy jest po wszystkim", "Przypomnienie przed wygaśnięciem"],
+        ["Czytelny paragon", "Blaknący papier termiczny", "Zdjęcie z dnia zakupu"],
+        ["Dokumenty do reklamacji", "Nadzieja, że wszystko się zachowało", "PDF w kilka sekund"],
+        ["Ile to kosztuje", "Od czasu do czasu przepadła reklamacja", "Jeden jednorazowy zakup"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Cennik",
+      "h2": "Zacznij za darmo. Rozszerz raz, gdy potrzebujesz więcej.",
+      "lede": "Bez karty na start i bez odliczania dni. Przejdź na Premium dopiero wtedy, gdy dwie pozycje przestaną wystarczać.",
+      "free": {
+        "name": "Darmowy",
+        "price": "Za darmo",
+        "note": "Wystarczy na dwie rzeczy, na których najbardziej Ci zależy.",
+        "items": ["Do 2 pozycji", "Zdjęcia paragonów i dowodów zakupu", "Szczegóły produktu, numery seryjne i kategorie", "Przypomnienie o wygaśnięciu dla każdej pozycji", "Sortowanie według marki, kategorii i daty"],
+        "cta": "Zacznij za darmo"
+      },
+      "premium": {
+        "flag": "Jednorazowo",
+        "name": "Premium",
+        "price": "Płacisz raz",
+        "note": "Kupujesz raz i masz na zawsze. Nigdy subskrypcja.",
+        "items": ["Bez limitu pozycji", "Wybór, kiedy przychodzi każde przypomnienie", "Eksport do PDF na potrzeby reklamacji", "Synchronizacja iCloud, udostępnianie i drukowanie"],
+        "cta": "Pobierz wrnty"
+      },
+      "footnote": "Premium to jednorazowy zakup w aplikacji – aktualną cenę pokazuje App Store. Nigdy subskrypcja."
+    },
+    "faq": {
+      "eyebrow": "Pytania",
+      "h2": "Uczciwe pytania",
+      "items": [
+        {"q": "Czy wrnty jest darmowe?", "a": "Dwie pozycje możesz prowadzić za darmo – ze zdjęciami paragonów, szczegółami produktu, kategoriami i przypomnieniem o wygaśnięciu. Premium to jednorazowy zakup bez subskrypcji: bez limitu pozycji, wybór momentu każdego przypomnienia, synchronizacja iCloud, eksport do PDF, udostępnianie i drukowanie."},
+        {"q": "Czy Premium to naprawdę jednorazowy zakup?", "a": "Tak. Płacisz raz i Premium jest Twoje. Bez opłat miesięcznych, bez odnowień i bez okresu próbnego, który po cichu zamienia się w subskrypcję. Aktualną cenę pokazuje App Store."},
+        {"q": "Czy potrzebuję konta?", "a": "Nie. Nie ma rejestracji ani logowania. Twoje pozycje zostają na urządzeniu i synchronizują się tylko przez Twój własny iCloud – jeśli włączysz synchronizację."},
+        {"q": "Czy wrnty samo odczytuje paragon?", "a": "Nie. Produkt, sklep, datę zakupu i okres gwarancji wpisujesz samodzielnie, a do tego dołączasz zdjęcie lub PDF paragonu. Zajmuje to mniej niż minutę na pozycję, a Ty wiesz dokładnie, co jest zapisane."},
+        {"q": "Czy papierowy paragon nadal warto zachować?", "a": "Tak. Dzięki zdjęciu data i szczegóły są czytelne i zawsze pod ręką, ale warunki gwarancji niektórych producentów wymagają oryginalnego dowodu zakupu. Trzymaj oryginał w teczce – a wrnty w porę przypomni, że gwarancja się kończy."},
+        {"q": "Na jakich urządzeniach działa wrnty?", "a": "Na iPhonie z iOS 17 lub nowszym. Dzięki Twojemu iCloud pozycje przechodzą z Tobą, na przykład na nowego iPhone’a. Nie ma wersji na Androida ani wersji w przeglądarce. Jak przetwarzamy dane, opisuje <a href=\"/privacy-policy.html\" hreflang=\"en\">polityka prywatności (po angielsku)</a>.", "schema": "Na iPhonie z iOS 17 lub nowszym. Dzięki Twojemu iCloud pozycje przechodzą z Tobą, na przykład na nowego iPhone’a. Nie ma wersji na Androida ani wersji w przeglądarce."}
+      ]
+    },
+    "closing": {
+      "h2": "Następny przegapiony termin<br>może słono kosztować.",
+      "p": "Albo będzie to reklamacja zgłoszona bez szukania – bo aplikacja po cichu liczyła za Ciebie dni. Dodaj jeden produkt i sprawdź, jak to działa."
+    }
+  }
+}

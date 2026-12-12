@@ -1551,8 +1551,9 @@ def main() -> int:
     if changed:
         for rel in changed:
             print(f"  {verb}  {rel}")
-    counts = ", ".join(f"{lang} {len(ps)}" for lang, ps in by_lang.items())
+    counts = ", ".join(f"{lang} {len(ps)}" for lang, ps in by_lang.items() if ps)
     print(f"BUILD OK — {sum(len(ps) for ps in by_lang.values())} post(s) ({counts}), "
+          f"{len(LANGS)} language(s), "
           f"{len(changed)} file(s) {verb}"
           + (" (check only)" if args.check else ""))
     return 0

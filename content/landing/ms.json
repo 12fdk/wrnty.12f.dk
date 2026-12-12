@@ -1,0 +1,209 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["Januari", "Februari", "Mac", "April", "Mei", "Jun", "Julai", "Ogos", "September", "Oktober", "November", "Disember"],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Langkau ke kandungan",
+    "menu": "Menu",
+    "nav_features": "Ciri",
+    "nav_how": "Cara ia berfungsi",
+    "nav_pricing": "Harga",
+    "nav_blog": "Blog",
+    "nav_faq": "Soalan lazim",
+    "nav_get_app": "Muat turun aplikasi",
+    "nav_cta": "Dapatkan wrnty",
+    "crumb_home": "Laman utama",
+    "crumb_blog": "Blog",
+    "min_read": "{n} minit bacaan",
+    "read_it": "Baca →",
+    "by": "Oleh",
+    "edited_by": "Disunting oleh",
+    "all_posts": "← Semua artikel",
+    "cta_title": "Jangan bayar baiki barang yang masih bawah waranti",
+    "cta_text": "wrnty menyimpan setiap waranti dan resit di satu tempat dan mengingatkan anda sebelum setiap satu tamat tempoh. Beli sekali, tiada langganan.",
+    "badge_aria": "Muat turun wrnty di App Store",
+    "badge_alt": "Muat turun di App Store",
+    "keep_reading": "Bacaan lanjut",
+    "common_questions": "Soalan lazim",
+    "sources": "Sumber rujukan",
+    "footer_about": "Setiap waranti, resit dan tarikh tamat tempoh di satu tempat — supaya apabila barang rosak, anda buat tuntutan, bukan bayar dua kali. Beli sekali, tiada akaun. Dibina oleh 12F ApS di Denmark.",
+    "footer_product": "Aplikasi",
+    "footer_more": "Lagi",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Suapan RSS",
+    "footer_about_link": "Tentang kami (dalam bahasa Inggeris)",
+    "footer_warranty": "Waranti mengikut jenama (dalam bahasa Inggeris)",
+    "footer_rights": "Hak anda (dalam bahasa Inggeris)",
+    "footer_tools": "Alat percuma (dalam bahasa Inggeris)",
+    "footer_contact": "Hubungi kami (dalam bahasa Inggeris)",
+    "footer_privacy": "Dasar privasi (dalam bahasa Inggeris)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Denmark · Mematuhi GDPR",
+    "footer_req": "Memerlukan iOS 17 atau lebih baharu · iPhone",
+    "lang_switch": "Bahasa",
+    "blog_name": "Blog wrnty",
+    "blog_desc": "Panduan praktikal tentang waranti, resit dan membeli dengan bijak.",
+    "feed_desc": "Panduan praktikal tentang waranti, resit dan membeli dengan bijak — daripada pasukan di sebalik wrnty.",
+    "redirect_title": "Artikel ini telah dipindahkan",
+    "tag_warranty-tips": "Tip waranti",
+    "tag_organizing": "Kemas dan teratur",
+    "tag_buying-guides": "Panduan membeli"
+  },
+  "landing": {
+    "meta_title": "Aplikasi Waranti & Resit untuk iPhone | wrnty",
+    "description": "Simpan setiap waranti dan resit dalam iPhone, terima peringatan sebelum tamat tempoh dan eksport PDF untuk tuntutan. Beli sekali, tiada akaun.",
+    "keywords": "aplikasi waranti, simpan resit, kad waranti, peringatan waranti, bukti pembelian, tuntutan waranti, iPhone",
+    "og_title": "wrnty — bila barang rosak, resitnya sudah sedia.",
+    "og_description": "Waranti, resit dan tarikh tamat tempoh di satu tempat dalam iPhone, peringatan sebelum setiap satu luput, dan PDF untuk tuntutan. Beli sekali, tiada langganan.",
+    "og_image_alt": "wrnty — aplikasi waranti dan resit untuk iPhone",
+    "schema": {
+      "app_name": "Wrnty: Waranti & Resit",
+      "description": "Simpan waranti dan resit dalam iPhone, terima peringatan sebelum setiap satu tamat tempoh, dan eksport PDF untuk tuntutan. Beli sekali, tiada langganan. Data anda kekal pada peranti anda.",
+      "feature_list": "Penjejakan waranti, simpanan resit dan dokumen, peringatan tamat tempoh, widget Skrin Utama dan Skrin Kunci, eksport PDF untuk tuntutan, penyegerakan iCloud, carian Spotlight, simpanan pada peranti",
+      "requirements": "iOS 17 atau lebih baharu, iPhone",
+      "currency": "MYR",
+      "offer_description": "Percuma untuk sehingga 2 item, lengkap dengan peringatan tamat tempoh. Premium ialah pembelian sekali sahaja: item tanpa had, pilih bila setiap peringatan tiba, penyegerakan iCloud, eksport PDF, serta kongsi dan cetak.",
+      "webpage_name": "wrnty — aplikasi waranti untuk iPhone"
+    },
+    "nav_label": "Menu utama",
+    "hero": {
+      "h1": "Bila barang rosak,<br><span class=\"mark\">resitnya sudah sedia.</span>",
+      "sub": "wrnty ialah aplikasi waranti untuk iPhone: resit, tarikh belian dan tempoh waranti di satu tempat, peringatan sebelum waranti tamat — dan semuanya sedia di tangan apabila anda bawa barang ke kedai atau pusat servis.",
+      "secondary": {"href": "#how-it-works", "text": "Lihat caranya ↓"},
+      "trust": ["Beli sekali, tiada langganan", "Tiada akaun", "Data kekal pada peranti anda"],
+      "shots_label": "Tangkapan skrin wrnty",
+      "alt_detail": "Paparan butiran iPhone 15 Pro dengan kedai, harga, tarikh belian, waranti 24 bulan dan baki tempohnya",
+      "alt_list": "Senarai waranti wrnty dengan jumlah nilai yang masih bawah waranti dan empat item aktif",
+      "alt_reminder": "Pemberitahuan Skrin Kunci: waranti iPhone 15 Pro akan tamat tempoh, masih sempat membuat tuntutan"
+    },
+    "strip": {
+      "label": "Ringkasnya",
+      "items": [
+        ["Sekali", "bayar, bukan langganan"],
+        ["Tiada akaun", "tiada pendaftaran, tiada log masuk"],
+        ["Sifar", "iklan, penjejakan atau penjualan data"],
+        ["Bahasa Melayu", "dan 45 bahasa lain"]
+      ]
+    },
+    "know": {
+      "id": "kenapa",
+      "eyebrow": "Kisah biasa",
+      "h2": "Bayar kos baiki sendiri <span class=\"mark\">walhal masih bawah waranti</span>",
+      "lede": "Tuntutan waranti jarang gagal kerana barangnya. Selalunya kerana tarikh yang tiada siapa ingat dan resit yang tiada siapa jumpa.",
+      "cards": [
+        {"label": "Kad waranti", "h3": "Kad kecil yang mudah hilang", "p": "Beli TV, peti sejuk atau telefon, biasanya ada kad waranti yang ditulis tarikh belian dan selalunya dicop kedai; sesetengah jenama pula minta anda daftar waranti dalam talian. Kad itu terselit dalam kotak, kotak dibuang — bila perlu, entah ke mana."},
+        {"label": "Resit", "h3": "Tulisan resit makin pudar", "p": "Resit kedai lazimnya dicetak atas kertas terma yang pudar apabila terkena haba dan dimakan masa. Ambil gambar resit pada hari anda membeli supaya tarikh dan harga kekal jelas. Simpan juga yang asal: ada kedai dan pusat servis yang memintanya."},
+        {"label": "Beli dalam talian", "h3": "Dokumen bertaburan merata", "p": "Invois platform e-dagang ada dalam sejarah pesanan, resit kedai dalam dompet, nombor siri pada pelekat di bawah barang. Kalau semuanya disimpan bersama, urusan tuntutan selesai dalam beberapa minit."}
+      ]
+    },
+    "features": {
+      "eyebrow": "Ciri",
+      "h2": "Semua yang waranti perlukan, <span class=\"underline-doodle\">tiada yang lebih</span>",
+      "lede": "Fail resit memang berguna — selagi anda rajin mengisinya dan membukanya tepat pada masa. Bahagian kedua itu, biar wrnty uruskan.",
+      "cards": [
+        {"h3": "Peringatan sebelum tamat tempoh", "p": "Masukkan tarikh tamat tempoh dan wrnty akan maklumkan lebih awal — pada Skrin Utama dan Skrin Kunci — supaya anda sempat menuntut selagi waranti masih sah."},
+        {"h3": "Resit hanya satu ketikan", "p": "Ambil gambar resit, invois, kad waranti dan label spesifikasi pada barang. PDF pun boleh, contohnya invois daripada pembelian dalam talian."},
+        {"h3": "Bayar sekali. Selesai.", "p": "Tiada yuran bulanan, tiada pembaharuan, tiada percubaan yang diam-diam bertukar menjadi langganan. Beli Premium sekali dan ia milik anda."},
+        {"h3": "Data anda milik anda", "p": "Tiada akaun, tiada pendaftaran. Item anda disimpan pada peranti dan hanya disegerakkan melalui iCloud anda sendiri — tidak ke mana-mana lagi."}
+      ],
+      "more_sep": " — ",
+      "more": [
+        ["Peringatan tamat tempoh", "dengan Premium, anda pilih bila ia tiba"],
+        ["Resit &amp; dokumen", "foto dan PDF, sebanyak mana yang diperlukan setiap item"],
+        ["Eksport PDF", "rekod kemas untuk kedai atau syarikat insurans"],
+        ["Penyegerakan iCloud", "senarai anda melalui iCloud sendiri, termasuk ke iPhone baharu"],
+        ["Widget", "apa yang akan tamat dahulu, terus pada Skrin Utama dan Skrin Kunci"],
+        ["Carian Spotlight", "buka produk terus daripada carian iOS"],
+        ["Kategori, jenama &amp; nombor siri", "tersusun mengikut cara anda membeli-belah"],
+        ["Mod gelap &amp; VoiceOver", "aplikasi iOS asli yang mudah diakses"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Cara ia berfungsi",
+      "h2": "Tiga langkah. Lepas itu <span class=\"mark\">tak perlu fikir lagi</span>.",
+      "steps": [
+        {"badge": "Tambah", "h3": "Ambil gambar resit, isi tarikh", "p": "Taip nama produk, kedai, tarikh belian dan tempoh waranti, kemudian tambah gambar resit. Tempoh waranti yang biasa cukup dengan satu ketikan. Aplikasi ini tidak membaca resit untuk anda — jadi anda tahu dengan tepat apa yang disimpan.", "alt": "Borang Tambah Item Waranti dengan foto produk, nama produk, jenama, kedai, tarikh belian dan harga"},
+        {"badge": "Diingatkan", "h3": "wrnty pantau tarikhnya", "p": "Sebelum waranti tamat tempoh, pemberitahuan akan muncul. Tiada peringatan kalendar untuk ditetapkan sendiri, dan tiada lagi “eh, bukan baru beli tahun lepas?”.", "alt": "Pemberitahuan Skrin Kunci: satu waranti akan tamat tempoh"},
+        {"badge": "Tuntut", "h3": "Semua sedia untuk tuntutan", "p": "Satu ketikan memaparkan resit, nombor siri dan tarikh-tarikhnya — atau eksport PDF untuk kedai atau syarikat insurans.", "alt": "Skrin Eksport ke PDF dengan pratonton butiran item, foto item dan foto resit"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Sekali imbas",
+      "h2": "Lihat apa yang hampir tamat <span class=\"underline-doodle\">tanpa membuka aplikasi</span>",
+      "lede": "Anda tidak perlu asyik memikirkan waranti. Cukup bila ia betul-betul berbaloi.",
+      "items": [
+        ["Widget Skrin Utama dan Skrin Kunci", "Apa yang akan tamat seterusnya dan berapa hari lagi."],
+        ["Jumlahnya sekali pandang", "Berapa nilai barang anda yang masih bawah waranti sekarang, item demi item."],
+        ["Susun ikut cara anda", "Mengikut tarikh tamat tempoh, harga, tarikh belian atau nama — yang paling hampir sentiasa di atas."]
+      ],
+      "alt_widget": "Widget Skrin Utama dengan waranti yang akan tamat seterusnya dan baki masanya",
+      "alt_list": "Senarai waranti dengan jumlah nilai dan status setiap item"
+    },
+    "privacy": {
+      "eyebrow": "Privasi",
+      "h2": "Peribadi sejak awal, <span class=\"underline-doodle\">bukan sekadar tetapan</span>",
+      "lede": "Resit anda menunjukkan apa yang anda miliki dan berapa harganya. wrnty menjaganya sewajarnya.",
+      "items": [
+        ["Tiada akaun, tiada pendaftaran", "Tiada apa untuk dicipta, diingat atau digodam."],
+        ["Kekal pada peranti anda", "Disimpan secara setempat, disegerakkan hanya melalui iCloud peribadi anda."],
+        ["Tiada iklan, tiada penjejakan, tiada penjualan data", "Sebarang analitik adalah tanpa nama dan boleh dimatikan dengan satu ketikan. Dibuat di EU, mematuhi GDPR."]
+      ],
+      "note": "Dibina di Denmark oleh <strong>12F ApS</strong> (CVR 45362957), dengan <a href=\"/about.html\" hreflang=\"en\">individu yang bertanggungjawab (halaman dalam bahasa Inggeris)</a> atas setiap perkataan di laman ini. Kami tidak memaparkan iklan, tidak menjual data dan tidak menyiarkan ulasan yang tidak pernah kami terima.",
+      "alt": "Skrin privasi: tiada akaun, tiada pendaftaran, data kekal pada peranti, penyegerakan iCloud peribadi, tiada iklan dan tiada penjejakan"
+    },
+    "compare": {
+      "eyebrow": "Bezanya",
+      "h2": "Laci penuh resit lawan wrnty",
+      "lede": "Resit yang disimpan hanya berguna jika anda dapat mencarinya — dan tahu tarikhnya sebelum ia berlalu.",
+      "caption": "Menyimpan waranti secara manual berbanding dengan wrnty",
+      "col_manual": "Cara manual",
+      "col_us": "Dengan wrnty",
+      "rows": [
+        ["Mencari resit selepas 20 bulan", "Laci, fail, peti masuk e-mel", "Satu ketikan pada item"],
+        ["Tahu bila waranti tamat", "Tak tahu — sampailah ia tamat", "Peringatan sebelum tamat tempoh"],
+        ["Resit yang masih boleh dibaca", "Kertas terma yang pudar", "Gambar dari hari pembelian"],
+        ["Dokumen untuk tuntutan", "Harap-harap semuanya masih ada", "PDF dalam beberapa saat"],
+        ["Kosnya", "Sesekali tuntutan yang terlepas", "Satu pembelian sekali sahaja"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Harga",
+      "h2": "Mula secara percuma. Naik taraf sekali jika perlu lebih.",
+      "lede": "Tiada kad untuk bermula, tiada kiraan detik. Naik taraf hanya apabila dua item tidak lagi mencukupi.",
+      "free": {
+        "name": "Percuma",
+        "price": "Percuma",
+        "note": "Cukup untuk dua barang yang paling penting bagi anda.",
+        "items": ["Sehingga 2 item", "Foto resit &amp; bukti pembelian", "Butiran produk, nombor siri &amp; kategori", "Peringatan tamat tempoh untuk setiap item", "Susun mengikut jenama, kategori &amp; tarikh"],
+        "cta": "Mula percuma"
+      },
+      "premium": {
+        "flag": "Sekali sahaja",
+        "name": "Premium",
+        "price": "Bayar sekali",
+        "note": "Beli sekali, milik anda selamanya. Bukan langganan.",
+        "items": ["Item tanpa had", "Pilih bila setiap peringatan tiba", "Eksport PDF untuk tuntutan", "Penyegerakan iCloud, kongsi &amp; cetak"],
+        "cta": "Dapatkan wrnty"
+      },
+      "footnote": "Premium ialah pembelian dalam aplikasi sekali sahaja — App Store memaparkan harga semasa dalam mata wang anda. Tidak pernah langganan."
+    },
+    "faq": {
+      "eyebrow": "Soalan lazim",
+      "h2": "Soalan yang wajar",
+      "items": [
+        {"q": "Adakah wrnty percuma?", "a": "Sehingga dua item adalah percuma, lengkap dengan foto resit, butiran produk, kategori dan peringatan tamat tempoh. Premium ialah pembelian sekali sahaja tanpa langganan: item tanpa had, pilih bila setiap peringatan tiba, penyegerakan iCloud, eksport PDF, serta kongsi dan cetak."},
+        {"q": "Betulkah Premium dibayar sekali sahaja?", "a": "Betul. Anda bayar sekali dan Premium menjadi milik anda. Tiada yuran bulanan, tiada pembaharuan dan tiada percubaan yang diam-diam bertukar menjadi langganan. Harga semasa dipaparkan di App Store."},
+        {"q": "Perlukah saya buat akaun?", "a": "Tidak. Tiada pendaftaran dan tiada log masuk. Item anda kekal pada peranti dan hanya disegerakkan melalui iCloud anda sendiri, jika anda menghidupkannya."},
+        {"q": "Adakah wrnty membaca resit secara automatik?", "a": "Tidak. Anda sendiri menaip nama produk, kedai, tarikh belian dan tempoh waranti, kemudian lampirkan foto atau PDF resit. Kurang daripada seminit setiap item, dan anda tahu dengan tepat apa yang disimpan."},
+        {"q": "Perlukah saya simpan kad waranti dan resit asal?", "a": "Ya. Gambar memastikan tarikh dan butiran kekal jelas dan sentiasa ada dalam telefon anda, tetapi kedai atau pusat servis mungkin meminta kad waranti dan resit yang asal. Simpan yang asal dalam satu fail; wrnty memastikan anda tahu bila fail itu perlu dibuka."},
+        {"q": "wrnty boleh digunakan pada peranti apa?", "a": "Pada iPhone dengan iOS 17 atau lebih baharu. Melalui iCloud anda sendiri, senarai item kekal sama merentas peranti anda, contohnya apabila anda bertukar ke iPhone baharu. Tiada versi Android atau web. Cara kami mengendalikan data ada dalam <a href=\"/privacy-policy.html\" hreflang=\"en\">dasar privasi (dalam bahasa Inggeris)</a>.", "schema": "Pada iPhone dengan iOS 17 atau lebih baharu. Melalui iCloud anda sendiri, senarai item kekal sama merentas peranti anda, contohnya apabila anda bertukar ke iPhone baharu. Tiada versi Android atau web."}
+      ]
+    },
+    "closing": {
+      "h2": "Tarikh akhir seterusnya yang terlepas<br>mungkin mahal harganya.",
+      "p": "Atau ia menjadi tuntutan yang anda buat tanpa perlu menyelongkar — kerana ada yang diam-diam mengira harinya. Tambah satu produk dan lihat sendiri."
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "nav_features": "Functies",
+    "nav_how": "Hoe het werkt",
+    "nav_pricing": "Prijzen",
+    "nav_blog": "Blog",
+    "nav_faq": "Veelgestelde vragen",
+    "nav_get_app": "Download de app",
+    "nav_cta": "Download wrnty",
+    "crumb_home": "Home",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min. leestijd",
+    "read_it": "Lees verder →",
+    "by": "Door",
+    "edited_by": "Redactie:",
+    "all_posts": "← Alle artikelen",
+    "cta_title": "Betaal niet meer voor reparaties die nog onder garantie vielen",
+    "cta_text": "wrnty bewaart al je garanties en bonnetjes op één plek en herinnert je eraan voordat er een verloopt. Eenmalige aankoop, geen abonnement.",
+    "badge_aria": "Download wrnty in de App Store",
+    "badge_alt": "Download in de App Store",
+    "keep_reading": "Lees ook",
+    "common_questions": "Veelgestelde vragen",
+    "sources": "Bronnen",
+    "footer_about": "Al je garanties, bonnetjes en vervaldata op één plek, zodat je bij een defect je garantie claimt in plaats van twee keer te betalen. Eenmalige aankoop, geen account. Gemaakt door 12F ApS in Denemarken.",
+    "footer_product": "App",
+    "footer_more": "Meer",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "RSS-feed",
+    "footer_about_link": "Over ons (Engelstalig)",
+    "footer_warranty": "Fabrieksgaranties per merk (Engelstalig)",
+    "footer_rights": "Je rechten (Engelstalig)",
+    "footer_tools": "Gratis tools (Engelstalig)",
+    "footer_contact": "Contact (Engelstalig)",
+    "footer_privacy": "Privacybeleid (Engelstalig)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Denemarken · AVG-conform",
+    "footer_req": "Vereist iOS 17 of nieuwer · iPhone",
+    "lang_switch": "Taal",
+    "blog_name": "De wrnty-blog",
+    "blog_desc": "Praktisch advies over garanties, bonnetjes en slim kopen.",
+    "feed_desc": "Praktisch advies over garanties, bonnetjes en slim kopen, van het team achter wrnty.",
+    "redirect_title": "Dit artikel is verhuisd",
+    "tag_warranty-tips": "Garantietips",
+    "tag_organizing": "Overzicht houden",
+    "tag_buying-guides": "Koopgidsen"
+  },
+  "landing": {
+    "meta_title": "Garantie- en bonnenapp voor iPhone | wrnty",
+    "description": "Bewaar je garanties en bonnetjes op je iPhone, krijg een herinnering voordat ze verlopen en exporteer een pdf voor je claim. Eenmalige aankoop, geen account.",
+    "keywords": "garantie app, bonnetjes app, kassabon bewaren, garantiebewijs, aankoopbewijs, garantie herinnering, factuur, iPhone",
+    "og_title": "wrnty — gaat het kapot, dan heb je het bonnetje al.",
+    "og_description": "Garanties, bonnetjes en vervaldata op één plek op je iPhone, een herinnering voordat ze verlopen en een pdf voor je claim. Eenmalig betalen, geen abonnement.",
+    "og_image_alt": "wrnty — de garantie- en bonnenapp voor iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garantie & Bonnen",
+      "description": "Bewaar garanties en bonnetjes op je iPhone, krijg een herinnering voordat ze verlopen en exporteer een pdf voor je garantieclaim. Eenmalige aankoop, geen abonnement. Je gegevens blijven op je apparaat.",
+      "feature_list": "Garanties bijhouden, bonnetjes en documenten bewaren, vervalherinneringen, widgets voor het beginscherm en het toegangsscherm, PDF-export voor claims, iCloud-synchronisatie, zoeken met Spotlight, opslag op het apparaat",
+      "requirements": "iOS 17 of nieuwer, iPhone",
+      "currency": "EUR",
+      "offer_description": "Gratis voor maximaal 2 items, inclusief vervalherinneringen. Premium is een eenmalige aankoop: onbeperkt items, zelf kiezen wanneer elke herinnering komt, iCloud-synchronisatie, PDF-export, delen en afdrukken.",
+      "webpage_name": "wrnty — de garantie-app voor iPhone"
+    },
+    "nav_label": "Hoofdmenu",
+    "hero": {
+      "h1": "Gaat het kapot,<br><span class=\"mark\">dan heb je het bonnetje al.</span>",
+      "sub": "wrnty is de garantie-app voor iPhone: bonnetje, aankoopdatum en garantieduur op één plek, een herinnering voordat de garantie verloopt, en alles bij de hand als je terug moet naar de winkel.",
+      "secondary": {"href": "#waarom", "text": "Waarom het ertoe doet ↓"},
+      "trust": ["Eenmalige aankoop, geen abonnement", "Geen account", "Je gegevens blijven op je apparaat"],
+      "shots_label": "Screenshots van wrnty",
+      "alt_detail": "Detailweergave van een iPhone 15 Pro met winkel, prijs, aankoopdatum, 24 maanden garantie en de resterende tijd",
+      "alt_list": "De garantielijst in wrnty, met de totale waarde onder garantie en vier actieve items",
+      "alt_reminder": "Melding op het toegangsscherm: de garantie van de iPhone 15 Pro verloopt binnenkort, je kunt nog claimen"
+    },
+    "strip": {
+      "label": "In het kort",
+      "items": [
+        ["Eenmalig", "betalen, nooit een abonnement"],
+        ["Geen account", "geen aanmelding, geen inlog"],
+        ["Nul", "advertenties, tracking of dataverkoop"],
+        ["Nederlands", "en nog 45 andere talen"]
+      ]
+    },
+    "know": {
+      "id": "waarom",
+      "eyebrow": "Waarom het ertoe doet",
+      "h2": "De reparatie die je betaalt <span class=\"mark\">terwijl je nog garantie had</span>",
+      "lede": "Een garantieclaim strandt zelden op de garantie zelf. Hij strandt op een datum die niemand heeft genoteerd en een bonnetje dat niemand meer kan vinden.",
+      "cards": [
+        {"label": "De kassabon", "h3": "Hij vervaagt in de la", "p": "De kassabon wordt vaak op thermisch papier gedrukt. Door warmte en tijd vervaagt de inkt tot er niets meer te lezen valt, zeker als het bonnetje in je portemonnee zit. Maak bij een aankoop die ertoe doet meteen een foto. Bewaar het origineel ook: sommige garanties vragen erom."},
+        {"label": "Online besteld", "h3": "De factuur zit ergens in je mail", "p": "Bij een webwinkel is de factuur je aankoopbewijs: een pdf bij de bevestigingsmail of te downloaden in je klantaccount. Twee jaar later moet je de juiste mail nog vinden, of het juiste wachtwoord. Voeg de pdf in wrnty aan het item toe zodra het pakketje binnen is."},
+        {"label": "Het garantiebewijs", "h3": "De duur staat erop, de einddatum niet", "p": "Het garantiebewijs in de doos noemt hoe lang je gedekt bent, zelden tot wanneer. Dat reken je zelf uit vanaf de datum op de bon. Wie weet uit zijn hoofd wanneer de garantie op de wasmachine of koptelefoon afloopt? Die vraag komt altijd pas op de dag dat iets stukgaat."}
+      ],
+      "nudge": "Wat de wet in de EU zegt, kort en met bronnen (Engelstalige pagina): <a href=\"/rights/eu/\" hreflang=\"en\">Je garantierechten in de EU (Engelstalig) →</a>"
+    },
+    "features": {
+      "eyebrow": "Functies",
+      "h2": "Alles wat een garantie nodig heeft, <span class=\"underline-doodle\">en niets meer</span>",
+      "lede": "Een map met bonnetjes werkt, zolang je hem bijhoudt en er op tijd in kijkt. Dat tweede deel doet wrnty voor je.",
+      "cards": [
+        {"h3": "Een herinnering vóór het verloopt", "p": "Vul de aankoopdatum en de garantieduur in, en wrnty laat het je op tijd weten. Widgets tonen de eerstvolgende vervaldatum op je beginscherm en toegangsscherm. Zo claim je terwijl je nog gedekt bent."},
+        {"h3": "Het bonnetje altijd bij de hand", "p": "Fotografeer de kassabon, de factuur, het garantiebewijs en het typeplaatje. Pdf's kunnen ook, zoals de factuur van een webwinkel."},
+        {"h3": "Eén keer betalen. Klaar.", "p": "Geen maandbedrag, geen verlenging, geen proefperiode die stilletjes een abonnement wordt. Je koopt Premium één keer en het blijft van jou."},
+        {"h3": "Jouw gegevens blijven van jou", "p": "Geen account, geen aanmelding. Je items staan op je apparaat en synchroniseren alleen via je eigen iCloud, nergens anders."}
+      ],
+      "more_sep": " — ",
+      "more": [
+        ["Vervalherinneringen", "met Premium kies je zelf wanneer ze komen"],
+        ["Bonnetjes &amp; documenten", "foto's en pdf's, zoveel als een item nodig heeft"],
+        ["PDF-export", "een overzichtelijk dossier voor de winkel of je verzekeraar"],
+        ["iCloud-synchronisatie", "je lijst via je eigen iCloud, ook op je volgende iPhone"],
+        ["Widgets", "wat het eerst verloopt, op je beginscherm en toegangsscherm"],
+        ["Zoeken met Spotlight", "open een product direct vanuit de zoekfunctie van iOS"],
+        ["Categorieën, merken &amp; serienummers", "geordend zoals jij wilt"],
+        ["Donkere modus &amp; VoiceOver", "een echte iOS-app, toegankelijk gebouwd"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Hoe het werkt",
+      "h2": "Drie stappen. Daarna <span class=\"mark\">hoef je er niet meer aan te denken</span>.",
+      "steps": [
+        {"badge": "Toevoegen", "h3": "Foto van de bon, datum erbij", "p": "Typ het product, de winkel, de aankoopdatum en de garantieduur, en voeg een foto van het bonnetje toe. De gangbare garantietermijnen kies je met één tik. De app leest de bon niet voor je uit, dus je weet precies wat er staat.", "alt": "Het formulier ‘Garantie-item toevoegen’ met een productfoto, productnaam, merk, winkel, aankoopdatum en prijs"},
+        {"badge": "Herinnerd worden", "h3": "wrnty houdt de datum in de gaten", "p": "Voordat een garantie verloopt, krijg je een melding. Geen agenda-herinnering die je zelf moet instellen, en geen ‘was dat niet pas vorig jaar?’ meer.", "alt": "Melding op het toegangsscherm: een garantie verloopt binnenkort"},
+        {"badge": "Claimen", "h3": "Alles klaar voor je claim", "p": "Met één tik zie je de bon, het serienummer en de data, of exporteer je een pdf voor de winkel of je verzekeraar.", "alt": "Het scherm ‘Exporteren naar PDF’ met een voorbeeld van de itemgegevens, productfoto's en foto's van de bon"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "In één oogopslag",
+      "h2": "Zie wat er verloopt <span class=\"underline-doodle\">zonder de app te openen</span>",
+      "lede": "Aan garanties wil je niet steeds denken. Alleen als het iets oplevert.",
+      "items": [
+        ["Widgets voor beginscherm en toegangsscherm", "Welke garantie als eerste verloopt en hoeveel dagen je nog hebt."],
+        ["Het totaal in één oogopslag", "Hoeveel van wat je kocht nu onder garantie valt, item voor item."],
+        ["Gesorteerd zoals jij wilt", "Op vervaldatum, prijs, aankoopdatum of naam: wat binnenkort verloopt, staat bovenaan."]
+      ],
+      "alt_widget": "Een widget op het beginscherm met de eerstvolgende garanties die verlopen en de resterende tijd",
+      "alt_list": "De garantielijst met de totale waarde en de status van elk item"
+    },
+    "privacy": {
+      "eyebrow": "Privacy",
+      "h2": "Privé vanaf het begin, <span class=\"underline-doodle\">niet als instelling</span>",
+      "lede": "Je bonnetjes laten zien wat je hebt en wat het kostte. Zo gaat wrnty er ook mee om.",
+      "items": [
+        ["Geen account, geen aanmelding", "Niets aan te maken, niets te onthouden, niets te hacken."],
+        ["Blijft op je apparaat", "Lokaal opgeslagen, alleen gesynchroniseerd via je eigen iCloud."],
+        ["Geen advertenties, tracking of dataverkoop", "Eventuele gebruiksstatistieken zijn anoniem en zet je met één tik uit. Gemaakt in de EU, AVG-conform."]
+      ],
+      "note": "Gemaakt in Denemarken door <strong>12F ApS</strong> (CVR 45362957), met <a href=\"/about.html\" hreflang=\"en\">een persoon met naam en toenaam (Engelstalige pagina)</a> die verantwoordelijk is voor elk woord op deze site. We tonen geen advertenties, verkopen geen data en publiceren geen reviews die we niet echt hebben gekregen.",
+      "alt": "Privacyscherm: geen account of aanmelding, gegevens blijven op het apparaat, privé iCloud-synchronisatie, geen advertenties en geen tracking"
+    },
+    "compare": {
+      "eyebrow": "Het verschil",
+      "h2": "Een la vol bonnetjes of wrnty",
+      "lede": "Bewaarde bonnetjes helpen alleen als je ze terugvindt, en als je de datum kent voordat die voorbij is.",
+      "caption": "Garanties met de hand bijhouden vergeleken met wrnty",
+      "col_manual": "Met de hand",
+      "col_us": "Met wrnty",
+      "rows": [
+        ["Het bonnetje terugvinden na 20 maanden", "La, map, inbox", "Eén tik op het item"],
+        ["Weten wanneer de garantie afloopt", "Dat merk je pas als het te laat is", "Een herinnering vóór het verloopt"],
+        ["Een leesbare bon", "Thermisch papier dat vervaagt", "Een foto van de dag van aankoop"],
+        ["De papieren voor je claim", "Hopen dat alles er nog is", "Een pdf in een paar seconden"],
+        ["Wat het je kost", "Af en toe een reparatie die gratis had gekund", "Eén eenmalige aankoop"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Prijzen",
+      "h2": "Begin gratis. Betaal één keer als je meer wilt.",
+      "lede": "Geen creditcard om te beginnen, geen aftellende proefperiode. Upgrade pas als twee items niet meer genoeg zijn.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Genoeg voor de twee aankopen die voor jou het belangrijkst zijn.",
+        "items": ["Maximaal 2 items", "Foto's van bonnetjes &amp; aankoopbewijzen", "Productgegevens, serienummers &amp; categorieën", "Vervalherinnering voor elk item", "Ordenen op merk, categorie &amp; datum"],
+        "cta": "Gratis beginnen"
+      },
+      "premium": {
+        "flag": "Eenmalig",
+        "name": "Premium",
+        "price": "Eén keer betalen",
+        "note": "Eén keer kopen, voor altijd van jou. Nooit een abonnement.",
+        "items": ["Onbeperkt items", "Kies zelf wanneer elke herinnering komt", "PDF-export voor claims", "iCloud-synchronisatie, delen &amp; afdrukken"],
+        "cta": "Download wrnty"
+      },
+      "footnote": "Premium is een eenmalige in-app-aankoop. De App Store toont de actuele prijs in euro. Nooit een abonnement."
+    },
+    "faq": {
+      "eyebrow": "Veelgestelde vragen",
+      "h2": "Terechte vragen",
+      "items": [
+        {"q": "Is wrnty gratis?", "a": "Ja, voor maximaal twee items, met foto's van bonnetjes, productgegevens, categorieën en de vervalherinnering. Premium is een eenmalige aankoop zonder abonnement: onbeperkt items, zelf kiezen wanneer elke herinnering komt, iCloud-synchronisatie, PDF-export, delen en afdrukken."},
+        {"q": "Is Premium echt een eenmalige aankoop?", "a": "Ja. Je betaalt één keer en Premium is van jou. Geen maandbedrag, geen verlenging en geen proefperiode die stilletjes een abonnement wordt. De actuele prijs zie je in de App Store."},
+        {"q": "Heb ik een account nodig?", "a": "Nee. Je hoeft je nergens aan te melden of in te loggen. Je items blijven op je apparaat en synchroniseren alleen via je eigen iCloud, als je dat aanzet."},
+        {"q": "Leest wrnty het bonnetje automatisch uit?", "a": "Nee. Je typt zelf het product, de winkel, de aankoopdatum en de garantieduur in en voegt een foto of pdf van de bon toe. Dat kost minder dan een minuut per item, en je weet precies wat er is opgeslagen."},
+        {"q": "Moet ik de papieren kassabon dan nog bewaren?", "a": "Ja. De foto houdt de datum en de gegevens leesbaar en altijd bij de hand, maar de garantievoorwaarden van sommige fabrikanten vragen om het originele aankoopbewijs. Bewaar het origineel in een map; met wrnty weet je waar het is en wanneer je het nodig hebt."},
+        {"q": "Op welke apparaten werkt wrnty?", "a": "Op iPhone met iOS 17 of nieuwer. Via je eigen iCloud gaan je items met je mee, bijvoorbeeld als je overstapt op een nieuwe iPhone. Er is geen Android- of webversie. Hoe we met gegevens omgaan, lees je in ons <a href=\"/privacy-policy.html\" hreflang=\"en\">privacybeleid (Engelstalig)</a>.", "schema": "Op iPhone met iOS 17 of nieuwer. Via je eigen iCloud gaan je items met je mee, bijvoorbeeld als je overstapt op een nieuwe iPhone. Er is geen Android- of webversie."}
+      ]
+    },
+    "closing": {
+      "h2": "De volgende garantie die je mist,<br>kan je duur komen te staan.",
+      "p": "Of het wordt de claim die je indient zonder te zoeken, omdat iets ongemerkt de dagen voor je telde. Voeg één product toe en zie het zelf."
+    }
+  }
+}

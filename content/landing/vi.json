@@ -1,0 +1,209 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["tháng 1", "tháng 2", "tháng 3", "tháng 4", "tháng 5", "tháng 6", "tháng 7", "tháng 8", "tháng 9", "tháng 10", "tháng 11", "tháng 12"],
+    "pattern": "{d} {month}, {y}"
+  },
+  "strings": {
+    "skip": "Chuyển đến nội dung chính",
+    "menu": "Menu",
+    "nav_features": "Tính năng",
+    "nav_how": "Cách dùng",
+    "nav_pricing": "Giá",
+    "nav_blog": "Blog",
+    "nav_faq": "Hỏi đáp",
+    "nav_get_app": "Tải ứng dụng",
+    "nav_cta": "Tải wrnty",
+    "crumb_home": "Trang chủ",
+    "crumb_blog": "Blog",
+    "min_read": "{n} phút đọc",
+    "read_it": "Đọc bài →",
+    "by": "Bởi",
+    "edited_by": "Biên tập",
+    "all_posts": "← Tất cả bài viết",
+    "cta_title": "Đừng tự trả tiền sửa khi vẫn còn bảo hành",
+    "cta_text": "wrnty giữ mọi bảo hành và hóa đơn ở một nơi, nhắc bạn trước khi từng món hết hạn. Mua một lần, không thuê bao.",
+    "badge_aria": "Tải wrnty trên App Store",
+    "badge_alt": "Tải về trên App Store",
+    "keep_reading": "Đọc tiếp",
+    "common_questions": "Câu hỏi thường gặp",
+    "sources": "Nguồn tham khảo",
+    "footer_about": "Mọi bảo hành, hóa đơn và ngày hết hạn ở cùng một chỗ — để khi đồ hỏng, bạn mang đi bảo hành thay vì trả tiền hai lần. Mua một lần, không cần tài khoản. Phát triển bởi 12F ApS tại Đan Mạch.",
+    "footer_product": "Ứng dụng",
+    "footer_more": "Thêm",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Nguồn RSS",
+    "footer_about_link": "Về chúng tôi (tiếng Anh)",
+    "footer_warranty": "Bảo hành theo hãng (tiếng Anh)",
+    "footer_rights": "Quyền của bạn (tiếng Anh)",
+    "footer_tools": "Công cụ miễn phí (tiếng Anh)",
+    "footer_contact": "Liên hệ (tiếng Anh)",
+    "footer_privacy": "Chính sách quyền riêng tư (tiếng Anh)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Đan Mạch · Tuân thủ GDPR",
+    "footer_req": "Yêu cầu iOS 17 trở lên · iPhone",
+    "lang_switch": "Ngôn ngữ",
+    "blog_name": "Blog wrnty",
+    "blog_desc": "Kinh nghiệm thực tế về bảo hành, hóa đơn và mua sắm thông minh.",
+    "feed_desc": "Kinh nghiệm thực tế về bảo hành, hóa đơn và mua sắm thông minh — từ đội ngũ làm ra wrnty.",
+    "redirect_title": "Bài viết này đã chuyển sang địa chỉ mới",
+    "tag_warranty-tips": "Mẹo bảo hành",
+    "tag_organizing": "Sắp xếp gọn gàng",
+    "tag_buying-guides": "Kinh nghiệm mua sắm"
+  },
+  "landing": {
+    "meta_title": "Ứng dụng quản lý bảo hành & hóa đơn cho iPhone | wrnty",
+    "description": "Lưu mọi bảo hành và hóa đơn trên iPhone, được nhắc trước khi hết hạn và xuất PDF khi đi bảo hành. Mua một lần, không cần tài khoản.",
+    "keywords": "ứng dụng bảo hành, quản lý bảo hành, lưu hóa đơn, phiếu bảo hành, nhắc hết hạn bảo hành, chứng từ mua hàng, iPhone",
+    "og_title": "wrnty — khi đồ hỏng, hóa đơn đã có sẵn.",
+    "og_description": "Bảo hành, hóa đơn và ngày hết hạn ở cùng một chỗ trên iPhone, lời nhắc trước khi hết hạn và file PDF khi đi bảo hành. Mua một lần, không thuê bao.",
+    "og_image_alt": "wrnty — ứng dụng quản lý bảo hành và hóa đơn cho iPhone",
+    "schema": {
+      "app_name": "Wrnty: Bảo hành & Hóa đơn",
+      "description": "Lưu bảo hành và hóa đơn trên iPhone, nhận lời nhắc trước khi từng bảo hành hết hạn và xuất PDF khi cần đi bảo hành. Mua một lần, không thuê bao. Dữ liệu nằm trên máy của bạn.",
+      "feature_list": "Theo dõi bảo hành, lưu hóa đơn và giấy tờ, nhắc hết hạn, widget Màn hình chính và Màn hình khóa, xuất PDF, đồng bộ iCloud, tìm kiếm Spotlight, lưu trữ trên máy",
+      "requirements": "iOS 17 trở lên, iPhone",
+      "currency": "VND",
+      "offer_description": "Miễn phí cho tối đa 2 sản phẩm, có nhắc hết hạn. Premium là giao dịch mua một lần: không giới hạn sản phẩm, tự chọn thời điểm nhắc, đồng bộ iCloud, xuất PDF, chia sẻ và in.",
+      "webpage_name": "wrnty — ứng dụng quản lý bảo hành cho iPhone"
+    },
+    "nav_label": "Menu chính",
+    "hero": {
+      "h1": "Khi đồ hỏng,<br><span class=\"mark\">hóa đơn đã có sẵn.</span>",
+      "sub": "wrnty là ứng dụng quản lý bảo hành trên iPhone: hóa đơn, ngày mua và thời hạn bảo hành nằm chung một chỗ, nhắc bạn trước khi hết hạn — và đủ giấy tờ trong tay khi mang máy ra cửa hàng hay trung tâm bảo hành.",
+      "secondary": {"href": "#how-it-works", "text": "Xem cách dùng ↓"},
+      "trust": ["Mua một lần, không thuê bao", "Không cần tài khoản", "Dữ liệu nằm trên máy bạn"],
+      "shots_label": "Ảnh chụp màn hình wrnty",
+      "alt_detail": "Màn hình chi tiết của một chiếc iPhone 15 Pro với nơi mua, giá, ngày mua, bảo hành 24 tháng và thời gian còn lại",
+      "alt_list": "Danh sách bảo hành trong wrnty với tổng giá trị đang được bảo hành và bốn sản phẩm còn hạn",
+      "alt_reminder": "Thông báo trên Màn hình khóa: bảo hành của iPhone 15 Pro sắp hết hạn, vẫn còn kịp mang đi bảo hành"
+    },
+    "strip": {
+      "label": "Tóm tắt",
+      "items": [
+        ["Một lần", "trả tiền, không bao giờ thuê bao"],
+        ["Không tài khoản", "không đăng ký, không đăng nhập"],
+        ["Không", "quảng cáo, theo dõi hay bán dữ liệu"],
+        ["Tiếng Việt", "và 45 ngôn ngữ khác"]
+      ]
+    },
+    "know": {
+      "id": "vi-sao",
+      "eyebrow": "Chuyện quen thuộc",
+      "h2": "Tự bỏ tiền sửa <span class=\"mark\">dù vẫn còn bảo hành</span>",
+      "lede": "Mang đồ đi bảo hành mà không thành thường chẳng phải do sản phẩm, mà do không ai nhớ ngày mua và chẳng ai tìm ra giấy tờ.",
+      "cards": [
+        {"label": "Phiếu bảo hành", "h3": "Tờ giấy nhỏ, rất dễ thất lạc", "p": "Mua tivi, tủ lạnh hay điện thoại, bạn thường nhận một phiếu bảo hành ghi ngày mua, có khi đóng dấu cửa hàng; nhiều hãng thì kích hoạt bảo hành điện tử theo số sê-ri. Phiếu kẹp trong hộp, hộp đem bỏ — đến lúc cần chẳng biết để đâu."},
+        {"label": "Hóa đơn", "h3": "Chữ trên hóa đơn mờ dần", "p": "Hóa đơn ở siêu thị hay cửa hàng điện máy thường in trên giấy in nhiệt, để lâu hoặc gặp nóng ẩm là phai mực. Chụp ảnh ngay hôm mua để giữ rõ ngày và giá — nhưng vẫn cất bản gốc, vì có nơi muốn xem tận mắt."},
+        {"label": "Mua online", "h3": "Giấy tờ mỗi thứ một nơi", "p": "Đơn mua trên sàn thương mại điện tử nằm trong lịch sử đơn hàng, hóa đơn có khi gửi qua email, số sê-ri dán dưới đáy máy. Gom về một chỗ thì lần đi bảo hành chỉ mất vài phút."}
+      ]
+    },
+    "features": {
+      "eyebrow": "Tính năng",
+      "h2": "Đủ những gì bảo hành cần, <span class=\"underline-doodle\">không thừa thứ gì</span>",
+      "lede": "Một túi hồ sơ đựng hóa đơn vẫn ổn — miễn là bạn chịu khó cất vào và nhớ mở ra đúng lúc. Phần sau, wrnty lo giúp bạn.",
+      "cards": [
+        {"h3": "Nhắc trước khi hết hạn", "p": "Nhập ngày hết hạn, wrnty sẽ báo bạn từ sớm — cả trên Màn hình chính lẫn Màn hình khóa — để bạn kịp mang đi bảo hành khi còn hạn."},
+        {"h3": "Hóa đơn chỉ cách một chạm", "p": "Chụp hóa đơn, phiếu bảo hành và tem thông số trên máy. File PDF cũng được, như hóa đơn từ cửa hàng online gửi về email."},
+        {"h3": "Trả một lần. Xong.", "p": "Không phí hàng tháng, không gia hạn, không bản dùng thử lặng lẽ chuyển thành thuê bao. Mua Premium một lần là của bạn luôn."},
+        {"h3": "Dữ liệu là của bạn", "p": "Không tài khoản, không đăng ký. Sản phẩm của bạn nằm trên máy và chỉ đồng bộ qua iCloud của chính bạn — không đi đâu khác."}
+      ],
+      "more_sep": " — ",
+      "more": [
+        ["Nhắc hết hạn", "với Premium, bạn chọn thời điểm nhắc"],
+        ["Hóa đơn &amp; giấy tờ", "ảnh và PDF, mỗi sản phẩm cần bao nhiêu cũng được"],
+        ["Xuất PDF", "bản tổng hợp gọn gàng cho cửa hàng hoặc công ty bảo hiểm"],
+        ["Đồng bộ iCloud", "danh sách đi theo iCloud của bạn, sang cả iPhone mới"],
+        ["Widget", "món sắp hết hạn, ngay trên Màn hình chính và Màn hình khóa"],
+        ["Tìm kiếm Spotlight", "mở sản phẩm thẳng từ ô tìm kiếm của iOS"],
+        ["Danh mục, thương hiệu &amp; số sê-ri", "sắp xếp theo cách bạn mua sắm"],
+        ["Chế độ tối &amp; VoiceOver", "viết riêng cho iOS, ai cũng dùng được"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Cách dùng",
+      "h2": "Ba bước. Sau đó <span class=\"mark\">không cần bận tâm nữa</span>.",
+      "steps": [
+        {"badge": "Thêm", "h3": "Chụp hóa đơn, nhập ngày mua", "p": "Nhập tên sản phẩm, nơi mua, ngày mua và thời hạn bảo hành, rồi thêm ảnh hóa đơn. Các thời hạn phổ biến chỉ cần một chạm. Ứng dụng không tự đọc hóa đơn — nên bạn biết rõ mình đã lưu những gì.", "alt": "Màn hình Thêm sản phẩm bảo hành với ảnh sản phẩm, tên sản phẩm, thương hiệu, nơi mua, ngày mua và giá"},
+        {"badge": "Được nhắc", "h3": "wrnty canh ngày giúp bạn", "p": "Trước khi bảo hành hết hạn, một thông báo sẽ hiện lên. Không phải tự đặt lịch, cũng không còn cảnh “ơ, mới mua năm ngoái mà?”.", "alt": "Thông báo trên Màn hình khóa: một bảo hành sắp hết hạn"},
+        {"badge": "Đi bảo hành", "h3": "Đủ giấy tờ trong một chạm", "p": "Một chạm là thấy hóa đơn, số sê-ri và các mốc ngày — hoặc xuất PDF gửi cửa hàng hay công ty bảo hiểm.", "alt": "Màn hình Xuất ra PDF xem trước thông tin sản phẩm, ảnh sản phẩm và ảnh hóa đơn"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Liếc là thấy",
+      "h2": "Biết món nào sắp hết hạn <span class=\"underline-doodle\">mà không cần mở app</span>",
+      "lede": "Bạn không cần lúc nào cũng nghĩ đến bảo hành. Chỉ khi nào đáng nghĩ thôi.",
+      "items": [
+        ["Widget Màn hình chính và Màn hình khóa", "Món nào sắp hết hạn tiếp theo và còn bao nhiêu ngày."],
+        ["Tổng giá trị, nhìn là biết", "Bao nhiêu giá trị đồ đạc của bạn đang còn bảo hành, từng món một."],
+        ["Sắp xếp theo ý bạn", "Theo ngày hết hạn, giá, ngày mua hoặc tên — món sắp đến hạn luôn nằm trên cùng."]
+      ],
+      "alt_widget": "Widget trên Màn hình chính với các bảo hành sắp hết hạn và thời gian còn lại",
+      "alt_list": "Danh sách bảo hành với tổng giá trị và trạng thái của từng sản phẩm"
+    },
+    "privacy": {
+      "eyebrow": "Quyền riêng tư",
+      "h2": "Riêng tư ngay từ đầu, <span class=\"underline-doodle\">không phải tùy chọn</span>",
+      "lede": "Hóa đơn cho biết bạn sở hữu gì và đã trả bao nhiêu. wrnty giữ chúng đúng với tính chất đó.",
+      "items": [
+        ["Không tài khoản, không đăng ký", "Không có gì phải tạo, phải nhớ, hay có thể bị hack."],
+        ["Nằm yên trên máy bạn", "Lưu ngay trên máy, chỉ đồng bộ qua iCloud cá nhân của bạn."],
+        ["Không quảng cáo, không theo dõi, không bán dữ liệu", "Số liệu phân tích (nếu có) đều ẩn danh và tắt được chỉ bằng một chạm. Làm tại EU, tuân thủ GDPR."]
+      ],
+      "note": "Phát triển tại Đan Mạch bởi <strong>12F ApS</strong> (CVR 45362957), có <a href=\"/about.html\" hreflang=\"en\">người chịu trách nhiệm rõ ràng (trang tiếng Anh)</a> cho từng chữ trên trang này. Chúng tôi không chạy quảng cáo, không bán dữ liệu và không đăng những đánh giá mình chưa từng nhận được.",
+      "alt": "Màn hình quyền riêng tư: không tài khoản, không đăng ký, dữ liệu ở trên máy, đồng bộ iCloud riêng tư, không quảng cáo và không theo dõi"
+    },
+    "compare": {
+      "eyebrow": "Khác biệt",
+      "h2": "Ngăn kéo hóa đơn hay wrnty",
+      "lede": "Giữ hóa đơn chỉ có ích khi bạn tìm ra nó — và biết ngày hết hạn trước khi ngày đó trôi qua.",
+      "caption": "So sánh tự giữ giấy tờ bảo hành với dùng wrnty",
+      "col_manual": "Tự giữ",
+      "col_us": "Với wrnty",
+      "rows": [
+        ["Tìm hóa đơn sau 20 tháng", "Ngăn kéo, túi hồ sơ, hộp thư", "Một chạm vào sản phẩm"],
+        ["Biết khi nào hết bảo hành", "Không biết — cho đến khi đã hết", "Lời nhắc trước khi hết hạn"],
+        ["Hóa đơn còn đọc được", "Giấy in nhiệt phai mực", "Ảnh chụp từ ngày mua"],
+        ["Giấy tờ khi đi bảo hành", "Mong là vẫn còn đủ", "File PDF trong vài giây"],
+        ["Cái giá phải trả", "Thỉnh thoảng lỡ một lần bảo hành", "Một lần mua duy nhất"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Giá",
+      "h2": "Dùng miễn phí. Cần thêm thì nâng cấp một lần.",
+      "lede": "Không cần thẻ để bắt đầu, không đếm ngược dùng thử. Chỉ nâng cấp khi hai sản phẩm không còn đủ.",
+      "free": {
+        "name": "Miễn phí",
+        "price": "Miễn phí",
+        "note": "Đủ cho hai món quan trọng nhất với bạn.",
+        "items": ["Tối đa 2 sản phẩm", "Ảnh hóa đơn &amp; chứng từ mua hàng", "Thông tin sản phẩm, số sê-ri &amp; danh mục", "Nhắc hết hạn cho mọi sản phẩm", "Sắp xếp theo thương hiệu, danh mục &amp; ngày"],
+        "cta": "Bắt đầu miễn phí"
+      },
+      "premium": {
+        "flag": "Một lần",
+        "name": "Premium",
+        "price": "Trả một lần",
+        "note": "Mua một lần, dùng mãi. Không bao giờ là thuê bao.",
+        "items": ["Không giới hạn sản phẩm", "Tự chọn thời điểm nhắc cho từng món", "Xuất PDF khi đi bảo hành", "Đồng bộ iCloud, chia sẻ &amp; in"],
+        "cta": "Tải wrnty"
+      },
+      "footnote": "Premium là giao dịch mua một lần trong ứng dụng — App Store hiển thị giá hiện tại bằng đơn vị tiền tệ của bạn. Không bao giờ là thuê bao."
+    },
+    "faq": {
+      "eyebrow": "Hỏi đáp",
+      "h2": "Những câu hỏi hay gặp",
+      "items": [
+        {"q": "wrnty có miễn phí không?", "a": "Bạn dùng miễn phí được với tối đa hai sản phẩm, kèm ảnh hóa đơn, thông tin sản phẩm, danh mục và lời nhắc hết hạn. Premium là giao dịch mua một lần, không thuê bao: không giới hạn sản phẩm, tự chọn thời điểm nhắc, đồng bộ iCloud, xuất PDF, chia sẻ và in."},
+        {"q": "Premium có thật sự chỉ trả một lần?", "a": "Đúng vậy. Bạn trả một lần và Premium là của bạn. Không phí hàng tháng, không gia hạn, không bản dùng thử lặng lẽ chuyển thành thuê bao. Giá hiện tại hiển thị trên App Store."},
+        {"q": "Có cần tạo tài khoản không?", "a": "Không. Không đăng ký, không đăng nhập. Sản phẩm của bạn nằm trên máy và chỉ đồng bộ qua iCloud của chính bạn, nếu bạn bật tính năng này."},
+        {"q": "wrnty có tự đọc hóa đơn không?", "a": "Không. Bạn tự nhập tên sản phẩm, nơi mua, ngày mua và thời hạn bảo hành, rồi đính kèm ảnh hoặc file PDF của hóa đơn. Mỗi sản phẩm mất chưa tới một phút, và bạn biết chính xác những gì được lưu."},
+        {"q": "Có nên giữ lại phiếu bảo hành và hóa đơn giấy không?", "a": "Nên. Ảnh chụp giữ cho ngày mua và thông tin luôn rõ ràng, lúc nào cũng có trong máy, nhưng cửa hàng hoặc trung tâm bảo hành có thể yêu cầu xem bản gốc. Hãy cất bản gốc vào một túi hồ sơ; wrnty giúp bạn biết khi nào cần đến nó."},
+        {"q": "wrnty chạy trên thiết bị nào?", "a": "Trên iPhone với iOS 17 trở lên. Nhờ iCloud của chính bạn, danh sách sản phẩm luôn giống nhau trên các thiết bị, chẳng hạn khi bạn chuyển sang iPhone mới. Không có bản Android hay bản web. Cách chúng tôi xử lý dữ liệu có trong <a href=\"/privacy-policy.html\" hreflang=\"en\">chính sách quyền riêng tư (tiếng Anh)</a>.", "schema": "Trên iPhone với iOS 17 trở lên. Nhờ iCloud của chính bạn, danh sách sản phẩm luôn giống nhau trên các thiết bị, chẳng hạn khi bạn chuyển sang iPhone mới. Không có bản Android hay bản web."}
+      ]
+    },
+    "closing": {
+      "h2": "Lần lỡ hạn bảo hành tiếp theo<br>có thể khá tốn kém.",
+      "p": "Hoặc đó sẽ là lần đi bảo hành không phải lục tìm — vì đã có thứ lặng lẽ đếm ngày giúp bạn. Thêm thử một sản phẩm và tự mình kiểm chứng."
+    }
+  }
+}

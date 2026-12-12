@@ -85,6 +85,33 @@ Consumer rights by country (https://wrnty.12f.dk/rights/):
 The app itself is localised into 46 languages. Besides English, this site has a landing page written for each of these markets (same app facts, local wording and App Store link):
 
 - [Deutsch](https://wrnty.12f.dk/de/) — `de`, blog: https://wrnty.12f.dk/de/blog/
+- [Français](https://wrnty.12f.dk/fr/) — `fr`
+- [Español (España)](https://wrnty.12f.dk/es/) — `es`
+- [Español (México)](https://wrnty.12f.dk/es-mx/) — `es-MX`
+- [Português (Brasil)](https://wrnty.12f.dk/pt-br/) — `pt-BR`
+- [Português (Portugal)](https://wrnty.12f.dk/pt-pt/) — `pt-PT`
+- [Italiano](https://wrnty.12f.dk/it/) — `it`
+- [Nederlands](https://wrnty.12f.dk/nl/) — `nl`
+- [Dansk](https://wrnty.12f.dk/da/) — `da`
+- [Svenska](https://wrnty.12f.dk/sv/) — `sv`
+- [Norsk bokmål](https://wrnty.12f.dk/nb/) — `nb`
+- [Suomi](https://wrnty.12f.dk/fi/) — `fi`
+- [Polski](https://wrnty.12f.dk/pl/) — `pl`
+- [Čeština](https://wrnty.12f.dk/cs/) — `cs`
+- [Română](https://wrnty.12f.dk/ro/) — `ro`
+- [Català](https://wrnty.12f.dk/ca/) — `ca`
+- [Українська](https://wrnty.12f.dk/uk/) — `uk`
+- [Русский](https://wrnty.12f.dk/ru/) — `ru`
+- [العربية](https://wrnty.12f.dk/ar/) — `ar`
+- [עברית](https://wrnty.12f.dk/he/) — `he`
+- [हिन्दी](https://wrnty.12f.dk/hi/) — `hi`
+- [తెలుగు](https://wrnty.12f.dk/te/) — `te`
+- [ಕನ್ನಡ](https://wrnty.12f.dk/kn/) — `kn`
+- [Tiếng Việt](https://wrnty.12f.dk/vi/) — `vi`
+- [Bahasa Indonesia](https://wrnty.12f.dk/id/) — `id`
+- [Bahasa Melayu](https://wrnty.12f.dk/ms/) — `ms`
+- [日本語](https://wrnty.12f.dk/ja/) — `ja`
+- [한국어](https://wrnty.12f.dk/ko/) — `ko`
 
 ## Deutsch
 
