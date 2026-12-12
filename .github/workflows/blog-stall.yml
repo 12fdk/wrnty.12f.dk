@@ -1,0 +1,82 @@
+# Blog stall alert (#25).
+#
+# The weekly post is written by a Hermes cron job on the spark (Mondays 09:00
+# Europe/Copenhagen). When that job stops, for any reason, including a deliberate
+# pause, nothing in this repo notices: a missing post looks the same as a quiet
+# week. This job checks every Tuesday morning, after Monday's run, and opens an
+# issue (or comments on the open one) when no new English post has landed in
+# posts/ for STALL_DAYS days. It needs only the default GITHUB_TOKEN.
+name: Blog stall alert
+
+on:
+  schedule:
+    - cron: "0 7 * * 2"   # Tuesdays 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  STALL_DAYS: 10
+  ISSUE_TITLE: "Blog stall: no new post in posts/"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the newest post is found in git history
+
+      - name: Find the newest post
+        id: newest
+        run: |
+          # The newest commit that ADDED a file directly under posts/ (English posts;
+          # posts/de/ is written by hand, not by the weekly job).
+          line=$(git log --diff-filter=A --format='%ct %h %an' -1 -- 'posts/*.md' ':!posts/*/*')
+          ts=${line%% *}
+          if [ -z "$ts" ]; then echo "No post found in posts/"; exit 1; fi
+          age=$(( ( $(date +%s) - ts ) / 86400 ))
+          file=$(git log --diff-filter=A --format= --name-only -1 -- 'posts/*.md' ':!posts/*/*' | head -1)
+          echo "age=$age" >> "$GITHUB_OUTPUT"
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+          echo "when=$(date -u -d @"$ts" +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+          echo "by=$(echo "$line" | cut -d' ' -f3-)" >> "$GITHUB_OUTPUT"
+          echo "Newest post: $file, added $(date -u -d @"$ts" +%Y-%m-%d) ($age days ago)"
+
+      - name: Open or update the stall issue
+        if: fromJSON(steps.newest.outputs.age) >= fromJSON(env.STALL_DAYS)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AGE: ${{ steps.newest.outputs.age }}
+          FILE: ${{ steps.newest.outputs.file }}
+          WHEN: ${{ steps.newest.outputs.when }}
+          BY: ${{ steps.newest.outputs.by }}
+        run: |
+          body=$(cat <<EOF
+          No new post has landed in \`posts/\` for **$AGE days** (limit: $STALL_DAYS).
+          The newest is \`$FILE\`, added on $WHEN by $BY.
+
+          The weekly post comes from the Hermes cron job \`wrnty Blog Post\` (Mondays
+          09:00 Europe/Copenhagen, job file \`modes/hermes/cron/jobs/wrnty-blog-post.md\`
+          in rhjensen79/spark). Check, in this order:
+
+          1. Is the job enabled? \`enabled:\` in the job file, and
+             \`spark-hermes cron -p blogger list\` on the spark.
+          2. Did Monday's run fail or stop with \`NO TOPIC:\` / \`NOT PUBLISHED:\`?
+             Its report is in the blogger profile's cron output.
+          3. Does \`python3 tools/build.py --check\` pass on main?
+
+          While this issue stays open, each Tuesday adds a comment here instead of a
+          new issue. If the job is paused on purpose, leave the issue open with the
+          reason, or disable this workflow (Actions > Blog stall alert > Disable).
+          EOF
+          )
+          num=$(gh issue list --state open --search "in:title \"$ISSUE_TITLE\"" \
+                  --json number,title --jq ".[] | select(.title == \"$ISSUE_TITLE\") | .number" | head -1)
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body "$body"
+          else
+            gh issue create --title "$ISSUE_TITLE" --body "$body"
+          fi

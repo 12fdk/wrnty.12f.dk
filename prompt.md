@@ -248,23 +248,25 @@ number, so:
   Pick from the vetted list below — these have been checked and resolve. Choose the
   two to four that genuinely underpin the claims the post makes; do not attach all of
   them to every post, and do not cite a source the post does not actually rely on.
+  Copy the title as written here: it uses a colon, not a dash, because the job's
+  `blog_lint.py` rejects an em dash anywhere in the post, front matter included.
 
   | Source | URL |
   | --- | --- |
-  | FTC — Warranties (consumer guidance) | `https://consumer.ftc.gov/articles/warranties` |
-  | FTC — Extended Warranties and Service Contracts | `https://consumer.ftc.gov/articles/extended-warranties-and-service-contracts` |
-  | FTC — Auto Warranties and Auto Service Contracts | `https://consumer.ftc.gov/articles/auto-warranties-and-auto-service-contracts` |
-  | FTC — Warranty restrictions ruled illegal (tie-in, "void if removed") | `https://consumer.ftc.gov/consumer-alerts/2022/07/ftc-says-companies-warranty-restrictions-were-illegal` |
-  | FTC — Businessperson's Guide to Federal Warranty Law (Magnuson–Moss) | `https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law` |
-  | European Commission — Guarantees and returns (Your Europe) | `https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/index_en.htm` |
+  | FTC: Warranties (consumer guidance) | `https://consumer.ftc.gov/articles/warranties` |
+  | FTC: Extended Warranties and Service Contracts | `https://consumer.ftc.gov/articles/extended-warranties-and-service-contracts` |
+  | FTC: Auto Warranties and Auto Service Contracts | `https://consumer.ftc.gov/articles/auto-warranties-and-auto-service-contracts` |
+  | FTC: Warranty restrictions ruled illegal (tie-in, "void if removed") | `https://consumer.ftc.gov/consumer-alerts/2022/07/ftc-says-companies-warranty-restrictions-were-illegal` |
+  | FTC: Businessperson's Guide to Federal Warranty Law (Magnuson–Moss) | `https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law` |
+  | European Commission: Guarantees and returns (Your Europe) | `https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/index_en.htm` |
   | Directive (EU) 2019/771 on the sale of goods | `https://eur-lex.europa.eu/eli/dir/2019/771/oj` |
   | Consumer Rights Act 2015 (UK legislation) | `https://www.legislation.gov.uk/ukpga/2015/15/contents` |
-  | GOV.UK — Accepting returns and giving refunds | `https://www.gov.uk/accepting-returns-and-giving-refunds` |
-  | Apple — Warranty and legal terms | `https://www.apple.com/legal/warranty/` |
-  | Apple — AppleCare+ terms of service | `https://www.apple.com/legal/sales-support/applecare/applecareplus/` |
-  | Apple — Product support and coverage plans | `https://www.apple.com/support/products/` |
-  | Insurance Information Institute — How to create a home inventory | `https://www.iii.org/article/how-to-create-a-home-inventory` |
-  | IRS — What kind of records should I keep | `https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep` |
+  | GOV.UK: Accepting returns and giving refunds | `https://www.gov.uk/accepting-returns-and-giving-refunds` |
+  | Apple: Warranty and legal terms | `https://www.apple.com/legal/warranty/` |
+  | Apple: AppleCare+ terms of service | `https://www.apple.com/legal/sales-support/applecare/applecareplus/` |
+  | Apple: Product support and coverage plans | `https://www.apple.com/support/products/` |
+  | Insurance Information Institute: How to create a home inventory | `https://www.iii.org/article/how-to-create-a-home-inventory` |
+  | IRS: What kind of records should I keep | `https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep` |
 
   To use a source that is **not** on this list, you must first confirm it yourself:
   ```
@@ -678,5 +680,7 @@ Report concisely:
   over days, so `0 impressions … no position yet` is normal for a fresh post —
   never fail a publish on it; the publish proof is the deploy + the HTTP 200.
 
-If — and only if — there is genuinely nothing new worth publishing, reply with
-exactly `[SILENT]`. Otherwise always ship a post.
+If, and only if, the digest and the topic bank leave no real topic, do not publish
+and do not reply `[SILENT]`: start the report with `NO TOPIC:` and name what you
+checked, so the owner hears about it. A run that publishes nothing must say so,
+because a silent week looks exactly like a healthy one (#25).
