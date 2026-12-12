@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["siječnja", "veljače", "ožujka", "travnja", "svibnja", "lipnja", "srpnja", "kolovoza", "rujna", "listopada", "studenoga", "prosinca"],
+    "pattern": "{d}. {month} {y}."
+  },
+  "strings": {
+    "skip": "Preskoči na sadržaj",
+    "menu": "Izbornik",
+    "nav_features": "Značajke",
+    "nav_how": "Kako radi",
+    "nav_pricing": "Cijene",
+    "nav_blog": "Blog",
+    "nav_faq": "Pitanja",
+    "nav_get_app": "Preuzmi aplikaciju",
+    "nav_cta": "Preuzmi wrnty",
+    "crumb_home": "Početna",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min čitanja",
+    "read_it": "Pročitaj →",
+    "by": "Autor:",
+    "edited_by": "Urednik:",
+    "all_posts": "← Svi članci",
+    "cta_title": "Ne plaćajte popravak koji bi pokrilo jamstvo",
+    "cta_text": "wrnty drži sva jamstva i račune na jednom mjestu i podsjeti vas prije nego što neko od njih istekne. Plaćate jednom, bez pretplate.",
+    "badge_aria": "Preuzmite wrnty s App Storea",
+    "badge_alt": "Preuzmite s App Storea",
+    "keep_reading": "Čitajte dalje",
+    "common_questions": "Česta pitanja",
+    "sources": "Izvori",
+    "footer_about": "Sva jamstva, računi i datumi isteka na jednom mjestu – da kad se nešto pokvari, reklamirate umjesto da plaćate dvaput. Jednokratna kupnja, bez registracije. Izrađuje 12F ApS iz Danske.",
+    "footer_product": "Aplikacija",
+    "footer_more": "Više",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "RSS kanal",
+    "footer_about_link": "O nama (na engleskom)",
+    "footer_warranty": "Jamstva proizvođača (na engleskom)",
+    "footer_rights": "Vaša prava (na engleskom)",
+    "footer_tools": "Besplatni alati (na engleskom)",
+    "footer_contact": "Kontakt (na engleskom)",
+    "footer_privacy": "Pravila privatnosti (na engleskom)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danska · u skladu s GDPR-om",
+    "footer_req": "Potreban je iOS 17 ili noviji · iPhone",
+    "lang_switch": "Jezik",
+    "blog_name": "wrnty blog",
+    "blog_desc": "Praktični savjeti o jamstvima, računima i pametnoj kupnji.",
+    "feed_desc": "Praktični savjeti o jamstvima, računima i pametnoj kupnji – od autora aplikacije wrnty.",
+    "redirect_title": "Ovaj je članak premješten",
+    "tag_warranty-tips": "Savjeti o jamstvu",
+    "tag_organizing": "Red u papirima",
+    "tag_buying-guides": "Vodiči za kupnju"
+  },
+  "landing": {
+    "meta_title": "Aplikacija za jamstva i račune na iPhoneu | wrnty",
+    "description": "Čuvajte jamstva i račune na iPhoneu, primite podsjetnik prije isteka jamstva i izvezite PDF za reklamaciju. Jednokratna kupnja, bez registracije.",
+    "keywords": "aplikacija za jamstva, računi, jamstveni list, garancija, podsjetnik za jamstvo, dokaz o kupnji, reklamacija, iPhone",
+    "og_title": "wrnty – kad se pokvari, račun je već tu.",
+    "og_description": "Jamstva, računi i datumi isteka na jednom mjestu na iPhoneu, podsjetnik prije isteka jamstva i PDF za reklamaciju. Jednokratna kupnja, bez pretplate.",
+    "og_image_alt": "wrnty – aplikacija za jamstva i račune na iPhoneu",
+    "schema": {
+      "app_name": "Wrnty: Jamstva i Računi",
+      "description": "Jamstva i računi na iPhoneu, podsjetnik prije isteka jamstva i izvoz u PDF za reklamaciju. Jednokratna kupnja, bez pretplate. Podaci ostaju na vašem uređaju.",
+      "feature_list": "Praćenje jamstava, pohrana računa i dokumenata, podsjetnici o isteku, widgeti na početnom i zaključanom zaslonu, izvoz u PDF za reklamaciju, iCloud sinkronizacija, Spotlight pretraživanje, podaci pohranjeni na uređaju",
+      "requirements": "iOS 17 ili noviji, iPhone",
+      "currency": "EUR",
+      "offer_description": "Besplatno do 2 stavke, s podsjetnicima o isteku. Premium je jednokratna kupnja: neograničeno stavki, odabir vremena svakog podsjetnika, iCloud sinkronizacija, izvoz u PDF, dijeljenje i ispis.",
+      "webpage_name": "wrnty – aplikacija za jamstva na iPhoneu"
+    },
+    "nav_label": "Glavni izbornik",
+    "hero": {
+      "h1": "Kad se pokvari,<br><span class=\"mark\">račun je već tu.</span>",
+      "sub": "wrnty je aplikacija za jamstva na iPhoneu: račun, datum kupnje i trajanje jamstva na jednom mjestu, podsjetnik prije nego što jamstvo istekne – i sve pri ruci kad proizvod nosite u trgovinu na reklamaciju.",
+      "secondary": {"href": "#racun", "text": "Zašto je to važno ↓"},
+      "trust": ["Jednokratna kupnja, bez pretplate", "Bez korisničkog računa", "Podaci ostaju na vašem uređaju"],
+      "shots_label": "Snimke zaslona aplikacije wrnty",
+      "alt_detail": "Pojedinosti za iPhone 15 Pro: trgovina, cijena, datum kupnje, jamstvo od 24 mjeseca i preostalo vrijeme",
+      "alt_list": "Popis jamstava u aplikaciji wrnty s ukupnom vrijednošću stvari pod jamstvom i četiri aktivne stavke",
+      "alt_reminder": "Obavijest na zaključanom zaslonu: jamstvo za iPhone 15 Pro uskoro istječe, još ima vremena za reklamaciju"
+    },
+    "strip": {
+      "label": "Ukratko",
+      "items": [
+        ["Jednokratno", "platite jednom, bez pretplate"],
+        ["Bez prijave", "bez korisničkog računa i registracije"],
+        ["Bez oglasa", "i bez praćenja ili prodaje podataka"],
+        ["Na hrvatskom", "i na još 45 jezika"]
+      ]
+    },
+    "know": {
+      "id": "racun",
+      "eyebrow": "Zašto je to važno",
+      "h2": "Popravak koji plaćate, <span class=\"mark\">iako jamstvo još traje</span>",
+      "lede": "Reklamacija rijetko padne zbog samog jamstva. Padne zbog datuma kojeg se nitko ne sjeća i računa koji nitko ne može pronaći.",
+      "cards": [
+        {"label": "Račun", "h3": "Račun izblijedi", "p": "Računi s blagajne najčešće se ispisuju na termopapiru koji s vremenom, na toplini i svjetlu blijedi. Fotografija na dan kupnje sačuva datum i iznos čitljivima. Original ipak sačuvajte – neka jamstva ga traže."},
+        {"label": "Jamstveni list", "h3": "Jamstveni list ostane u kutiji", "p": "Uz mnoge uređaje dobijete jamstveni list, često s mjestom za pečat trgovine i datum prodaje. Završi u kutiji ili u ladici s uputama – a treba vam baš onda kad se nitko ne sjeća gdje je."},
+        {"label": "Kupnja na internetu", "h3": "Račun negdje u e-pošti", "p": "Kod kupnje u web-trgovini dokaz o kupnji obično je račun ili potvrda narudžbe u e-pošti. Nakon dvije godine teško ga je pronaći u sandučiću punom newslettera. Spremite PDF odmah uz proizvod."}
+      ],
+      "nudge": "Što kaže pravo EU-a, ukratko i s izvorima: <a href=\"/rights/eu/\" hreflang=\"en\">Prava potrošača u EU-u (na engleskom) →</a>"
+    },
+    "features": {
+      "eyebrow": "Značajke",
+      "h2": "Sve što jamstvu treba, <span class=\"underline-doodle\">i ništa više</span>",
+      "lede": "Registrator s računima radi dok o njemu brinete i na vrijeme ga otvorite. Taj drugi dio wrnty radi umjesto vas.",
+      "cards": [
+        {"h3": "Podsjetnik prije isteka", "p": "Unesite trajanje jamstva i wrnty će vas upozoriti na vrijeme, da reklamaciju podnesete dok jamstvo još traje. Widgeti na početnom i zaključanom zaslonu pokazuju što prvo istječe."},
+        {"h3": "Račun jednim dodirom", "p": "Fotografirajte račun, jamstveni list i natpisnu pločicu. Mogu poslužiti i PDF datoteke, primjerice račun iz web-trgovine."},
+        {"h3": "Platite jednom. I gotovo.", "p": "Bez mjesečnih naknada, bez obnova, bez probnog razdoblja koje se potiho pretvori u pretplatu. Premium kupite jednom i ostaje vaš."},
+        {"h3": "Vaši podaci ostaju kod vas", "p": "Bez korisničkog računa i registracije. Vaše stavke su na vašem uređaju i sinkroniziraju se samo preko vašeg vlastitog iClouda – nikamo drugamo."}
+      ],
+      "more_sep": " – ",
+      "more": [
+        ["Podsjetnici o isteku", "u Premiumu birate kada stižu"],
+        ["Računi i dokumenti", "fotografija ili PDF odmah uz proizvod"],
+        ["Izvoz u PDF", "pregledan popis za trgovinu ili osiguravatelja"],
+        ["iCloud sinkronizacija", "vaš popis u vašem iCloudu, i na sljedećem iPhoneu"],
+        ["Widgeti", "što prvo istječe, na početnom i zaključanom zaslonu"],
+        ["Spotlight pretraživanje", "otvorite proizvod izravno iz pretraživanja u iOS-u"],
+        ["Kategorije, marke i serijski brojevi", "složeno onako kako kupujete"],
+        ["Tamni način i VoiceOver", "izvorna iOS aplikacija, izrađena s naglaskom na pristupačnost"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Kako radi",
+      "h2": "Tri koraka. Zatim možete <span class=\"mark\">zaboraviti na sve</span>.",
+      "steps": [
+        {"badge": "Dodajte", "h3": "Fotografirajte račun, upišite datum", "p": "Upišite proizvod, trgovinu, datum kupnje i trajanje jamstva te dodajte fotografiju računa. Uobičajena trajanja jamstva birate jednim dodirom. Aplikacija ne čita račun umjesto vas – zato točno znate što je u njoj.", "alt": "Obrazac „Dodaj jamstveni proizvod” s fotografijom proizvoda, nazivom, markom, trgovinom, datumom kupnje i cijenom"},
+        {"badge": "Podsjetnik", "h3": "wrnty pazi na datum", "p": "Prije nego što jamstvo istekne, stiže obavijest. Bez podsjetnika u kalendaru koje morate sami postaviti i bez „pa kupili smo to tek prošle godine”.", "alt": "Obavijest na zaključanom zaslonu: jamstvo uskoro istječe"},
+        {"badge": "Reklamacija", "h3": "Sve spremno za reklamaciju", "p": "Jedan dodir pokazuje račun, serijski broj i datume – ili izvezite PDF za trgovinu ili osiguravatelja.", "alt": "Zaslon „Izvezi u PDF” s pregledom pojedinosti stavke, fotografija proizvoda i fotografija računa"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Na prvi pogled",
+      "h2": "Što istječe, vidite <span class=\"underline-doodle\">bez otvaranja aplikacije</span>",
+      "lede": "O jamstvima ne morate razmišljati. Samo onda kad se isplati.",
+      "items": [
+        ["Widgeti na početnom i zaključanom zaslonu", "Što prvo istječe i koliko je dana ostalo."],
+        ["Ukupna vrijednost na prvi pogled", "Koliko vrijede vaše stvari koje su trenutno pod jamstvom – proizvod po proizvod."],
+        ["Redoslijed po vašem", "Po datumu isteka, cijeni, datumu kupnje ili nazivu – ono što uskoro istječe, na vrhu je."]
+      ],
+      "alt_widget": "Widget na početnom zaslonu s jamstvima koja prva istječu i preostalim vremenom",
+      "alt_list": "Popis jamstava s ukupnom vrijednošću i statusom svake stavke"
+    },
+    "privacy": {
+      "eyebrow": "Privatnost",
+      "h2": "Privatnost od početka, <span class=\"underline-doodle\">a ne tek u postavkama</span>",
+      "lede": "Računi otkrivaju što imate i koliko je to stajalo. wrnty s njima postupa s dužnom pažnjom.",
+      "items": [
+        ["Bez korisničkog računa i registracije", "Ništa za otvaranje, ništa za pamćenje, ništa za hakiranje."],
+        ["Ostaje na uređaju", "Pohranjeno lokalno, sinkronizirano samo preko vašeg privatnog iClouda."],
+        ["Bez oglasa, praćenja i prodaje podataka", "Eventualna statistika je anonimna i isključujete je jednim dodirom. Izrađeno u EU-u, u skladu s GDPR-om."]
+      ],
+      "note": "Izrađuje <strong>12F ApS</strong> (CVR 45362957) iz Danske, a iza svake riječi na ovoj stranici stoji <a href=\"/about.html\" hreflang=\"en\">stvarna osoba (stranica na engleskom)</a>. Ne prikazujemo oglase, ne prodajemo podatke i ne objavljujemo recenzije koje nismo dobili.",
+      "alt": "Zaslon privatnosti: bez korisničkog računa i registracije, podaci ostaju na uređaju, privatna iCloud sinkronizacija, bez oglasa i praćenja"
+    },
+    "compare": {
+      "eyebrow": "Razlika",
+      "h2": "Ladica s računima ili wrnty",
+      "lede": "Sačuvani računi pomažu samo ako ih možete pronaći – i ako datum znate prije nego što prođe.",
+      "caption": "Ručno čuvanje jamstava u usporedbi s wrnty",
+      "col_manual": "Ručno",
+      "col_us": "S wrnty",
+      "rows": [
+        ["Pronaći račun nakon 20 mjeseci", "Ladica, registrator, sandučić e-pošte", "Jedan dodir na proizvod"],
+        ["Znati kad jamstvo istječe", "Saznate kad je već kasno", "Podsjetnik prije isteka"],
+        ["Čitljiv račun", "Termopapir koji blijedi", "Fotografija s dana kupnje"],
+        ["Dokumenti za reklamaciju", "Nada da je sve sačuvano", "PDF za nekoliko sekundi"],
+        ["Koliko košta", "Pokoji popravak koji je mogao biti besplatan", "Jedna jednokratna kupnja"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Cijene",
+      "h2": "Počnite besplatno. Kad zatrebate više, nadogradite jednom.",
+      "lede": "Za početak ne treba kartica i nema odbrojavanja dana. Na Premium prijeđite tek kad vam dvije stavke više ne budu dovoljne.",
+      "free": {
+        "name": "Besplatna verzija",
+        "price": "Besplatno",
+        "note": "Dovoljno za dvije stvari do kojih vam je najviše stalo.",
+        "items": ["Do 2 stavke", "Fotografije računa i dokaza o kupnji", "Pojedinosti o proizvodu, serijski brojevi i kategorije", "Podsjetnik o isteku za svaku stavku", "Razvrstavanje po marki, kategoriji i datumu"],
+        "cta": "Počnite besplatno"
+      },
+      "premium": {
+        "flag": "Jednokratno",
+        "name": "Premium",
+        "price": "Platite jednom",
+        "note": "Kupite jednom i vaše je zauvijek. Nikad pretplata.",
+        "items": ["Neograničeno stavki", "Odaberite kada stiže svaki podsjetnik", "Izvoz u PDF za reklamaciju", "iCloud sinkronizacija, dijeljenje i ispis"],
+        "cta": "Preuzmite wrnty"
+      },
+      "footnote": "Premium je jednokratna kupnja unutar aplikacije – aktualnu cijenu prikazuje App Store. Nikad pretplata."
+    },
+    "faq": {
+      "eyebrow": "Pitanja",
+      "h2": "Iskrena pitanja",
+      "items": [
+        {"q": "Mogu li wrnty koristiti besplatno?", "a": "Da. Dvije stavke možete voditi besplatno – s fotografijama računa, pojedinostima o proizvodu, kategorijama i podsjetnikom o isteku. Premium je jednokratna kupnja bez pretplate: neograničeno stavki, odabir vremena svakog podsjetnika, iCloud sinkronizacija, izvoz u PDF, dijeljenje i ispis."},
+        {"q": "Je li Premium zaista jednokratna kupnja?", "a": "Da. Platite jednom i Premium je vaš. Bez mjesečnih naknada, bez obnova i bez probnog razdoblja koje se potiho pretvori u pretplatu. Aktualnu cijenu prikazuje App Store."},
+        {"q": "Trebam li korisnički račun?", "a": "Ne. Nema registracije ni prijave. Vaše stavke ostaju na uređaju i sinkroniziraju se samo preko vašeg vlastitog iClouda – ako uključite sinkronizaciju."},
+        {"q": "Čita li wrnty račune automatski?", "a": "Ne. Proizvod, trgovinu, datum kupnje i trajanje jamstva upisujete sami i prilažete fotografiju ili PDF računa. Za jednu stavku treba manje od minute, a vi točno znate što je spremljeno."},
+        {"q": "Isplati li se ipak sačuvati papirnati račun?", "a": "Da. Uz fotografiju su datum i pojedinosti čitljivi i uvijek pri ruci, ali jamstveni uvjeti nekih proizvođača traže originalni dokaz o kupnji. Original držite u registratoru – a wrnty će vas na vrijeme podsjetiti da jamstvo istječe."},
+        {"q": "Na kojim uređajima radi wrnty?", "a": "Na iPhoneu s iOS-om 17 ili novijim. Zahvaljujući vašem iCloudu stavke idu s vama, primjerice na novi iPhone. Verzije za Android ni web-verzije nema. Kako obrađujemo podatke, opisuju <a href=\"/privacy-policy.html\" hreflang=\"en\">pravila privatnosti (na engleskom)</a>.", "schema": "Na iPhoneu s iOS-om 17 ili novijim. Zahvaljujući vašem iCloudu stavke idu s vama, primjerice na novi iPhone. Verzije za Android ni web-verzije nema."}
+      ]
+    },
+    "closing": {
+      "h2": "Sljedeći propušteni rok<br>može skupo stajati.",
+      "p": "Ili će to biti reklamacija bez traženja – jer je aplikacija umjesto vas potiho brojila dane. Dodajte jedan proizvod i isprobajte kako radi."
+    }
+  }
+}

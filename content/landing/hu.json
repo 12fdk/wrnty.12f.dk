@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["január", "február", "március", "április", "május", "június", "július", "augusztus", "szeptember", "október", "november", "december"],
+    "pattern": "{y}. {month} {d}."
+  },
+  "strings": {
+    "skip": "Ugrás a tartalomhoz",
+    "menu": "Menü",
+    "nav_features": "Funkciók",
+    "nav_how": "Hogyan működik?",
+    "nav_pricing": "Árak",
+    "nav_blog": "Blog",
+    "nav_faq": "GYIK",
+    "nav_get_app": "Letöltés",
+    "nav_cta": "wrnty letöltése",
+    "crumb_home": "Kezdőlap",
+    "crumb_blog": "Blog",
+    "min_read": "Olvasási idő: {n} perc",
+    "read_it": "Elolvasom →",
+    "by": "Szerző:",
+    "edited_by": "Szerkesztette:",
+    "all_posts": "← Összes bejegyzés",
+    "cta_title": "Ne fizess olyan javításért, amit a garancia fedezne",
+    "cta_text": "A wrnty egy helyen tartja az összes garanciát és nyugtát, és szól, mielőtt bármelyik lejárna. Egyszeri vásárlás, nincs előfizetés.",
+    "badge_aria": "A wrnty letöltése az App Store-ból",
+    "badge_alt": "Letöltés az App Store-ból",
+    "keep_reading": "Olvasd tovább",
+    "common_questions": "Gyakori kérdések",
+    "sources": "Források",
+    "footer_about": "Minden garancia, nyugta és lejárati dátum egy helyen – hogy ha valami elromlik, reklamálj, és ne fizess kétszer. Egyszeri vásárlás, fiók nélkül. Készítette a dán 12F ApS.",
+    "footer_product": "Alkalmazás",
+    "footer_more": "Továbbiak",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "RSS-hírcsatorna",
+    "footer_about_link": "Rólunk (angolul)",
+    "footer_warranty": "Gyártói garanciák (angolul)",
+    "footer_rights": "A jogaid (angolul)",
+    "footer_tools": "Ingyenes eszközök (angolul)",
+    "footer_contact": "Kapcsolat (angolul)",
+    "footer_privacy": "Adatvédelmi irányelvek (angolul)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Dánia · GDPR-kompatibilis",
+    "footer_req": "iOS 17 vagy újabb szükséges · iPhone",
+    "lang_switch": "Nyelv",
+    "blog_name": "wrnty blog",
+    "blog_desc": "Gyakorlati tanácsok garanciáról, nyugtákról és okos vásárlásról.",
+    "feed_desc": "Gyakorlati tanácsok garanciáról, nyugtákról és okos vásárlásról – a wrnty készítőitől.",
+    "redirect_title": "Ez a bejegyzés új helyre költözött",
+    "tag_warranty-tips": "Garanciatippek",
+    "tag_organizing": "Rend a papírok között",
+    "tag_buying-guides": "Vásárlási tanácsok"
+  },
+  "landing": {
+    "meta_title": "Garancia- és nyugtakezelő app iPhone-ra | wrnty",
+    "description": "Tartsd egy helyen a garanciákat és nyugtákat az iPhone-odon, kapj emlékeztetőt lejárat előtt, és exportálj PDF-et a reklamációhoz. Egyszeri vásárlás, fiók nélkül.",
+    "keywords": "garancia app, nyugta app, blokk, jótállási jegy, garancia emlékeztető, vásárlási bizonylat, reklamáció, iPhone",
+    "og_title": "wrnty – ha elromlik, a nyugta már megvan.",
+    "og_description": "Garanciák, nyugták és lejárati dátumok egy helyen az iPhone-odon, emlékeztető, mielőtt lejárnak, és PDF a reklamációhoz. Egyszeri vásárlás, nincs előfizetés.",
+    "og_image_alt": "wrnty – garancia- és nyugtakezelő app iPhone-ra",
+    "schema": {
+      "app_name": "Wrnty: Garancia és Nyugták",
+      "description": "Garanciák és nyugták az iPhone-odon, emlékeztető a lejárat előtt és PDF-export a reklamációhoz. Egyszeri vásárlás, nincs előfizetés. Az adataid az eszközödön maradnak.",
+      "feature_list": "Garanciák nyomon követése, nyugták és dokumentumok tárolása, lejárati emlékeztetők, widgetek a főképernyőn és a zárolási képernyőn, PDF-export reklamációhoz, iCloud-szinkronizálás, Spotlight-keresés, tárolás az eszközön",
+      "requirements": "iOS 17 vagy újabb, iPhone",
+      "currency": "HUF",
+      "offer_description": "Legfeljebb 2 tételig ingyenes, lejárati emlékeztetővel. A Prémium egyszeri vásárlás: korlátlan tétel, szabadon választható emlékeztető-időpont, iCloud-szinkronizálás, PDF-export, megosztás és nyomtatás.",
+      "webpage_name": "wrnty – garanciakezelő app iPhone-ra"
+    },
+    "nav_label": "Főmenü",
+    "hero": {
+      "h1": "Ha elromlik,<br><span class=\"mark\">a nyugta már megvan.</span>",
+      "sub": "A wrnty garanciakezelő app iPhone-ra: a nyugta, a vásárlás dátuma és a garancia időtartama egy helyen, emlékeztető, mielőtt a garancia lejár – és minden kéznél van, amikor visszaviszed a terméket a boltba.",
+      "secondary": {"href": "#miert", "text": "Miért fontos? ↓"},
+      "trust": ["Egyszeri vásárlás, nincs előfizetés", "Nincs fiók", "Az adataid az eszközödön maradnak"],
+      "shots_label": "Képernyőképek a wrnty appból",
+      "alt_detail": "Egy iPhone 15 Pro adatlapja a bolttal, az árral, a vásárlás dátumával, 24 hónap garanciával és a hátralévő idővel",
+      "alt_list": "A wrnty garancialistája a garanciális termékek összértékével és négy aktív tétellel",
+      "alt_reminder": "Értesítés a zárolási képernyőn: hamarosan lejár az iPhone 15 Pro garanciája, még van idő reklamálni"
+    },
+    "strip": {
+      "label": "Röviden",
+      "items": [
+        ["Egyszeri", "fizetés, soha nem előfizetés"],
+        ["Fiók nélkül", "nincs regisztráció, nincs bejelentkezés"],
+        ["Nulla", "hirdetés, követés és adateladás"],
+        ["Magyarul", "és még 45 nyelven"]
+      ]
+    },
+    "know": {
+      "id": "miert",
+      "eyebrow": "Miért fontos?",
+      "h2": "A javítás, amit kifizetsz, <span class=\"mark\">pedig még garanciális</span>",
+      "lede": "A reklamáció ritkán magán a garancián bukik el. Inkább egy dátumon, amire senki sem emlékszik, és egy blokkon, ami sehol sincs.",
+      "cards": [
+        {"label": "A blokk", "h3": "A blokk kifakul", "p": "A pénztárban kapott blokk többnyire hőpapírra készül, ami a melegtől, a fénytől és az idővel kifakul. Ha a vásárlás napján lefotózod, a dátum és az összeg olvasható marad. Az eredetit azért tedd el: van, ahol azt kérik."},
+        {"label": "A jótállási jegy", "h3": "A jótállási jegy a dobozban marad", "p": "Sok műszaki cikkhez jótállási jegy is jár – papíron, a bolt pecsétjével, vagy egyre gyakrabban e-mailben. Aztán ott marad a dobozban vagy a használati útmutatók között, és épp akkor nem találod, amikor kellene."},
+        {"label": "Webshopos vásárlás", "h3": "A számla elveszik a postafiókban", "p": "Ha online vásárolsz, a számla és a rendelés-visszaigazolás általában e-mailben érkezik, gyakran PDF-ben. Két év múlva nehéz előkeresni a hírlevelek között. Mentsd el rögtön a termék mellé."}
+      ],
+      "nudge": "Mit mond az uniós jog, röviden és forrásokkal: <a href=\"/rights/eu/\" hreflang=\"en\">Garanciális jogaid az EU-ban (angolul) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funkciók",
+      "h2": "Minden, ami a garanciához kell, <span class=\"underline-doodle\">semmi fölösleges</span>",
+      "lede": "Egy nyugtákkal teli dosszié addig működik, amíg rendben tartod, és időben bele is nézel. A második részt a wrnty elvégzi helyetted.",
+      "cards": [
+        {"h3": "Emlékeztető a lejárat előtt", "p": "Add meg a garancia időtartamát, és a wrnty időben szól, hogy még a garancia alatt reklamálhass. A widgetek a főképernyőn és a zárolási képernyőn mutatják, mi jár le legközelebb."},
+        {"h3": "A nyugta egy koppintásnyira", "p": "Fotózd le a blokkot, a számlát, a jótállási jegyet és a típustáblát. PDF is jó, például a webshop számlája."},
+        {"h3": "Egyszer fizetsz. Ennyi.", "p": "Nincs havidíj, nincs megújítás, nincs próbaidőszak, ami csendben előfizetéssé válik. A Prémiumot egyszer veszed meg, és a tiéd marad."},
+        {"h3": "Az adataid a tieid maradnak", "p": "Nincs fiók, nincs regisztráció. A tételeid az eszközödön vannak, és csak a saját iCloudodon keresztül szinkronizálódnak – sehol máshol."}
+      ],
+      "more_sep": " – ",
+      "more": [
+        ["Lejárati emlékeztetők", "Prémiummal te döntöd el, mikor érkeznek"],
+        ["Nyugták és dokumentumok", "fotók és PDF-ek, amennyi egy tételhez kell"],
+        ["PDF-export", "áttekinthető összesítő a boltnak vagy a biztosítónak"],
+        ["iCloud-szinkronizálás", "a listád a saját iCloudodon át, a következő iPhone-odon is"],
+        ["Widgetek", "mi jár le legközelebb, a főképernyőn és a zárolási képernyőn"],
+        ["Spotlight-keresés", "nyisd meg a terméket egyenesen az iOS keresőjéből"],
+        ["Kategóriák, márkák és sorozatszámok", "úgy rendezve, ahogy vásárolsz"],
+        ["Sötét mód és VoiceOver", "natív iOS-app, akadálymentesen"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Hogyan működik?",
+      "h2": "Három lépés. Utána <span class=\"mark\">el is felejtheted</span>.",
+      "steps": [
+        {"badge": "Felvétel", "h3": "Fotó a nyugtáról, dátum beírva", "p": "Írd be a terméket, a boltot, a vásárlás dátumát és a garancia időtartamát, és csatolj egy fotót a nyugtáról. A szokásos garanciaidők egy koppintással kiválaszthatók. Az app nem olvassa be helyetted a nyugtát – így pontosan tudod, mi van benne.", "alt": "A Garancia elem hozzáadása űrlap termékfotóval, terméknévvel, márkával, bolttal, vásárlási dátummal és árral"},
+        {"badge": "Emlékeztető", "h3": "A wrnty figyeli a dátumot", "p": "Mielőtt egy garancia lejárna, értesítést kapsz. Nincs magadnak beállított naptáremlékeztető, és nincs olyan, hogy „hiszen csak tavaly vettük!”.", "alt": "Értesítés a zárolási képernyőn: egy garancia hamarosan lejár"},
+        {"badge": "Reklamáció", "h3": "Minden együtt a reklamációhoz", "p": "Egy koppintás, és ott a nyugta, a sorozatszám és a dátumok – vagy exportálj PDF-et a boltnak vagy a biztosítónak.", "alt": "Az Exportálás PDF-be képernyő a tétel adatainak, a termékfotóknak és a nyugtafotóknak az előnézetével"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Egy pillantással",
+      "h2": "Lásd, mi jár le, <span class=\"underline-doodle\">az app megnyitása nélkül</span>",
+      "lede": "Nem kell folyton a garanciákon járnia az eszednek. Csak akkor, amikor megéri.",
+      "items": [
+        ["Widgetek a főképernyőn és a zárolási képernyőn", "Mi jár le legközelebb, és hány nap van még hátra."],
+        ["Az összérték egy pillantásra", "Mennyit ér most mindaz, ami még garanciális – tételenként."],
+        ["A te sorrended", "Lejárat, ár, vásárlási dátum vagy név szerint – ami hamarosan lejár, az kerül felülre."]
+      ],
+      "alt_widget": "Főképernyő-widget a legközelebb lejáró garanciákkal és a hátralévő idővel",
+      "alt_list": "A garancialista az összértékkel és az egyes tételek állapotával"
+    },
+    "privacy": {
+      "eyebrow": "Adatvédelem",
+      "h2": "Eleve privát, <span class=\"underline-doodle\">nem egy beállítás miatt</span>",
+      "lede": "A nyugtáidból kiderül, mi mindened van, és mennyibe került. A wrnty ennek megfelelően bánik velük.",
+      "items": [
+        ["Nincs fiók, nincs regisztráció", "Nincs mit létrehozni, nincs mit elfelejteni, nincs mit feltörni."],
+        ["Az eszközödön marad", "Helyben tárolva, csak a saját iCloudodon keresztül szinkronizálva."],
+        ["Nincs hirdetés, követés és adateladás", "Az esetleges statisztika névtelen, és egy koppintással kikapcsolható. Az EU-ban készült, GDPR-kompatibilis."]
+      ],
+      "note": "Dániában készíti a <strong>12F ApS</strong> (CVR 45362957), és az oldal minden szaváért <a href=\"/about.html\" hreflang=\"en\">egy megnevezett ember felel (angol nyelvű oldal)</a>. Nem futtatunk hirdetéseket, nem adunk el adatokat, és nem teszünk közzé olyan értékelést, amit nem kaptunk meg.",
+      "alt": "Adatvédelmi képernyő: nincs fiók és regisztráció, az adatok az eszközön maradnak, privát iCloud-szinkronizálás, nincs hirdetés és követés"
+    },
+    "compare": {
+      "eyebrow": "A különbség",
+      "h2": "Blokkokkal teli fiók vagy wrnty",
+      "lede": "A félretett blokk csak akkor ér valamit, ha megtalálod – és ha tudod a dátumot, mielőtt elmúlik.",
+      "caption": "A garanciák kézi nyilvántartása a wrntyvel összevetve",
+      "col_manual": "Kézzel",
+      "col_us": "wrntyvel",
+      "rows": [
+        ["A nyugta megtalálása 20 hónap után", "Fiók, dosszié, postafiók", "Egy koppintás a tételre"],
+        ["Tudni, mikor jár le a garancia", "Csak akkor derül ki, amikor már késő", "Emlékeztető a lejárat előtt"],
+        ["Olvasható nyugta", "Kifakuló hőpapír", "Fotó a vásárlás napjáról"],
+        ["Papírok a reklamációhoz", "Reménykedés, hogy minden megvan még", "PDF másodpercek alatt"],
+        ["Mibe kerül", "Hébe-hóba egy elszalasztott reklamáció", "Egyetlen egyszeri vásárlás"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Árak",
+      "h2": "Kezdd ingyen. Válts egyszer, ha többre van szükséged.",
+      "lede": "Nem kell bankkártya, nincs visszaszámlálás. Csak akkor válts, ha két tétel már nem elég.",
+      "free": {
+        "name": "Ingyenes",
+        "price": "Ingyenes",
+        "note": "Elég arra a két dologra, ami a legfontosabb neked.",
+        "items": ["Legfeljebb 2 tétel", "Fotók a nyugtákról és vásárlási bizonylatokról", "Termékadatok, sorozatszámok és kategóriák", "Lejárati emlékeztető minden tételhez", "Rendezés márka, kategória és dátum szerint"],
+        "cta": "Kezdd ingyen"
+      },
+      "premium": {
+        "flag": "Egyszeri",
+        "name": "Prémium",
+        "price": "Egyszer fizetsz",
+        "note": "Egyszer megveszed, és a tiéd. Soha nem előfizetés.",
+        "items": ["Korlátlan tétel", "Te döntöd el, mikor érkezzen az emlékeztető", "PDF-export a reklamációhoz", "iCloud-szinkronizálás, megosztás és nyomtatás"],
+        "cta": "wrnty letöltése"
+      },
+      "footnote": "A Prémium egyszeri, alkalmazáson belüli vásárlás – az aktuális árat forintban az App Store mutatja. Soha nem előfizetés."
+    },
+    "faq": {
+      "eyebrow": "GYIK",
+      "h2": "Jogos kérdések",
+      "items": [
+        {"q": "Ingyenes a wrnty?", "a": "Két tétel ingyenes, nyugtafotókkal, termékadatokkal, kategóriákkal és lejárati emlékeztetővel. A Prémium egyszeri vásárlás, előfizetés nélkül: korlátlan tétel, szabadon választható emlékeztető-időpont, iCloud-szinkronizálás, PDF-export, megosztás és nyomtatás."},
+        {"q": "Tényleg egyszeri vásárlás a Prémium?", "a": "Igen. Egyszer fizetsz, és a Prémium a tiéd. Nincs havidíj, nincs megújítás, és nincs próbaidőszak, ami csendben előfizetéssé válik. Az aktuális árat az App Store mutatja."},
+        {"q": "Kell hozzá fiók?", "a": "Nem. Nincs regisztráció és bejelentkezés. A tételeid az eszközödön maradnak, és csak a saját iCloudodon keresztül szinkronizálódnak, ha ezt bekapcsolod."},
+        {"q": "Beolvassa a wrnty automatikusan a nyugtát?", "a": "Nem. A terméket, a boltot, a vásárlás dátumát és a garancia időtartamát te írod be, és csatolsz egy fotót vagy PDF-et a nyugtáról. Tételenként egy percnél is kevesebb, és pontosan tudod, mi van elmentve."},
+        {"q": "Megtartsam a papírblokkot is?", "a": "Igen. A fotón a dátum és az adatok olvashatók maradnak, és mindig nálad vannak, de egyes gyártók garanciális feltételei az eredeti vásárlási bizonylatot kérik. Tedd el az eredetit egy dossziéba – a wrnty pedig időben szól, mielőtt a garancia lejár."},
+        {"q": "Milyen eszközön fut a wrnty?", "a": "iPhone-on, iOS 17 vagy újabb rendszerrel. A saját iCloudodon keresztül a tételeid veled jönnek, például ha új iPhone-ra váltasz. Androidos és webes változat nincs. Hogy hogyan kezeljük az adatokat, az <a href=\"/privacy-policy.html\" hreflang=\"en\">adatvédelmi irányelveinkben (angolul)</a> olvashatod.", "schema": "iPhone-on, iOS 17 vagy újabb rendszerrel. A saját iCloudodon keresztül a tételeid veled jönnek, például ha új iPhone-ra váltasz. Androidos és webes változat nincs."}
+      ]
+    },
+    "closing": {
+      "h2": "A következő elszalasztott határidő<br>drága lehet.",
+      "p": "Vagy épp az a reklamáció lesz, amihez nem kell semmit keresgélned – mert valami csendben számolta helyetted a napokat. Vegyél fel egy terméket, és próbáld ki."
+    }
+  }
+}

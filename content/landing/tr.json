@@ -1,0 +1,210 @@
+{
+  "modified": "2026-12-11",
+  "date": {
+    "months": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "İçeriğe geç",
+    "menu": "Menü",
+    "nav_features": "Özellikler",
+    "nav_how": "Nasıl çalışır",
+    "nav_pricing": "Fiyatlandırma",
+    "nav_blog": "Blog",
+    "nav_faq": "SSS",
+    "nav_get_app": "Uygulamayı indirin",
+    "nav_cta": "wrnty'yi edinin",
+    "crumb_home": "Ana sayfa",
+    "crumb_blog": "Blog",
+    "min_read": "{n} dk okuma",
+    "read_it": "Okuyun →",
+    "by": "Yazan:",
+    "edited_by": "Editör:",
+    "all_posts": "← Tüm yazılar",
+    "cta_title": "Garantisi süren bir tamire para ödemeyin",
+    "cta_text": "wrnty her garantiyi ve her fişi tek bir yerde tutar, her birinin süresi dolmadan sizi uyarır. Tek seferlik ödeme, abonelik yok.",
+    "badge_aria": "wrnty'yi App Store'dan indirin",
+    "badge_alt": "App Store'dan indirin",
+    "keep_reading": "Okumaya devam edin",
+    "common_questions": "Sık sorulan sorular",
+    "sources": "Kaynaklar",
+    "footer_about": "Her garanti, fiş ve bitiş tarihi tek bir yerde — bir şey bozulduğunda garantiyi kullanın, ikinci kez ödemeyin. Tek seferlik ödeme, hesap yok. Danimarka'da 12F ApS tarafından geliştirildi.",
+    "footer_product": "Uygulama",
+    "footer_more": "Daha fazlası",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "RSS akışı",
+    "footer_about_link": "Hakkımızda (İngilizce)",
+    "footer_warranty": "Marka garantileri (İngilizce)",
+    "footer_rights": "Haklarınız (İngilizce)",
+    "footer_tools": "Ücretsiz araçlar (İngilizce)",
+    "footer_contact": "İletişim (İngilizce)",
+    "footer_privacy": "Gizlilik politikası (İngilizce)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danimarka · GDPR uyumlu",
+    "footer_req": "iOS 17 veya üstü gerekir · iPhone",
+    "lang_switch": "Dil",
+    "blog_name": "wrnty Blog",
+    "blog_desc": "Garantiler, fişler ve akıllı alışveriş üzerine pratik öneriler.",
+    "feed_desc": "Garantiler, fişler ve akıllı alışveriş üzerine pratik öneriler — wrnty ekibinden.",
+    "redirect_title": "Bu yazı taşındı",
+    "tag_warranty-tips": "Garanti ipuçları",
+    "tag_organizing": "Düzen",
+    "tag_buying-guides": "Satın alma rehberleri"
+  },
+  "landing": {
+    "meta_title": "iPhone için garanti ve fiş takip uygulaması | wrnty",
+    "description": "Garantilerinizi ve fişlerinizi iPhone'da saklayın, her birinin süresi dolmadan hatırlatma alın, servis için PDF çıkarın. Tek seferlik ödeme, hesap yok.",
+    "keywords": "garanti uygulaması, fiş saklama, garanti belgesi, garanti takibi, garanti bitiş hatırlatıcı, fatura, e-arşiv fatura, teknik servis, iPhone",
+    "og_title": "wrnty — bir şey bozulduğunda fişi zaten elinizde.",
+    "og_description": "Garantiler, fişler ve bitiş tarihleri iPhone'unuzda tek bir yerde; süre dolmadan bir hatırlatma ve servis için bir PDF. Tek seferlik ödeme, abonelik yok.",
+    "og_image_alt": "wrnty — iPhone için garanti ve fiş uygulaması",
+    "schema": {
+      "app_name": "Wrnty: Garanti & Fiş",
+      "description": "Garantilerinizi ve fişlerinizi iPhone'unuzda saklayın, her birinin süresi dolmadan hatırlatma alın ve garanti talebi için PDF çıkarın. Tek seferlik ödeme, abonelik yok. Verileriniz cihazınızda kalır.",
+      "feature_list": "Garanti takibi, fiş ve belge saklama, bitiş tarihi hatırlatmaları, Ana Ekran ve Kilit Ekranı widget'ları, servis için PDF dışa aktarma, iCloud senkronizasyonu, Spotlight araması, cihazda saklama",
+      "requirements": "iOS 17 veya üstü, iPhone",
+      "currency": "TRY",
+      "offer_description": "2 ürüne kadar ücretsiz, bitiş hatırlatmaları dahil. Premium tek seferlik bir satın alımdır: sınırsız ürün, her hatırlatmanın zamanını seçme, iCloud senkronizasyonu, PDF dışa aktarma, paylaşma ve yazdırma.",
+      "webpage_name": "wrnty — iPhone için garanti uygulaması"
+    },
+    "nav_label": "Ana menü",
+    "hero": {
+      "h1": "Bir şey bozulduğunda<br><span class=\"mark\">fişi zaten elinizde.</span>",
+      "sub": "wrnty, iPhone için garanti uygulaması: fiş, satın alma tarihi ve garanti süresi tek bir yerde, garanti bitmeden bir hatırlatma — ve mağazaya ya da yetkili servise gittiğinizde her şey elinizin altında.",
+      "secondary": {"href": "#why", "text": "Neden işe yarar ↓"},
+      "trust": ["Tek seferlik ödeme, abonelik yok", "Hesap gerekmez", "Verileriniz cihazınızda kalır"],
+      "shots_label": "wrnty ekran görüntüleri",
+      "alt_detail": "Bir iPhone 15 Pro'nun ayrıntı ekranı: satıcı, fiyat, satın alma tarihi, 24 aylık garanti ve kalan süre",
+      "alt_list": "wrnty garanti listesi: garanti kapsamındaki toplam değer ve dört aktif ürün",
+      "alt_reminder": "Kilit Ekranı bildirimi: iPhone 15 Pro'nun garantisi bitmek üzere, talep için hâlâ vakit var"
+    },
+    "strip": {
+      "label": "Kısaca",
+      "items": [
+        ["Tek seferlik", "ödeme, asla abonelik değil"],
+        ["Hesap yok", "kayıt yok, giriş yok"],
+        ["Sıfır", "reklam, takip ya da veri satışı"],
+        ["Türkçe", "ve 45 dil daha"]
+      ]
+    },
+    "know": {
+      "id": "why",
+      "eyebrow": "Neden işe yarar",
+      "h2": "Garanti sürerken <span class=\"mark\">cebinizden ödediğiniz tamir</span>",
+      "lede": "Garanti talepleri nadiren garantinin kendisi yüzünden boşa gider. Kimsenin hatırlamadığı bir tarih ve kimsenin bulamadığı bir fiş yüzünden gider.",
+      "cards": [
+        {"label": "Fiş", "h3": "Çekmecede silinip gider", "p": "Kasadan çıkan fişler çoğunlukla termal kâğıda basılır; sıcakla ve zamanla soluklaşır, sonunda okunmaz hâle gelir. Satın aldığınız gün fişin fotoğrafını çekin; tarih ve tutar okunur kalsın. Aslını da saklayın: bazı garantiler onu ister."},
+        {"label": "Garanti belgesi", "h3": "Kaşe ve tarih eksik kalmasın", "p": "Elektronik ve beyaz eşyalar çoğu zaman bir garanti belgesiyle gelir; satıcı üzerine satış tarihini yazar ve kaşesini basar. Kasadan ayrılmadan belgenin doldurulduğuna bakın, sonra fişle birlikte fotoğraflayın. Kutudaki ya da etiketteki seri numarası da işinize yarar."},
+        {"label": "Online alışveriş", "h3": "Fatura e-postada kaybolur", "p": "İnternetten alışverişte fatura genellikle e-arşiv fatura olarak e-postayla gelir ya da sitedeki hesabınızda durur. İki yıl sonra onu kampanya e-postalarının arasında aramak zorunda kalırsınız. Ürün elinize ulaştığında PDF'i wrnty'de ürüne ekleyin."}
+      ]
+    },
+    "features": {
+      "eyebrow": "Özellikler",
+      "h2": "Bir garantinin ihtiyacı olan her şey, <span class=\"underline-doodle\">fazlası değil</span>",
+      "lede": "Fişlerle dolu bir dosya da işe yarar — düzenli tutup zamanında açarsanız. İkinci kısmı wrnty sizin yerinize yapar.",
+      "cards": [
+        {"h3": "Süre dolmadan hatırlatma", "p": "Satın alma tarihini ve garanti süresini girin; wrnty sizi zamanında uyarır. Widget'lar sıradaki bitiş tarihini Ana Ekran'da ve Kilit Ekranı'nda gösterir, böylece garanti sürerken talepte bulunursunuz."},
+        {"h3": "Fiş bir dokunuş uzağınızda", "p": "Fişin, faturanın, garanti belgesinin ve cihaz etiketinin fotoğrafını çekin. PDF de ekleyebilirsiniz; örneğin bir online mağazadan gelen e-arşiv faturayı."},
+        {"h3": "Bir kez ödeyin. Bu kadar.", "p": "Aylık ücret yok, yenileme yok, sessizce aboneliğe dönüşen deneme süresi yok. Premium'u bir kez satın alırsınız ve sizin olur."},
+        {"h3": "Verileriniz sizde kalır", "p": "Hesap yok, kayıt yok. Ürünleriniz cihazınızda durur ve yalnızca kendi iCloud'unuz üzerinden senkronize olur — başka hiçbir yere gitmez."}
+      ],
+      "more_sep": " — ",
+      "more": [
+        ["Bitiş hatırlatmaları", "Premium ile ne zaman geleceklerini siz seçersiniz"],
+        ["Fişler ve belgeler", "fotoğraf ve PDF, bir ürün için ne kadar gerekiyorsa"],
+        ["PDF dışa aktarma", "mağaza ya da sigorta şirketiniz için düzenli bir dosya"],
+        ["iCloud senkronizasyonu", "listeniz kendi iCloud'unuz üzerinden, bir sonraki iPhone'unuzda da"],
+        ["Widget'lar", "sırada ne bitiyor, Ana Ekran'da ve Kilit Ekranı'nda"],
+        ["Spotlight araması", "bir ürünü doğrudan iOS aramasından açın"],
+        ["Kategoriler, markalar ve seri numaraları", "alışveriş yaptığınız gibi düzenli"],
+        ["Koyu Mod ve VoiceOver", "erişilebilir olarak tasarlanmış, gerçek bir iOS uygulaması"]
+      ]
+    },
+    "how": {
+      "eyebrow": "Nasıl çalışır",
+      "h2": "Üç adım. Sonra <span class=\"mark\">aklınızdan çıkarabilirsiniz</span>.",
+      "steps": [
+        {"badge": "Ekleyin", "h3": "Fişi çekin, tarihi girin", "p": "Ürünü, mağazayı, satın alma tarihini ve garanti süresini yazın, fişin fotoğrafını ekleyin. Yaygın garanti süreleri tek dokunuşla seçilir. Uygulama fişi sizin yerinize okumaz — böylece neyin kayıtlı olduğunu tam olarak bilirsiniz.", "alt": "Ürün fotoğrafı, ürün adı, marka, satıcı, satın alma tarihi ve fiyat alanlarıyla Garanti Ürünü Ekle formu"},
+        {"badge": "Hatırlatma", "h3": "wrnty tarihi takip eder", "p": "Garanti bitmeden bir bildirim gelir. Kendiniz kuracağınız takvim hatırlatması yok, “Bunu geçen yıl almamış mıydık?” telaşı da yok.", "alt": "Kilit Ekranı bildirimi: bir garantinin süresi dolmak üzere"},
+        {"badge": "Talep edin", "h3": "Servis için her şey bir arada", "p": "Tek dokunuşla fiş, seri numarası ve tarihler önünüzde — ya da mağaza veya sigorta şirketiniz için bir PDF çıkarın.", "alt": "Ürün ayrıntıları, ürün fotoğrafları ve fiş fotoğraflarının önizlemesiyle PDF olarak Dışa Aktar ekranı"}
+      ]
+    },
+    "glance": {
+      "eyebrow": "Bir bakışta",
+      "h2": "Neyin bittiğini <span class=\"underline-doodle\">uygulamayı açmadan görün</span>",
+      "lede": "Garantileri düşünmek zorunda değilsiniz. Yalnızca gerçekten gerektiğinde.",
+      "items": [
+        ["Ana Ekran ve Kilit Ekranı widget'ları", "Sırada ne bitiyor ve kaç gün kaldı."],
+        ["Toplam bir bakışta", "Aldıklarınızın ne kadarı şu an garanti kapsamında, ürün ürün."],
+        ["İstediğiniz gibi sıralı", "Bitiş tarihine, fiyata, satın alma tarihine ya da ada göre — süresi yaklaşan en üstte."]
+      ],
+      "alt_widget": "Sıradaki bitecek garantileri ve kalan süreyi gösteren bir Ana Ekran widget'ı",
+      "alt_list": "Toplam değer ve her ürünün durumuyla garanti listesi"
+    },
+    "privacy": {
+      "eyebrow": "Gizlilik",
+      "h2": "Baştan gizli, <span class=\"underline-doodle\">bir ayar olarak değil</span>",
+      "lede": "Fişleriniz neye sahip olduğunuzu ve ne ödediğinizi gösterir. wrnty onlara buna göre davranır.",
+      "items": [
+        ["Hesap yok, kayıt yok", "Oluşturacak, unutacak ya da ele geçirilecek bir şey yok."],
+        ["Cihazınızda kalır", "Yerel olarak saklanır, yalnızca kişisel iCloud'unuz üzerinden senkronize olur."],
+        ["Reklam, takip ve veri satışı yok", "Varsa kullanım analizleri anonimdir ve tek dokunuşla kapatılabilir. AB'de geliştirildi, GDPR uyumlu."]
+      ],
+      "note": "Danimarka'da <strong>12F ApS</strong> (CVR 45362957) tarafından geliştirildi; bu sitedeki her kelimeden <a href=\"/about.html\" hreflang=\"en\">adı belli bir kişi sorumlu (sayfa İngilizce)</a>. Reklam göstermiyoruz, veri satmıyoruz ve almadığımız yorumları yayımlamıyoruz.",
+      "alt": "Gizlilik ekranı: hesap ve kayıt yok, veriler cihazda kalır, özel iCloud senkronizasyonu, reklam ve takip yok"
+    },
+    "compare": {
+      "eyebrow": "Fark",
+      "h2": "Fiş çekmecesi mi, wrnty mi?",
+      "lede": "Saklanan fişler ancak onları bulabiliyorsanız — ve tarihi geçmeden biliyorsanız — işe yarar.",
+      "caption": "Garantileri elle takip etmek ile wrnty'nin karşılaştırması",
+      "col_manual": "Elle",
+      "col_us": "wrnty ile",
+      "rows": [
+        ["20 ay sonra fişi bulmak", "Çekmece, klasör, e-posta kutusu", "Üründe tek dokunuş"],
+        ["Garantinin ne zaman bittiğini bilmek", "Bittikten sonra öğrenirsiniz", "Süre dolmadan bir hatırlatma"],
+        ["Okunabilir bir fiş", "Soluklaşan termal kâğıt", "Satın alma günü çekilmiş bir fotoğraf"],
+        ["Servis için belgeler", "Hepsinin hâlâ yerinde olduğunu ummak", "Saniyeler içinde bir PDF"],
+        ["Maliyeti", "Arada bir, boşuna ödenen bir tamir", "Tek seferlik bir satın alım"]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Fiyatlandırma",
+      "h2": "Ücretsiz başlayın. Daha fazlası gerekirse bir kez yükseltin.",
+      "lede": "Başlamak için kart yok, geri sayım yok. Premium'a ancak iki ürün yetmediğinde geçin.",
+      "free": {
+        "name": "Ücretsiz",
+        "price": "Ücretsiz",
+        "note": "Sizin için en önemli iki alışverişe yeter.",
+        "items": ["2 ürüne kadar", "Fiş ve satın alma kanıtı fotoğrafları", "Ürün ayrıntıları, seri numaraları ve kategoriler", "Her ürün için bitiş hatırlatması", "Markaya, kategoriye ve tarihe göre düzenleme"],
+        "cta": "Ücretsiz başlayın"
+      },
+      "premium": {
+        "flag": "Tek seferlik",
+        "name": "Premium",
+        "price": "Bir kez ödeyin",
+        "note": "Bir kez alın, sizin olsun. Asla abonelik değil.",
+        "items": ["Sınırsız ürün", "Her hatırlatmanın zamanını siz seçin", "Servis için PDF dışa aktarma", "iCloud senkronizasyonu, paylaşma ve yazdırma"],
+        "cta": "wrnty'yi edinin"
+      },
+      "footnote": "Premium tek seferlik bir uygulama içi satın alımdır — güncel fiyatı App Store Türk lirası olarak gösterir. Asla abonelik değil."
+    },
+    "faq": {
+      "eyebrow": "SSS",
+      "h2": "Akla gelen sorular",
+      "items": [
+        {"q": "wrnty ücretsiz mi?", "a": "İki ürüne kadar ücretsiz; fiş fotoğrafları, ürün ayrıntıları, kategoriler ve bitiş hatırlatması dahil. Premium abonelik değil, tek seferlik bir satın alımdır: sınırsız ürün, her hatırlatmanın zamanını seçme, iCloud senkronizasyonu, PDF dışa aktarma, paylaşma ve yazdırma."},
+        {"q": "Premium gerçekten tek seferlik mi?", "a": "Evet. Bir kez ödersiniz, Premium sizin olur. Aylık ücret, yenileme ya da sessizce aboneliğe dönüşen bir deneme süresi yok. Güncel fiyatı App Store gösterir."},
+        {"q": "Hesap açmam gerekiyor mu?", "a": "Hayır. Kayıt da giriş de yok. Ürünleriniz cihazınızda kalır ve yalnızca, açarsanız, kendi iCloud'unuz üzerinden senkronize olur."},
+        {"q": "wrnty fişi otomatik okuyor mu?", "a": "Hayır. Ürünü, mağazayı, satın alma tarihini ve garanti süresini kendiniz yazar, fişin fotoğrafını ya da PDF'ini eklersiniz. Ürün başına bir dakikadan az sürer ve neyin kayıtlı olduğunu tam olarak bilirsiniz."},
+        {"q": "Online alışverişte kâğıt fiş yoksa ne olacak?", "a": "Onay e-postasındaki ya da sitedeki hesabınızdan indirdiğiniz e-arşiv faturanın PDF'ini ekleyin. wrnty hem fotoğrafı hem PDF'i kabul eder; aynı ürüne birden fazla belge ekleyebilirsiniz."},
+        {"q": "Kâğıt fişi yine de saklamalı mıyım?", "a": "Evet. Fotoğraf tarihi ve ayrıntıları okunur ve hep yanınızda tutar, ama bazı üreticilerin garanti koşulları satın alma belgesinin aslını ister. Aslını bir dosyada saklayın; wrnty ne zaman gerekeceğini bilmenizi sağlar."},
+        {"q": "wrnty hangi cihazlarda çalışır?", "a": "iOS 17 veya üstü yüklü iPhone'larda. Kendi iCloud'unuz sayesinde ürünleriniz yeni bir iPhone'a geçtiğinizde de sizinle gelir. Android ya da web sürümü yok. Verileri nasıl ele aldığımızı <a href=\"/privacy-policy.html\" hreflang=\"en\">gizlilik politikamızda (İngilizce)</a> anlatıyoruz.", "schema": "iOS 17 veya üstü yüklü iPhone'larda. Kendi iCloud'unuz sayesinde ürünleriniz yeni bir iPhone'a geçtiğinizde de sizinle gelir. Android ya da web sürümü yok."}
+      ]
+    },
+    "closing": {
+      "h2": "Kaçırdığınız bir sonraki tarih<br>pahalıya patlayabilir.",
+      "p": "Ya da hiç aramadan yaptığınız garanti talebi olur — çünkü wrnty günleri sizin için sessizce saydı. Bir ürün ekleyin, kendiniz görün."
+    }
+  }
+}
