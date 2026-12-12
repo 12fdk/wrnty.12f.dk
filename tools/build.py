@@ -41,8 +41,9 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from i18n import (DEFAULT_LANG, HANDWRITTEN, LANGS, PAGE_ALTERNATES, STRINGS, S,
+from i18n import (CONTENT, DEFAULT_LANG, HANDWRITTEN, LANGS, STRINGS, S,
                   check_tables, date_long)
+import landing
 
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "posts"
@@ -62,7 +63,7 @@ WORDS_PER_MINUTE = 200
 # nothing in the build catches it because the repo is correct. Stamping a hash
 # of the file's own contents into the URL gives each version its own cache key,
 # so a changed asset is fetched immediately and an unchanged one stays cached.
-ASSETS = ("/css/style.css", "/js/main.js", "/css/tools.css",
+ASSETS = ("/css/style.css", "/js/main.js", "/css/tools.css", "/css/i18n.css",
           "/js/tools/dates.js", "/js/tools/checker.js", "/js/tools/letter.js")
 
 
@@ -637,7 +638,7 @@ def load_all() -> dict[str, list[Post]]:
     return by_lang
 
 
-POST_LINK = re.compile(r"((?:/[a-z]{2})?)/blog/([a-z0-9-]+)/")
+POST_LINK = re.compile(r"((?:/[a-z]{2}(?:-[a-z]+)?)?)/blog/([a-z0-9-]+)/")
 
 
 def validate_references(posts: list[Post], all_slugs: dict[str, set[str]] | None = None) -> list[str]:
@@ -863,23 +864,46 @@ def og_alt_block(lang: str, alts: dict[str, str]) -> str:
                    for l in alts if l != lang)
 
 
+GLOBE = ('<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+         'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+         '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/>'
+         '<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>')
+
+
 def lang_switch(lang: str, alts: dict[str, str]) -> str:
-    """Footer links to the other languages: the same page where it exists, else
-    that language's home. Links only — nothing redirects by IP or Accept-Language."""
+    """Footer language switcher: a <details> list of every language, linking to the
+    same page where it exists, else that language's home. Links only — nothing
+    redirects by IP or Accept-Language. With ~50 languages a row of links no longer
+    fits, so the list is collapsed behind the current language's name."""
     items = []
     for l in LANGS:
         href = alts.get(l) or f"{LANGS[l]['prefix']}/"
         current = ' aria-current="true"' if l == lang else ""
-        items.append(f'<a href="{href}" hreflang="{LANGS[l]["html_lang"]}" '
-                     f'lang="{LANGS[l]["html_lang"]}"{current}>{LANGS[l]["name"]}</a>')
-    return (f'<nav class="lang-switch" aria-label="{S(lang, "lang_switch")}">'
-            + "".join(items) + "</nav>")
+        items.append(f'<li><a href="{href}" hreflang="{LANGS[l]["html_lang"]}" '
+                     f'lang="{LANGS[l]["html_lang"]}"{current}>{LANGS[l]["name"]}</a></li>')
+    label = S(lang, "lang_switch")
+    return (f'<nav class="lang-switch" aria-label="{label}"><details>'
+            f'<summary>{GLOBE}<span>{LANGS[lang]["name"]}</span></summary>'
+            f'<ul>{"".join(items)}</ul></details></nav>')
+
+
+# Pages that exist in more than one language, as {lang: path} groups. Filled in
+# by main() once the posts are loaded: every language has a landing page; only
+# languages with posts have a blog index.
+ALT_GROUPS: list[dict[str, str]] = []
+
+
+def set_alt_groups(by_lang: dict[str, list]) -> None:
+    ALT_GROUPS.clear()
+    ALT_GROUPS.append({l: f"{LANGS[l]['prefix']}/" for l in LANGS})
+    ALT_GROUPS.append({l: f"{LANGS[l]['prefix']}/blog/" for l in LANGS
+                       if l == DEFAULT_LANG or by_lang.get(l)})
 
 
 def page_alternates(path: str) -> dict[str, str]:
-    for group in PAGE_ALTERNATES:
+    for group in ALT_GROUPS:
         if path in group.values():
-            return dict(group)
+            return dict(group) if len(group) > 1 else {}
     return {}
 
 
@@ -1079,21 +1103,20 @@ def bump_hub_lastmod(text: str, posts: list[Post], lang: str = DEFAULT_LANG) -> 
     return text
 
 
+# English here; every other language's come from the "llms" object of its content file.
 LLMS_BLOG_INTRO = {
     "en": ("\nPractical advice on warranties, receipts and buying smart, published at {BLOG} "
            "(RSS: {FEED}).\n\n"),
-    "de": ("\nGerman-language guides, written for German consumer law (BGB), published at {BLOG} "
-           "(RSS: {FEED}). The German landing page is {HOME}.\n\n"),
 }
 LLMS_FULL_BLOG_INTRO = {
     "en": ("\nThe wrnty blog publishes practical advice on tracking warranties, organising receipts "
            "and buying smart at {BLOG} (RSS feed: {FEED}). Posts are tagged "
            "`warranty-tips`, `organizing` or `buying-guides`.\n\n"),
-    "de": ("\nThe German section ({HOME}) publishes guides in German at {BLOG} (RSS feed: {FEED}). "
-           "They are written for German law — the Bürgerliches Gesetzbuch (BGB) — and cite "
-           "gesetze-im-internet.de and the Verbraucherzentrale; they are not translations of the "
-           "English posts.\n\n"),
 }
+for _code, _c in CONTENT.items():
+    if _c.get("llms"):
+        LLMS_BLOG_INTRO[_code] = _c["llms"]["blog_intro"]
+        LLMS_FULL_BLOG_INTRO[_code] = _c["llms"]["full_intro"]
 
 
 def _llms_vars(lang: str) -> dict[str, str]:
@@ -1220,9 +1243,137 @@ def handwritten_regions(rel: str, lang: str, text: str) -> str:
         text = replace_region(path, "HREFLANG", hreflang_block(alts) + og_alt_block(lang, alts),
                               text)
     elif "BLOG:HREFLANG:START" in text:
-        raise BuildError(f"{rel}: has BLOG:HREFLANG markers but no entry in "
-                         f"tools/i18n.py PAGE_ALTERNATES")
+        raise BuildError(f"{rel}: has BLOG:HREFLANG markers but exists in one language only")
     return text
+
+
+# --- generated language pages ---------------------------------------------
+
+def site_path_exists(href: str) -> bool:
+    """Is href (/x/y/ or /x.html, optional #frag) a page this build serves?"""
+    path = href.split("#")[0]
+    if not path.startswith("/"):
+        return False
+    for l, L in LANGS.items():
+        if path == f"{L['prefix']}/" or path == f"{L['prefix']}/blog/":
+            return True
+    m = POST_LINK.fullmatch(path)
+    if m:
+        target = next((l for l in LANGS if LANGS[l]["prefix"] == m.group(1)), None)
+        return target is not None and (ROOT / LANGS[target]["posts_dir"] / f"{m.group(2)}.md").exists()
+    local = ROOT / path.lstrip("/")
+    return local.is_file() or (local / "index.html").is_file()
+
+
+BLOG_INDEX_FIELDS = ("meta_title", "description", "og_title", "og_description",
+                     "eyebrow", "h1", "intro")
+
+
+def validate_blog_content(code: str) -> list[str]:
+    c = CONTENT[code]
+    where = f"content/landing/{code}.json"
+    problems = []
+    bi = c.get("blog_index") or {}
+    for k in BLOG_INDEX_FIELDS:
+        if not str(bi.get(k, "")).strip():
+            problems.append(f"{where}: {code} has posts, so blog_index.{k} is required")
+    ll = c.get("llms") or {}
+    for k in ("heading", "blog_intro", "full_intro"):
+        if not str(ll.get(k, "")).strip():
+            problems.append(f"{where}: {code} has posts, so llms.{k} is required")
+    if ll.get("heading") and ll["heading"] not in (ROOT / "llms.txt").read_text(encoding="utf-8"):
+        problems.append(f"llms.txt and llms-full.txt need a {ll['heading']!r} heading "
+                        f"(the build fills the section below it)")
+    return problems
+
+
+def render_landing(lang: str, posts: list[Post]) -> str:
+    L = LANGS[lang]
+    alts = page_alternates(f"{L['prefix']}/")
+    return landing.render(
+        lang, L, CONTENT[lang], STRINGS[lang], site=SITE, store=L["store"],
+        hreflang=hreflang_block(alts) + og_alt_block(lang, alts),
+        lang_switch=f"        {lang_switch(lang, alts)}",
+        has_posts=bool(posts), teaser=build_teaser_region(posts) if posts else "")
+
+
+BLOG_INDEX_TEMPLATE = Path(__file__).resolve().parent / "templates" / "blog-index.html"
+
+
+def render_blog_index(lang: str, posts: list[Post]) -> str:
+    L = LANGS[lang]
+    bi = CONTENT[lang]["blog_index"]
+    land = CONTENT[lang]["landing"]
+    alts = page_alternates(f"{L['prefix']}/blog/")
+    values = {
+        "CODE": lang, "SITE": SITE, "URL": f"{SITE}{L['prefix']}/blog/",
+        "HOME": f"{L['prefix']}/", "BLOG": f"{L['prefix']}/blog/", "FEED": L["feed"],
+        "STORE": attr(L["store"]), "LANG": L["html_lang"], "OG_LOCALE": L["og_locale"],
+        "DIR_ATTR": ' dir="rtl"' if L["dir"] == "rtl" else "",
+        "RTL_CSS": '  <link rel="stylesheet" href="/css/i18n.css">\n',
+        "META_TITLE": attr(bi["meta_title"]), "DESCRIPTION": attr(bi["description"]),
+        "OG_TITLE": attr(bi["og_title"]), "OG_DESCRIPTION": attr(bi["og_description"]),
+        "OG_IMAGE_ALT": attr(land["og_image_alt"]), "NAV_LABEL": attr(land["nav_label"]),
+        "EYEBROW": bi["eyebrow"], "H1": bi["h1"], "INTRO": bi["intro"],
+        "HREFLANG": hreflang_block(alts) + og_alt_block(lang, alts),
+        "SCHEMA": build_blog_schema_region(posts, lang),
+        "CARDS": build_blog_index_region(posts),
+        "LANG_SWITCH": f"        {lang_switch(lang, alts)}",
+    }
+    for key, value in STRINGS[lang].items():
+        values["S_" + key.upper().replace("-", "_")] = value
+    if bi.get("footer_about"):          # optional: the blog index's own footer line
+        values["S_FOOTER_ABOUT"] = bi["footer_about"]
+    out = BLOG_INDEX_TEMPLATE.read_text(encoding="utf-8")
+    for key, value in values.items():
+        out = out.replace("{{" + key + "}}", value)
+    leftover = re.findall(r"\{\{[A-Z_]+\}\}", out)
+    if leftover:
+        raise BuildError(f"blog-index.html: placeholder(s) never filled: {sorted(set(leftover))}")
+    return out
+
+
+def build_sitemap_landing_region(by_lang: dict[str, list[Post]]) -> str:
+    """One <url> per language's landing page (and its blog index once it has posts).
+    lastmod: the content file's `modified`, or the newest post if that is later."""
+    rows = []
+    for lang in LANGS:
+        if lang == DEFAULT_LANG:
+            continue
+        L = LANGS[lang]
+        posts = by_lang.get(lang) or []
+        newest = max((p.modified for p in posts), default=None)
+        mod = CONTENT[lang]["modified"]
+        if newest and newest.isoformat() > mod:
+            mod = newest.isoformat()
+        rows.append(f"""  <url>
+    <loc>{SITE}{L['prefix']}/</loc>
+    <lastmod>{mod}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+""")
+        if posts:
+            rows.append(f"""  <url>
+    <loc>{SITE}{L['prefix']}/blog/</loc>
+    <lastmod>{newest.isoformat()}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+""")
+    return "".join(rows)
+
+
+def build_llms_languages() -> str:
+    """llms.txt: one line per language's landing page — not 45 copies of the facts."""
+    rows = [f"- [{LANGS[l]['name']}]({SITE}{LANGS[l]['prefix']}/) — `{LANGS[l]['html_lang']}`"
+            + (f", blog: {SITE}{LANGS[l]['prefix']}/blog/" if l in LLMS_BLOG_INTRO and l != DEFAULT_LANG
+               and (ROOT / LANGS[l]['posts_dir']).is_dir() and any((ROOT / LANGS[l]['posts_dir']).glob('*.md'))
+               else "")
+            for l in LANGS if l != DEFAULT_LANG]
+    return ("\nThe app itself is localised into 46 languages. Besides English, this site has a "
+            "landing page written for each of these markets (same app facts, local wording and "
+            "App Store link):\n\n" + "\n".join(rows) + "\n\n")
 
 
 # --- main ------------------------------------------------------------------
@@ -1256,6 +1407,18 @@ def main() -> int:
             print(f"ERROR  {p}", file=sys.stderr)
         return 1
 
+    set_alt_groups(by_lang)
+    content_problems = []
+    for code in CONTENT:
+        content_problems += landing.validate(code, CONTENT[code], bool(by_lang.get(code)),
+                                             site_path_exists)
+        if by_lang.get(code):
+            content_problems += validate_blog_content(code)
+    if content_problems:
+        for p in content_problems:
+            print(f"ERROR  {p}", file=sys.stderr)
+        return 1
+
     template = TEMPLATE.read_text(encoding="utf-8")
     changed: list[str] = []
     # Hand-written files are rewritten region by region in memory, then written once.
@@ -1285,6 +1448,8 @@ def main() -> int:
             blog_dir = ROOT / prefix / "blog" if prefix else BLOG_DIR
             home_rel = f"{prefix}/index.html" if prefix else "index.html"
             blog_rel = f"{prefix}/blog/index.html" if prefix else "blog/index.html"
+            if lang != DEFAULT_LANG:
+                write(ROOT / home_rel, render_landing(lang, lposts), args.check, changed)
             if not lposts:
                 continue
             for p in lposts:
@@ -1292,12 +1457,17 @@ def main() -> int:
                       render_post(p, lposts, template, post_alternates(p, by_lang)),
                       args.check, changed)
             write(ROOT / L["feed"].lstrip("/"), build_feed(lposts, lang), args.check, changed)
-            region(blog_rel, "CARDS", build_blog_index_region(lposts))
-            region(blog_rel, "SCHEMA", build_blog_schema_region(lposts, lang))
-            region(home_rel, "TEASER", build_teaser_region(lposts))
-            pending[sitemap] = bump_hub_lastmod(text_of(sitemap), lposts, lang)
+            if lang == DEFAULT_LANG:
+                region(blog_rel, "CARDS", build_blog_index_region(lposts))
+                region(blog_rel, "SCHEMA", build_blog_schema_region(lposts, lang))
+                region(home_rel, "TEASER", build_teaser_region(lposts))
+                pending[sitemap] = bump_hub_lastmod(text_of(sitemap), lposts, lang)
+            else:
+                write(ROOT / blog_rel, render_blog_index(lang, lposts), args.check, changed)
             section("llms.txt", L["llms_heading"], build_llms_region(lposts, lang))
             section("llms-full.txt", L["llms_heading"], build_llms_full_region(lposts, lang))
+        region(sitemap, "LANDING", build_sitemap_landing_region(by_lang))
+        section("llms.txt", "## Languages", build_llms_languages())
         for rel, lang in HANDWRITTEN.items():
             if (ROOT / rel).exists():
                 pending[rel] = handwritten_regions(rel, lang, text_of(rel))
@@ -1366,13 +1536,24 @@ def main() -> int:
             print(f"  {'would remove' if args.check else 'removed'}  {rel}/ "
                   f"— no {L['posts_dir']}/{d.name}.md")
 
+    for lang, L in LANGS.items():
+        if lang == DEFAULT_LANG or by_lang[lang]:
+            continue
+        for leftover in (ROOT / L["prefix"].lstrip("/") / "blog", ROOT / L["feed"].lstrip("/")):
+            if leftover.exists():
+                rel = str(leftover.relative_to(ROOT))
+                changed.append(f"{rel} (removed: {lang} has no posts)")
+                if not args.check:
+                    shutil.rmtree(leftover) if leftover.is_dir() else leftover.unlink()
+
     verb = "would change" if args.check else "wrote"
     changed = list(dict.fromkeys(changed))
     if changed:
         for rel in changed:
             print(f"  {verb}  {rel}")
-    counts = ", ".join(f"{lang} {len(ps)}" for lang, ps in by_lang.items())
+    counts = ", ".join(f"{lang} {len(ps)}" for lang, ps in by_lang.items() if ps)
     print(f"BUILD OK — {sum(len(ps) for ps in by_lang.values())} post(s) ({counts}), "
+          f"{len(LANGS)} language(s), "
           f"{len(changed)} file(s) {verb}"
           + (" (check only)" if args.check else ""))
     return 0

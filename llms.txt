@@ -80,6 +80,59 @@ Consumer rights by country (https://wrnty.12f.dk/rights/):
 - [Your warranty rights in Denmark: reklamationsret explained](https://wrnty.12f.dk/rights/denmark/) — checked 2026-12-11.
 - [Your warranty rights in the US: Magnuson-Moss and state law](https://wrnty.12f.dk/rights/us/) — checked 2026-12-11.
 
+## Languages
+
+The app itself is localised into 46 languages. Besides English, this site has a landing page written for each of these markets (same app facts, local wording and App Store link):
+
+- [Deutsch](https://wrnty.12f.dk/de/) — `de`, blog: https://wrnty.12f.dk/de/blog/
+- [Français](https://wrnty.12f.dk/fr/) — `fr`
+- [Español (España)](https://wrnty.12f.dk/es/) — `es`
+- [Español (México)](https://wrnty.12f.dk/es-mx/) — `es-MX`
+- [Português (Brasil)](https://wrnty.12f.dk/pt-br/) — `pt-BR`
+- [Português (Portugal)](https://wrnty.12f.dk/pt-pt/) — `pt-PT`
+- [Italiano](https://wrnty.12f.dk/it/) — `it`
+- [Nederlands](https://wrnty.12f.dk/nl/) — `nl`
+- [Dansk](https://wrnty.12f.dk/da/) — `da`
+- [Svenska](https://wrnty.12f.dk/sv/) — `sv`
+- [Norsk bokmål](https://wrnty.12f.dk/nb/) — `nb`
+- [Suomi](https://wrnty.12f.dk/fi/) — `fi`
+- [Polski](https://wrnty.12f.dk/pl/) — `pl`
+- [Čeština](https://wrnty.12f.dk/cs/) — `cs`
+- [Slovenčina](https://wrnty.12f.dk/sk/) — `sk`
+- [Slovenščina](https://wrnty.12f.dk/sl/) — `sl`
+- [Hrvatski](https://wrnty.12f.dk/hr/) — `hr`
+- [Magyar](https://wrnty.12f.dk/hu/) — `hu`
+- [Română](https://wrnty.12f.dk/ro/) — `ro`
+- [Български](https://wrnty.12f.dk/bg/) — `bg`
+- [Lietuvių](https://wrnty.12f.dk/lt/) — `lt`
+- [Ελληνικά](https://wrnty.12f.dk/el/) — `el`
+- [Català](https://wrnty.12f.dk/ca/) — `ca`
+- [Türkçe](https://wrnty.12f.dk/tr/) — `tr`
+- [Українська](https://wrnty.12f.dk/uk/) — `uk`
+- [Русский](https://wrnty.12f.dk/ru/) — `ru`
+- [Қазақ тілі](https://wrnty.12f.dk/kk/) — `kk`
+- [العربية](https://wrnty.12f.dk/ar/) — `ar`
+- [עברית](https://wrnty.12f.dk/he/) — `he`
+- [اردو](https://wrnty.12f.dk/ur/) — `ur`
+- [हिन्दी](https://wrnty.12f.dk/hi/) — `hi`
+- [বাংলা](https://wrnty.12f.dk/bn/) — `bn`
+- [मराठी](https://wrnty.12f.dk/mr/) — `mr`
+- [ગુજરાતી](https://wrnty.12f.dk/gu/) — `gu`
+- [ਪੰਜਾਬੀ](https://wrnty.12f.dk/pa/) — `pa`
+- [ଓଡ଼ିଆ](https://wrnty.12f.dk/or/) — `or`
+- [தமிழ்](https://wrnty.12f.dk/ta/) — `ta`
+- [తెలుగు](https://wrnty.12f.dk/te/) — `te`
+- [ಕನ್ನಡ](https://wrnty.12f.dk/kn/) — `kn`
+- [മലയാളം](https://wrnty.12f.dk/ml/) — `ml`
+- [ไทย](https://wrnty.12f.dk/th/) — `th`
+- [Tiếng Việt](https://wrnty.12f.dk/vi/) — `vi`
+- [Bahasa Indonesia](https://wrnty.12f.dk/id/) — `id`
+- [Bahasa Melayu](https://wrnty.12f.dk/ms/) — `ms`
+- [日本語](https://wrnty.12f.dk/ja/) — `ja`
+- [한국어](https://wrnty.12f.dk/ko/) — `ko`
+- [简体中文](https://wrnty.12f.dk/zh-hans/) — `zh-Hans`
+- [繁體中文](https://wrnty.12f.dk/zh-hant/) — `zh-Hant`
+
 ## Deutsch
 
 German-language guides, written for German consumer law (BGB), published at https://wrnty.12f.dk/de/blog/ (RSS: https://wrnty.12f.dk/de/feed.xml). The German landing page is https://wrnty.12f.dk/de/.

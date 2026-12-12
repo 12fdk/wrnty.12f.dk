@@ -1,0 +1,377 @@
+{
+  "modified": "2026-12-12",
+  "date": {
+    "months": [
+      "januari",
+      "februari",
+      "mars",
+      "april",
+      "maj",
+      "juni",
+      "juli",
+      "augusti",
+      "september",
+      "oktober",
+      "november",
+      "december"
+    ],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Hoppa till innehållet",
+    "menu": "Meny",
+    "nav_features": "Funktioner",
+    "nav_how": "Så fungerar det",
+    "nav_pricing": "Pris",
+    "nav_blog": "Blogg",
+    "nav_faq": "Frågor",
+    "nav_get_app": "Hämta appen",
+    "nav_cta": "Hämta wrnty",
+    "crumb_home": "Start",
+    "crumb_blog": "Blogg",
+    "min_read": "Lästid {n} min",
+    "read_it": "Läs mer →",
+    "by": "Av",
+    "edited_by": "Redigerad av",
+    "all_posts": "← Alla inlägg",
+    "cta_title": "Förlora aldrig en garanti igen",
+    "cta_text": "wrnty samlar alla dina garantier och kvitton på ett ställe och påminner dig innan de går ut. Engångsköp, ingen prenumeration.",
+    "badge_aria": "Hämta wrnty i App Store",
+    "badge_alt": "Hämta i App Store",
+    "keep_reading": "Läs vidare",
+    "common_questions": "Vanliga frågor",
+    "sources": "Källor",
+    "footer_about": "Alla garantier, kvitton och utgångsdatum på ett ställe – så att du reklamerar när något går sönder i stället för att betala två gånger. Engångsköp, inget konto. Utvecklad av 12F ApS i Danmark.",
+    "footer_product": "App",
+    "footer_more": "Mer",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blogg",
+    "footer_rss": "RSS-flöde",
+    "footer_about_link": "Om oss (på engelska)",
+    "footer_warranty": "Tillverkarnas garantier (på engelska)",
+    "footer_rights": "Dina rättigheter (på engelska)",
+    "footer_tools": "Gratis verktyg (på engelska)",
+    "footer_contact": "Kontakt (på engelska)",
+    "footer_privacy": "Integritetspolicy (på engelska)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danmark · Följer GDPR",
+    "footer_req": "Kräver iOS 17 eller senare · iPhone",
+    "lang_switch": "Språk",
+    "blog_name": "wrnty-bloggen",
+    "blog_desc": "Praktiska råd om garantier, kvitton och smarta köp.",
+    "feed_desc": "Praktiska råd om garantier, kvitton och smarta köp – från teamet bakom wrnty.",
+    "redirect_title": "Inlägget har flyttat",
+    "tag_warranty-tips": "Garantitips",
+    "tag_organizing": "Ordning och reda",
+    "tag_buying-guides": "Köpguider"
+  },
+  "landing": {
+    "meta_title": "Garanti- och kvittoapp för iPhone | wrnty",
+    "description": "Spara alla garantier och kvitton i din iPhone, få en påminnelse innan de går ut och exportera en PDF när du ska reklamera. Engångsköp, inget konto.",
+    "keywords": "garantiapp, kvittoapp, spara kvitton, garantibevis, köpbevis, påminnelse garanti, reklamera, iPhone",
+    "og_title": "wrnty – när något går sönder ligger kvittot redan där.",
+    "og_description": "Garantier, kvitton och utgångsdatum samlade i din iPhone, en påminnelse innan de går ut och en PDF när du ska reklamera. Engångsköp, ingen prenumeration.",
+    "og_image_alt": "wrnty – app för garantier och kvitton på iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garanti & kvitton",
+      "description": "Spara garantier och kvitton i din iPhone, få en påminnelse innan de går ut och exportera en PDF när du ska reklamera. Engångsköp, ingen prenumeration. Dina data stannar på din enhet.",
+      "feature_list": "Koll på garantier, kvitton och dokument, påminnelser innan garantin går ut, widgetar för hemskärm och låsskärm, PDF-export, iCloud-synkronisering, Spotlight-sökning, lagring på enheten",
+      "requirements": "iOS 17 eller senare, iPhone",
+      "currency": "SEK",
+      "offer_description": "Gratis för upp till 2 saker, med påminnelse innan garantin går ut. Premium är ett engångsköp med obegränsat antal saker, valfri tid för varje påminnelse, iCloud-synkronisering, PDF-export samt delning och utskrift.",
+      "webpage_name": "wrnty – garantiapp för iPhone"
+    },
+    "nav_label": "Huvudmeny",
+    "hero": {
+      "h1": "När något går sönder<br><span class=\"mark\">ligger kvittot redan där.</span>",
+      "sub": "wrnty är garantiappen för iPhone: kvitto, inköpsdatum och garantitid på ett ställe, en påminnelse innan garantin går ut – och allt nära till hands när du står i butiken och ska reklamera.",
+      "secondary": {
+        "href": "#how-it-works",
+        "text": "Så fungerar det ↓"
+      },
+      "trust": [
+        "Engångsköp, ingen prenumeration",
+        "Inget konto",
+        "Dina data stannar på din enhet"
+      ],
+      "shots_label": "Skärmbilder från wrnty",
+      "alt_detail": "Detaljvy för en iPhone 15 Pro med återförsäljare, pris, inköpsdatum, 24 månaders garanti och tiden som är kvar",
+      "alt_list": "Garantilistan i wrnty med det sammanlagda värdet under garanti och fyra aktiva saker",
+      "alt_reminder": "Avisering på låsskärmen: garantin för iPhone 15 Pro går snart ut, och det finns fortfarande tid att reklamera"
+    },
+    "strip": {
+      "label": "Kort och gott",
+      "items": [
+        [
+          "Engångsköp",
+          "betala en gång – aldrig prenumeration"
+        ],
+        [
+          "Inget konto",
+          "ingen registrering, ingen inloggning"
+        ],
+        [
+          "Noll",
+          "annonser, spårning eller försäljning av data"
+        ],
+        [
+          "Svenska",
+          "och 45 språk till"
+        ]
+      ]
+    },
+    "know": {
+      "id": "varfor",
+      "eyebrow": "Bra att veta",
+      "h2": "Kvittot som <span class=\"mark\">bleknar i lådan</span>",
+      "lede": "Det är sällan garantin som sviker. Det är datumet som ingen minns och kvittot som ingen hittar.",
+      "cards": [
+        {
+          "label": "Kvittot från kassan",
+          "h3": "Termopapper håller inte",
+          "p": "Kvittot från kassan är oftast utskrivet på termopapper som bleknar med tiden – fortare om det ligger varmt eller i solen. Fota det direkt, så går datum och pris att läsa om ett par år. Spara originalet också: vissa garantier kräver det."
+        },
+        {
+          "label": "Digitala kvitton",
+          "h3": "Kvittot hamnar i inkorgen eller i en app",
+          "p": "Många butiker erbjuder digitala kvitton, och handlar du på nätet kommer orderbekräftelsen eller fakturan via mejl, ofta som PDF. Två år senare ska just det mejlet letas fram. Lägg in PDF:en i wrnty när paketet har kommit, så ligger den hos produkten."
+        },
+        {
+          "label": "Garantibeviset",
+          "h3": "Där står en tid – inte ett datum",
+          "p": "Garantibeviset i kartongen säger oftast hur länge garantin gäller, men inte när den tar slut. Det får du räkna ut själv från inköpsdatumet – eller låta wrnty göra det. Serienumret sitter ofta på en märkskylt på apparaten. I wrnty ligger allt samlat under produkten."
+        }
+      ],
+      "nudge": "Vad som gäller enligt lagen i EU, kort och med källor (på engelska): <a href=\"/rights/eu/\" hreflang=\"en\">Your warranty rights in the EU →</a>"
+    },
+    "features": {
+      "eyebrow": "Funktioner",
+      "h2": "Allt en garanti behöver – <span class=\"underline-doodle\">inget mer</span>",
+      "lede": "En pärm med kvitton fungerar så länge du håller den i ordning och tittar i den i tid. Den andra delen sköter wrnty åt dig.",
+      "cards": [
+        {
+          "h3": "En påminnelse innan den går ut",
+          "p": "Ange inköpsdatum och garantitid, så räknar wrnty ut utgångsdatumet och skickar en avisering i god tid. Då hinner du reklamera medan garantin fortfarande gäller. Widgetar på hemskärmen och låsskärmen visar vad som går ut härnäst."
+        },
+        {
+          "h3": "Kvittot ett tryck bort",
+          "p": "Fota kvittot, fakturan, garantibeviset och märkskylten. PDF:er fungerar också, till exempel fakturan från nätbutiken."
+        },
+        {
+          "h3": "Betala en gång. Klart.",
+          "p": "Ingen månadsavgift, ingen förnyelse och ingen provperiod som i smyg blir en prenumeration. Du köper Premium en gång, och sedan är det ditt."
+        },
+        {
+          "h3": "Dina data är dina",
+          "p": "Inget konto, ingen registrering. Dina saker ligger på din enhet. Med Premium synkas de via ditt eget iCloud – ingen annanstans."
+        }
+      ],
+      "more_sep": " – ",
+      "more": [
+        [
+          "Påminnelser innan garantin går ut",
+          "med Premium väljer du själv när de kommer"
+        ],
+        [
+          "Kvitton &amp; dokument",
+          "foton och PDF:er, så många som produkten behöver"
+        ],
+        [
+          "PDF-export",
+          "en tydlig sammanställning till butiken eller försäkringsbolaget"
+        ],
+        [
+          "iCloud-synkronisering",
+          "din lista följer med till nästa iPhone, via ditt eget iCloud"
+        ],
+        [
+          "Widgetar",
+          "det som går ut härnäst, på hemskärmen och låsskärmen"
+        ],
+        [
+          "Spotlight-sökning",
+          "öppna en produkt direkt från sökningen i iOS"
+        ],
+        [
+          "Kategorier, märken &amp; serienummer",
+          "sorterat som det passar dig"
+        ],
+        [
+          "Mörkt läge &amp; VoiceOver",
+          "en riktig iOS-app, byggd för att vara tillgänglig"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "Så fungerar det",
+      "h2": "Tre steg. Sedan kan du <span class=\"mark\">glömma det</span>.",
+      "steps": [
+        {
+          "badge": "Lägg till",
+          "h3": "Fota kvittot, ange datumet",
+          "p": "Skriv in produkt, butik, inköpsdatum och garantitid och lägg till ett foto av kvittot. De vanligaste garantitiderna väljer du med ett tryck. Appen läser inte av kvittot åt dig – så du vet exakt vad som sparas.",
+          "alt": "Formuläret Lägg till garantiartikel med produktfoto, produktnamn, märke, återförsäljare, inköpsdatum och pris"
+        },
+        {
+          "badge": "Bli påmind",
+          "h3": "wrnty håller koll på datumet",
+          "p": "Innan en garanti går ut får du en avisering. Ingen kalenderpåminnelse att lägga in själv och inget ”var det inte bara i fjol?”.",
+          "alt": "Avisering på låsskärmen: en garanti går snart ut"
+        },
+        {
+          "badge": "Reklamera",
+          "h3": "Allt samlat när du ska reklamera",
+          "p": "Ett tryck visar kvitto, serienummer och datum – eller exportera en PDF till butiken eller försäkringsbolaget.",
+          "alt": "Skärmen Exportera till PDF med förhandsvisning av produktuppgifter, produktfoton och foton av kvittot"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "Överblick",
+      "h2": "Se vad som går ut <span class=\"underline-doodle\">utan att öppna appen</span>",
+      "lede": "Du ska inte behöva gå och tänka på garantier. Bara när det spelar roll.",
+      "items": [
+        [
+          "Widgetar för hemskärm och låsskärm",
+          "Vad som går ut härnäst och hur många dagar som är kvar."
+        ],
+        [
+          "Det sammanlagda värdet",
+          "Hur mycket av det du äger som har garanti just nu."
+        ],
+        [
+          "Sorterat som du vill",
+          "Efter utgångsdatum, namn, pris, inköpsdatum, butik eller märke."
+        ]
+      ],
+      "alt_widget": "En widget på hemskärmen med de garantier som går ut härnäst och tiden som är kvar",
+      "alt_list": "Garantilistan med det sammanlagda värdet och status för varje sak"
+    },
+    "privacy": {
+      "eyebrow": "Integritet",
+      "h2": "Privat från början – <span class=\"underline-doodle\">inte en inställning</span>",
+      "lede": "Dina kvitton visar vad du äger och vad det kostade. Det tar wrnty på allvar.",
+      "items": [
+        [
+          "Inget konto, ingen registrering",
+          "Inget att skapa, inget att glömma, inget som kan hackas."
+        ],
+        [
+          "Stannar på din enhet",
+          "Sparas lokalt i din iPhone. Med Premium synkas det bara via ditt eget iCloud."
+        ],
+        [
+          "Inga annonser, ingen spårning, ingen försäljning",
+          "Den valfria statistiken är anonym och kan stängas av. Utvecklad i EU och följer GDPR."
+        ]
+      ],
+      "note": "Utvecklad i Danmark av <strong>12F ApS</strong> (CVR 45362957). Bakom varje ord på sidan står <a href=\"/about.html\" hreflang=\"en\">en namngiven person (sidan är på engelska)</a>. Vi visar inga annonser, säljer inga data och hittar inte på recensioner.",
+      "alt": "Integritetsskärmen: inget konto, ingen registrering, data stannar på enheten, privat iCloud-synkronisering, inga annonser och ingen spårning"
+    },
+    "compare": {
+      "eyebrow": "Skillnaden",
+      "h2": "En låda full av kvitton vs. wrnty",
+      "lede": "Sparade kvitton hjälper bara om du hittar dem – och vet datumet innan det har passerat.",
+      "caption": "Att hålla koll på garantier för hand jämfört med wrnty",
+      "col_manual": "För hand",
+      "col_us": "Med wrnty",
+      "rows": [
+        [
+          "Hitta kvittot efter 20 månader",
+          "Låda, pärm, inkorg",
+          "Ett tryck på produkten"
+        ],
+        [
+          "Veta när garantin går ut",
+          "Det gör du inte – förrän den har gått ut",
+          "En påminnelse i god tid"
+        ],
+        [
+          "Ett läsbart kvitto",
+          "Termopapper som bleknar",
+          "Ett foto från inköpsdagen"
+        ],
+        [
+          "Underlaget för reklamationen",
+          "Hoppas att allt finns kvar",
+          "En PDF på några sekunder"
+        ],
+        [
+          "Vad det kostar",
+          "Då och då en missad reklamation",
+          "Ett enda engångsköp"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pris",
+      "h2": "Börja gratis. Uppgradera en gång om du behöver mer.",
+      "lede": "Inget kort för att komma igång, ingen nedräkning. Uppgradera först när två saker inte längre räcker.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Räcker för de två saker som betyder mest för dig.",
+        "items": [
+          "Upp till 2 saker",
+          "Foton av kvitton &amp; köpbevis",
+          "Produktuppgifter, serienummer &amp; kategorier",
+          "Påminnelse för varje sak innan garantin går ut",
+          "Sortera efter märke, kategori &amp; datum"
+        ],
+        "cta": "Börja gratis"
+      },
+      "premium": {
+        "flag": "Engångsköp",
+        "name": "Premium",
+        "price": "Betala en gång",
+        "note": "Köp det en gång och behåll det. Aldrig prenumeration.",
+        "items": [
+          "Obegränsat antal saker",
+          "Välj själv när varje påminnelse kommer",
+          "PDF-export när du ska reklamera",
+          "iCloud-synkronisering, delning &amp; utskrift"
+        ],
+        "cta": "Hämta wrnty"
+      },
+      "footnote": "Premium är ett engångsköp i appen – App Store visar aktuellt pris i kronor. Aldrig prenumeration."
+    },
+    "faq": {
+      "eyebrow": "Frågor",
+      "h2": "Det folk brukar undra",
+      "items": [
+        {
+          "q": "Är wrnty gratis?",
+          "a": "Upp till två saker är gratis – med foton av kvitton, produktuppgifter, kategorier och påminnelse innan garantin går ut. Premium är ett engångsköp utan prenumeration: obegränsat antal saker, valfri tid för varje påminnelse, iCloud-synkronisering, PDF-export samt delning och utskrift."
+        },
+        {
+          "q": "Är Premium verkligen ett engångsköp?",
+          "a": "Ja. Du betalar en gång, och sedan är Premium ditt. Det finns ingen månadsavgift, ingen förnyelse och ingen provperiod som i smyg blir en prenumeration. App Store visar aktuellt pris."
+        },
+        {
+          "q": "Behöver jag skapa ett konto?",
+          "a": "Nej. Det finns ingen registrering och ingen inloggning. Dina saker stannar på din enhet. Med Premium kan du slå på synkning via ditt eget iCloud – någon annanstans hamnar de inte."
+        },
+        {
+          "q": "Läser wrnty av kvittot automatiskt?",
+          "a": "Nej. Du skriver själv in produkt, butik, inköpsdatum och garantitid och bifogar ett foto eller en PDF av kvittot. Det tar under en minut per sak, och du vet exakt vad som är sparat."
+        },
+        {
+          "q": "Kan jag spara digitala kvitton och fakturor från nätbutiker?",
+          "a": "Ja. Får du kvittot eller fakturan som PDF bifogar du den bara till produkten i wrnty. Då ligger den tillsammans med inköpsdatum och garanti, och du slipper leta i inkorgen när du väl behöver den."
+        },
+        {
+          "q": "Ska jag ändå spara papperskvittot?",
+          "a": "Ja. Fotot håller datum och uppgifter läsbara och alltid nära till hands, men vissa tillverkares garantivillkor kräver originalkvittot. Lägg originalet i en pärm – wrnty ser till att du vet när du behöver det."
+        },
+        {
+          "q": "Vilka enheter fungerar wrnty på?",
+          "a": "På iPhone med iOS 17 eller senare. Med Premium följer dina saker med via ditt eget iCloud, till exempel när du byter till en ny iPhone. Det finns ingen version för Android eller webben. Hur vi hanterar data står i vår <a href=\"/privacy-policy.html\" hreflang=\"en\">integritetspolicy (på engelska)</a>.",
+          "schema": "På iPhone med iOS 17 eller senare. Med Premium följer dina saker med via ditt eget iCloud, till exempel när du byter till en ny iPhone. Det finns ingen version för Android eller webben."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "Nästa datum du missar<br>kan bli dyrt.",
+      "p": "Eller så blir det reklamationen du klarar utan att leta – för att wrnty höll koll på datumet. Lägg till din första produkt och se själv."
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "modified": "2026-12-12",
+  "date": {
+    "months": [
+      "januára",
+      "februára",
+      "marca",
+      "apríla",
+      "mája",
+      "júna",
+      "júla",
+      "augusta",
+      "septembra",
+      "októbra",
+      "novembra",
+      "decembra"
+    ],
+    "pattern": "{d}. {month} {y}"
+  },
+  "strings": {
+    "skip": "Preskočiť na obsah",
+    "menu": "Menu",
+    "nav_features": "Funkcie",
+    "nav_how": "Ako to funguje",
+    "nav_pricing": "Cenník",
+    "nav_blog": "Blog",
+    "nav_faq": "Otázky",
+    "nav_get_app": "Stiahnuť aplikáciu",
+    "nav_cta": "Stiahnuť wrnty",
+    "crumb_home": "Domov",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min čítania",
+    "read_it": "Čítať →",
+    "by": "Autor:",
+    "edited_by": "Redakcia:",
+    "all_posts": "← Všetky články",
+    "cta_title": "Neplaťte za opravu, ktorú mala pokryť záruka",
+    "cta_text": "wrnty drží všetky záruky a účtenky na jednom mieste a ozve sa skôr, než niektorá z nich vyprší. Platíte raz, žiadne predplatné.",
+    "badge_aria": "Stiahnuť wrnty v App Store",
+    "badge_alt": "Stiahnuť v App Store",
+    "keep_reading": "Čítajte ďalej",
+    "common_questions": "Časté otázky",
+    "sources": "Zdroje",
+    "footer_about": "Všetky záruky, účtenky a dátumy vypršania na jednom mieste – aby ste pri poruche reklamovali a neplatili dvakrát. Jednorazový nákup, bez účtu. Vyvíja dánska spoločnosť 12F ApS.",
+    "footer_product": "Aplikácia",
+    "footer_more": "Viac",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "RSS kanál",
+    "footer_about_link": "O nás (po anglicky)",
+    "footer_warranty": "Záruky výrobcov (po anglicky)",
+    "footer_rights": "Vaše práva (po anglicky)",
+    "footer_tools": "Nástroje zadarmo (po anglicky)",
+    "footer_contact": "Kontakt (po anglicky)",
+    "footer_privacy": "Ochrana súkromia (po anglicky)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Dánsko · v súlade s GDPR",
+    "footer_req": "Vyžaduje iOS 17 alebo novší · iPhone",
+    "lang_switch": "Jazyk",
+    "blog_name": "Blog wrnty",
+    "blog_desc": "Praktické rady o zárukách, účtenkách a rozumnom nakupovaní.",
+    "feed_desc": "Praktické rady o zárukách, účtenkách a rozumnom nakupovaní – od tvorcov wrnty.",
+    "redirect_title": "Tento článok sa presťahoval",
+    "tag_warranty-tips": "Rady k záruke",
+    "tag_organizing": "Poriadok v dokladoch",
+    "tag_buying-guides": "Rady pri nákupe"
+  },
+  "landing": {
+    "meta_title": "Aplikácia na záruky a účtenky pre iPhone | wrnty",
+    "description": "Majte záruky a účtenky v iPhone, dostaňte pripomienku skôr, než záruka skončí, a exportujte PDF na reklamáciu. Jednorazový nákup, bez účtu.",
+    "keywords": "aplikácia na záruky, účtenky, bloček, záručný list, pripomienka záruky, doklad o kúpe, reklamácia, iPhone",
+    "og_title": "wrnty – keď sa niečo pokazí, účtenka už čaká.",
+    "og_description": "Záruky, účtenky a dátumy vypršania na jednom mieste v iPhone, pripomienka pred koncom záruky a PDF na reklamáciu. Jednorazový nákup, žiadne predplatné.",
+    "og_image_alt": "wrnty – aplikácia na záruky a účtenky pre iPhone",
+    "schema": {
+      "app_name": "Wrnty: Záruky a Účtenky",
+      "description": "Záruky a účtenky v iPhone, pripomienka pred vypršaním záruky a export do PDF na reklamáciu. Jednorazový nákup, žiadne predplatné. Údaje zostávajú vo vašom zariadení.",
+      "feature_list": "Sledovanie záruk, ukladanie účteniek a dokladov, pripomienky vypršania, widgety na ploche a zamknutej obrazovke, export do PDF na reklamáciu, synchronizácia iCloud, vyhľadávanie Spotlight, údaje uložené v zariadení",
+      "requirements": "iOS 17 alebo novší, iPhone",
+      "currency": "EUR",
+      "offer_description": "Zadarmo do 2 položiek, s pripomienkami vypršania. Premium je jednorazový nákup: neobmedzený počet položiek, výber času každej pripomienky, synchronizácia iCloud, export do PDF, zdieľanie a tlač.",
+      "webpage_name": "wrnty – aplikácia na záruky pre iPhone"
+    },
+    "nav_label": "Hlavné menu",
+    "hero": {
+      "h1": "Keď sa niečo pokazí,<br><span class=\"mark\">účtenka už čaká.</span>",
+      "sub": "wrnty je aplikácia na záruky pre iPhone: účtenka, dátum nákupu a dĺžka záruky na jednom mieste, pripomienka skôr, než záruka skončí – a všetko poruke, keď idete s reklamáciou do obchodu.",
+      "secondary": {
+        "href": "#blocek",
+        "text": "Prečo na tom záleží ↓"
+      },
+      "trust": [
+        "Jednorazový nákup, žiadne predplatné",
+        "Bez účtu",
+        "Údaje zostávajú vo vašom zariadení"
+      ],
+      "shots_label": "Snímky obrazovky aplikácie wrnty",
+      "alt_detail": "Detail iPhonu 15 Pro: obchod, cena, dátum nákupu, záruka 24 mesiacov a zostávajúci čas",
+      "alt_list": "Zoznam záruk v aplikácii wrnty s celkovou hodnotou vecí v záruke a štyrmi aktívnymi položkami",
+      "alt_reminder": "Oznámenie na zamknutej obrazovke: záruka na iPhone 15 Pro čoskoro vyprší, na reklamáciu je ešte čas"
+    },
+    "strip": {
+      "label": "V skratke",
+      "items": [
+        [
+          "Jednorazovo",
+          "zaplatíte raz, žiadne predplatné"
+        ],
+        [
+          "Bez účtu",
+          "bez registrácie a prihlasovania"
+        ],
+        [
+          "Žiadne",
+          "reklamy, sledovanie ani predaj údajov"
+        ],
+        [
+          "Po slovensky",
+          "a v ďalších 45 jazykoch"
+        ]
+      ]
+    },
+    "know": {
+      "id": "blocek",
+      "eyebrow": "Prečo na tom záleží",
+      "h2": "Oprava, ktorú zaplatíte, <span class=\"mark\">hoci záruka ešte platí</span>",
+      "lede": "Reklamácia málokedy stroskotá na samotnej záruke. Stroskotá na dátume, ktorý si nikto nepamätá, a na bločku, ktorý sa nedá nájsť.",
+      "cards": [
+        {
+          "label": "Bloček",
+          "h3": "Bloček vybledne",
+          "p": "Pokladničné bločky sa väčšinou tlačia na termopapier, ktorý časom bledne – v teple a na svetle ešte rýchlejšie. Vďaka fotke z dňa nákupu zostane dátum aj suma čitateľná. Originál si aj tak odložte – niektoré záruky ho vyžadujú."
+        },
+        {
+          "label": "Záručný list",
+          "h3": "Záručný list zostane v krabici",
+          "p": "K mnohým spotrebičom dostanete záručný list, často s miestom na pečiatku predajne a dátum predaja. Skončí v krabici alebo v zásuvke s návodmi – a potrebujete ho práve vtedy, keď si nikto nepamätá, kde je."
+        },
+        {
+          "label": "Nákupy cez internet",
+          "h3": "Faktúra niekde v e-maile",
+          "p": "Pri nákupe v e-shope je dokladom o kúpe zvyčajne faktúra alebo potvrdenie objednávky v e-maile. Po dvoch rokoch ju v schránke plnej newsletterov hľadáte len ťažko. Uložte si PDF hneď k produktu."
+        }
+      ],
+      "nudge": "Čo hovorí právo EÚ, stručne a so zdrojmi: <a href=\"/rights/eu/\" hreflang=\"en\">Spotrebiteľské práva v EÚ (po anglicky) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funkcie",
+      "h2": "Všetko, čo záruka potrebuje, <span class=\"underline-doodle\">a nič navyše</span>",
+      "lede": "Šanón s bločkami funguje, kým sa oň staráte a včas doň nazriete. To druhé za vás urobí wrnty.",
+      "cards": [
+        {
+          "h3": "Pripomienka pred vypršaním",
+          "p": "Zadajte dátum nákupu a dĺžku záruky, wrnty z nich vypočíta dátum vypršania a s predstihom vám pošle oznámenie, aby ste stihli reklamovať, kým záruka platí. Čo vyprší najskôr, ukážu aj widgety na ploche a zamknutej obrazovke."
+        },
+        {
+          "h3": "Účtenka na jedno ťuknutie",
+          "p": "Odfoťte bloček, faktúru, záručný list aj typový štítok. Pridať môžete aj PDF, napríklad faktúru z e-shopu."
+        },
+        {
+          "h3": "Zaplatíte raz. A hotovo.",
+          "p": "Žiadny paušál, žiadne obnovovanie, žiadna skúšobná verzia, ktorá sa potichu zmení na predplatné. Premium si kúpite raz a zostane vaše."
+        },
+        {
+          "h3": "Vaše údaje zostávajú u vás",
+          "p": "Bez účtu a registrácie. Vaše položky sú vo vašom zariadení a s Premium sa synchronizujú iba cez váš vlastný iCloud – nikam inam."
+        }
+      ],
+      "more_sep": " – ",
+      "more": [
+        [
+          "Pripomienky vypršania",
+          "s Premium si vyberiete, kedy prídu"
+        ],
+        [
+          "Účtenky a doklady",
+          "fotka alebo PDF priamo pri produkte"
+        ],
+        [
+          "Export do PDF",
+          "prehľadný súpis pre obchod alebo poisťovňu"
+        ],
+        [
+          "Synchronizácia iCloud",
+          "váš zoznam vo vašom iCloude, aj na ďalšom iPhone"
+        ],
+        [
+          "Widgety",
+          "čo vyprší najskôr, na ploche aj na zamknutej obrazovke"
+        ],
+        [
+          "Vyhľadávanie Spotlight",
+          "otvorte produkt priamo z vyhľadávania v iOS"
+        ],
+        [
+          "Kategórie, značky a sériové čísla",
+          "usporiadané tak, ako nakupujete"
+        ],
+        [
+          "Tmavý režim a VoiceOver",
+          "natívna aplikácia pre iOS, navrhnutá s ohľadom na prístupnosť"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "Ako to funguje",
+      "h2": "Tri kroky. Potom na to môžete <span class=\"mark\">zabudnúť</span>.",
+      "steps": [
+        {
+          "badge": "Pridať",
+          "h3": "Odfoťte bloček, zadajte dátum",
+          "p": "Zadajte produkt, obchod, dátum nákupu a dĺžku záruky a pridajte fotku účtenky. Bežné dĺžky záruky vyberiete jedným ťuknutím. Aplikácia účtenku za vás nečíta – preto presne viete, čo je uložené.",
+          "alt": "Formulár „Pridať záručnú položku“ s fotkou produktu, názvom, značkou, obchodom, dátumom nákupu a cenou"
+        },
+        {
+          "badge": "Pripomienka",
+          "h3": "wrnty stráži dátum",
+          "p": "Skôr než záruka vyprší, príde oznámenie. Žiadne pripomienky v kalendári, ktoré si musíte nastaviť sami, a žiadne „veď sme to kúpili len minulý rok“.",
+          "alt": "Oznámenie na zamknutej obrazovke: záruka čoskoro vyprší"
+        },
+        {
+          "badge": "Reklamácia",
+          "h3": "Všetko pripravené na reklamáciu",
+          "p": "Jedno ťuknutie ukáže účtenku, sériové číslo a dátumy – alebo exportujte PDF pre obchod či poisťovňu.",
+          "alt": "Obrazovka „Exportovať do PDF“ s náhľadom podrobností položky, fotiek produktu a fotiek účteniek"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "Na prvý pohľad",
+      "h2": "Čo vyprší, uvidíte <span class=\"underline-doodle\">bez otvárania aplikácie</span>",
+      "lede": "Na záruky nemusíte myslieť – iba keď sa to oplatí.",
+      "items": [
+        [
+          "Widgety na ploche a zamknutej obrazovke",
+          "Čo vyprší najskôr a koľko dní zostáva."
+        ],
+        [
+          "Celková hodnota na prvý pohľad",
+          "Akú hodnotu majú vaše veci, ktoré sú práve v záruke – produkt po produkte."
+        ],
+        [
+          "Poradie podľa vás",
+          "Podľa dátumu vypršania, ceny, dátumu nákupu alebo názvu – čo čoskoro vyprší, je navrchu."
+        ]
+      ],
+      "alt_widget": "Widget na ploche so zárukami, ktoré vypršia najskôr, a zostávajúcim časom",
+      "alt_list": "Zoznam záruk s celkovou hodnotou a stavom každej položky"
+    },
+    "privacy": {
+      "eyebrow": "Súkromie",
+      "h2": "Súkromie od začiatku, <span class=\"underline-doodle\">nie až v nastaveniach</span>",
+      "lede": "Z účteniek je vidieť, čo máte a koľko to stálo. wrnty s nimi zaobchádza s náležitou opatrnosťou.",
+      "items": [
+        [
+          "Bez účtu a registrácie",
+          "Nič na zakladanie, nič na zapamätanie, nič, čo by sa dalo hacknúť."
+        ],
+        [
+          "Zostáva v zariadení",
+          "Uložené lokálne, synchronizované iba cez váš súkromný iCloud."
+        ],
+        [
+          "Bez reklám, sledovania a predaja údajov",
+          "Prípadné štatistiky sú anonymné a vypnete ich jedným ťuknutím. Vytvorené v EÚ, v súlade s GDPR."
+        ]
+      ],
+      "note": "Aplikáciu vyvíja dánska spoločnosť <strong>12F ApS</strong> (CVR 45362957) a za každým slovom na tejto stránke stojí <a href=\"/about.html\" hreflang=\"en\">konkrétny človek (stránka po anglicky)</a>. Nezobrazujeme reklamy, nepredávame údaje a nezverejňujeme vymyslené recenzie.",
+      "alt": "Obrazovka súkromia: bez účtu a registrácie, údaje zostávajú v zariadení, súkromná synchronizácia iCloud, bez reklám a sledovania"
+    },
+    "compare": {
+      "eyebrow": "Rozdiel",
+      "h2": "Zásuvka s bločkami verzus wrnty",
+      "lede": "Odložené bločky pomôžu, len keď sa dajú nájsť – a keď dátum poznáte skôr, než uplynie.",
+      "caption": "Ručné uchovávanie záruk v porovnaní s wrnty",
+      "col_manual": "Ručne",
+      "col_us": "S wrnty",
+      "rows": [
+        [
+          "Nájsť účtenku po 20 mesiacoch",
+          "Zásuvka, šanón, e-mailová schránka",
+          "Jedno ťuknutie na produkt"
+        ],
+        [
+          "Vedieť, kedy záruka končí",
+          "Zistíte to, keď už je neskoro",
+          "Pripomienka pred vypršaním"
+        ],
+        [
+          "Čitateľná účtenka",
+          "Blednúci termopapier",
+          "Fotka z dňa nákupu"
+        ],
+        [
+          "Podklady na reklamáciu",
+          "Dúfať, že sa všetko zachovalo",
+          "PDF za pár sekúnd"
+        ],
+        [
+          "Koľko to stojí",
+          "Občas oprava, ktorá mohla byť zadarmo",
+          "Jeden jednorazový nákup"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Cenník",
+      "h2": "Začnite zadarmo. Keď budete chcieť viac, zaplatíte raz.",
+      "lede": "Na začiatok žiadna karta a žiadne odpočítavanie dní. Na Premium prejdite, až keď vám dve položky prestanú stačiť.",
+      "free": {
+        "name": "Bezplatná verzia",
+        "price": "Zadarmo",
+        "note": "Stačí na dve veci, na ktorých vám záleží najviac.",
+        "items": [
+          "Až 2 položky",
+          "Fotky účteniek a dokladov o kúpe",
+          "Podrobnosti produktu, sériové čísla a kategórie",
+          "Pripomienka vypršania pre každú položku",
+          "Triedenie podľa značky, kategórie a dátumu"
+        ],
+        "cta": "Začať zadarmo"
+      },
+      "premium": {
+        "flag": "Jednorazovo",
+        "name": "Premium",
+        "price": "Zaplatíte raz",
+        "note": "Kúpite raz a máte navždy. Nikdy žiadne predplatné.",
+        "items": [
+          "Neobmedzený počet položiek",
+          "Vyberiete si, kedy príde každá pripomienka",
+          "Export do PDF na reklamáciu",
+          "Synchronizácia iCloud, zdieľanie a tlač"
+        ],
+        "cta": "Stiahnuť wrnty"
+      },
+      "footnote": "Premium je jednorazový nákup v aplikácii – aktuálnu cenu ukazuje App Store. Nikdy žiadne predplatné."
+    },
+    "faq": {
+      "eyebrow": "Otázky",
+      "h2": "Úprimné otázky",
+      "items": [
+        {
+          "q": "Je wrnty zadarmo?",
+          "a": "Dve položky si pridáte zadarmo – s fotkami účteniek, podrobnosťami produktu, kategóriami a pripomienkou vypršania ku každej z nich. Premium je jednorazový nákup bez predplatného: neobmedzený počet položiek, výber času každej pripomienky, synchronizácia iCloud, export do PDF, zdieľanie a tlač."
+        },
+        {
+          "q": "Je Premium naozaj jednorazový nákup?",
+          "a": "Áno. Zaplatíte raz a Premium je vaše. Žiadne mesačné poplatky, žiadne obnovovanie a žiadna skúšobná verzia, ktorá sa potichu zmení na predplatné. Aktuálnu cenu ukazuje App Store."
+        },
+        {
+          "q": "Potrebujem účet?",
+          "a": "Nie. Nie je tu registrácia ani prihlasovanie. Vaše položky zostávajú v zariadení. S Premium ich môžete synchronizovať cez svoj vlastný iCloud – a nikam inam."
+        },
+        {
+          "q": "Číta wrnty účtenky automaticky?",
+          "a": "Nie. Produkt, obchod, dátum nákupu a dĺžku záruky zadáte sami a pripojíte fotku alebo PDF účtenky. Na jednu položku to trvá menej ako minútu a presne viete, čo je uložené."
+        },
+        {
+          "q": "Oplatí sa papierový bloček aj tak odložiť?",
+          "a": "Áno. Vďaka fotke sú dátum a podrobnosti čitateľné a vždy poruke, no záručné podmienky niektorých výrobcov vyžadujú originál dokladu o kúpe. Originál nechajte v šanóne – a wrnty vám včas pripomenie, že záruka končí."
+        },
+        {
+          "q": "Na akých zariadeniach wrnty funguje?",
+          "a": "Na iPhone s iOS 17 alebo novším. S Premium sa položky cez váš iCloud presunú s vami, napríklad na nový iPhone. Verzia pre Android ani webová verzia neexistuje. Ako spracúvame údaje, opisujú <a href=\"/privacy-policy.html\" hreflang=\"en\">zásady ochrany súkromia (po anglicky)</a>.",
+          "schema": "Na iPhone s iOS 17 alebo novším. S Premium sa položky cez váš iCloud presunú s vami, napríklad na nový iPhone. Verzia pre Android ani webová verzia neexistuje."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "Ďalší zmeškaný termín<br>môže vyjsť draho.",
+      "p": "Alebo to bude reklamácia bez hľadania – lebo aplikácia za vás potichu rátala dni. Pridajte jeden produkt a vyskúšajte, ako to funguje."
+    }
+  }
+}

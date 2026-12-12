@@ -1,0 +1,373 @@
+{
+  "modified": "2026-12-12",
+  "date": {
+    "months": [
+      "ianuarie",
+      "februarie",
+      "martie",
+      "aprilie",
+      "mai",
+      "iunie",
+      "iulie",
+      "august",
+      "septembrie",
+      "octombrie",
+      "noiembrie",
+      "decembrie"
+    ],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Treci la conținut",
+    "menu": "Meniu",
+    "nav_features": "Funcții",
+    "nav_how": "Cum funcționează",
+    "nav_pricing": "Prețuri",
+    "nav_blog": "Blog",
+    "nav_faq": "Întrebări",
+    "nav_get_app": "Descarcă aplicația",
+    "nav_cta": "Descarcă wrnty",
+    "crumb_home": "Acasă",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min de lectură",
+    "read_it": "Citește articolul →",
+    "by": "De",
+    "edited_by": "Revizuit de",
+    "all_posts": "← Toate articolele",
+    "cta_title": "Nu mai plăti reparații care erau încă în garanție",
+    "cta_text": "wrnty ține toate garanțiile și bonurile într-un singur loc și îți amintește înainte să expire vreuna. Plată unică, fără abonament.",
+    "badge_aria": "Descarcă wrnty din App Store",
+    "badge_alt": "Descarcă din App Store",
+    "keep_reading": "Mai citește",
+    "common_questions": "Întrebări frecvente",
+    "sources": "Sursele noastre",
+    "footer_about": "Toate garanțiile, bonurile și datele de expirare într-un singur loc, ca atunci când se strică ceva să folosești garanția în loc să plătești de două ori. Plată unică, fără cont. Creată de 12F ApS, în Danemarca.",
+    "footer_product": "Aplicația",
+    "footer_more": "Mai mult",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Flux RSS",
+    "footer_about_link": "Despre noi (în engleză)",
+    "footer_warranty": "Garanțiile producătorilor (în engleză)",
+    "footer_rights": "Drepturile tale (în engleză)",
+    "footer_tools": "Instrumente gratuite (în engleză)",
+    "footer_contact": "Contact (în engleză)",
+    "footer_privacy": "Politica de confidențialitate (în engleză)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Danemarca · Conform GDPR",
+    "footer_req": "Necesită iOS 17 sau o versiune ulterioară · iPhone",
+    "lang_switch": "Limbă",
+    "blog_name": "Blogul wrnty",
+    "blog_desc": "Sfaturi practice despre garanții, bonuri și cumpărături făcute cu cap.",
+    "feed_desc": "Sfaturi practice despre garanții, bonuri și cumpărături făcute cu cap, de la echipa wrnty.",
+    "redirect_title": "Acest articol s-a mutat",
+    "tag_warranty-tips": "Sfaturi despre garanție",
+    "tag_organizing": "Ordine în acte",
+    "tag_buying-guides": "Ghiduri de cumpărare"
+  },
+  "landing": {
+    "meta_title": "Aplicație pentru garanții și bonuri pe iPhone | wrnty",
+    "description": "Păstrează garanțiile și bonurile pe iPhone, primește un memento înainte să expire fiecare și exportă un PDF pentru service. Plată unică, fără cont.",
+    "keywords": "aplicație garanție, bon fiscal, certificat de garanție, expirare garanție, memento garanție, dovada cumpărării, factură, service, iPhone",
+    "og_title": "wrnty — când se strică, bonul e deja la tine.",
+    "og_description": "Garanții, bonuri și date de expirare într-un singur loc pe iPhone, un memento înainte să expire fiecare și un PDF pentru service. Plată unică, fără abonament.",
+    "og_image_alt": "wrnty — aplicația pentru garanții și bonuri pe iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garanții și Bonuri",
+      "description": "Păstrează garanțiile și bonurile pe iPhone, primește un memento înainte să expire fiecare și exportă un PDF când apelezi la garanție. Plată unică, fără abonament. Datele tale rămân pe dispozitiv.",
+      "feature_list": "Evidența garanțiilor, păstrarea bonurilor și a documentelor, mementouri de expirare, widgeturi pentru ecranul principal și ecranul de blocare, export PDF pentru service, sincronizare iCloud, căutare Spotlight, date stocate pe dispozitiv",
+      "requirements": "iOS 17 sau o versiune ulterioară, iPhone",
+      "currency": "RON",
+      "offer_description": "Gratuit pentru până la 2 articole, cu un memento de expirare pentru fiecare. Premium este o achiziție unică: articole nelimitate, mementouri când alegi tu, sincronizare iCloud, export PDF, partajare și imprimare.",
+      "webpage_name": "wrnty — aplicația pentru garanții pe iPhone"
+    },
+    "nav_label": "Meniu principal",
+    "hero": {
+      "h1": "Când se strică,<br><span class=\"mark\">bonul e deja la tine.</span>",
+      "sub": "wrnty este aplicația pentru garanții pe iPhone: bonul, data achiziției și durata garanției într-un singur loc, un memento înainte să expire garanția și totul la îndemână când te întorci la magazin sau suni la service.",
+      "secondary": {
+        "href": "#de-ce",
+        "text": "De ce contează ↓"
+      },
+      "trust": [
+        "Plată unică, fără abonament",
+        "Fără cont",
+        "Datele tale rămân pe dispozitiv"
+      ],
+      "shots_label": "Capturi de ecran wrnty",
+      "alt_detail": "Fișa unui iPhone 15 Pro cu magazinul, prețul, data achiziției, o garanție de 24 de luni și timpul rămas",
+      "alt_list": "Lista de garanții din wrnty, cu valoarea totală aflată în garanție și patru articole active",
+      "alt_reminder": "Notificare pe ecranul de blocare: garanția pentru iPhone 15 Pro expiră curând, mai e timp să o folosești"
+    },
+    "strip": {
+      "label": "Pe scurt",
+      "items": [
+        [
+          "Plată unică",
+          "niciodată abonament"
+        ],
+        [
+          "Fără cont",
+          "fără înregistrare, fără autentificare"
+        ],
+        [
+          "Zero",
+          "reclame, urmărire sau vânzare de date"
+        ],
+        [
+          "Română",
+          "și încă 45 de limbi"
+        ]
+      ]
+    },
+    "know": {
+      "id": "de-ce",
+      "eyebrow": "De ce contează",
+      "h2": "Reparația pe care o plătești <span class=\"mark\">deși erai încă în garanție</span>",
+      "lede": "O garanție se pierde rar pe fond. Se pierde din cauza unei date pe care n-a notat-o nimeni și a unui bon pe care nu-l mai găsește nimeni.",
+      "cards": [
+        {
+          "label": "Bonul fiscal",
+          "h3": "Se șterge în sertar",
+          "p": "Bonul fiscal e tipărit pe hârtie termică: cu căldura și timpul se decolorează până nu se mai citește nimic, mai ales dacă stă în portofel. Pentru o cumpărătură care contează, fă-i o poză chiar în ziua achiziției. Păstrează și originalul: condițiile unor garanții îl cer."
+        },
+        {
+          "label": "Comanda online",
+          "h3": "Factura se pierde prin e-mailuri",
+          "p": "Când cumperi online, dovada achiziției e factura: un PDF atașat la e-mailul de confirmare sau descărcat din contul tău de client. Peste doi ani trebuie să găsești e-mailul potrivit sau parola potrivită. Atașeaz-o articolului în wrnty imediat ce primești coletul."
+        },
+        {
+          "label": "Certificatul de garanție",
+          "h3": "Scrie durata, nu și data de final",
+          "p": "Certificatul de garanție, de multe ori completat și ștampilat de magazin, îți spune cât timp e acoperit produsul, nu până când. Socoteala o faci tu, de la data de pe bon. Cine știe când expiră garanția la frigider sau la căști? Întrebarea apare mereu în ziua în care se strică."
+        }
+      ],
+      "nudge": "Ce spune legea în UE, pe scurt și cu surse: <a href=\"/rights/eu/\" hreflang=\"en\">Drepturile tale privind garanția în UE (în engleză) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funcții",
+      "h2": "Tot ce îi trebuie unei garanții, <span class=\"underline-doodle\">nimic în plus</span>",
+      "lede": "Un dosar cu bonuri funcționează, dacă îl ții la zi și te uiți în el la timp. wrnty se ocupă de a doua parte.",
+      "cards": [
+        {
+          "h3": "Un memento înainte de expirare",
+          "p": "Introduci data achiziției și durata garanției, iar wrnty calculează când expiră și te anunță din timp printr-o notificare. Widgeturile îți arată următoarea expirare pe ecranul principal și pe ecranul de blocare. Așa apelezi la garanție cât timp e încă valabilă."
+        },
+        {
+          "h3": "Bonul, mereu la îndemână",
+          "p": "Fotografiază bonul, factura, certificatul de garanție și eticheta cu seria produsului. Merg și fișierele PDF, cum ar fi factura de la un magazin online."
+        },
+        {
+          "h3": "Plătești o dată. Gata.",
+          "p": "Fără taxă lunară, fără reînnoire, fără perioadă de probă care se transformă pe tăcute în abonament. Cumperi Premium o singură dată și rămâne al tău."
+        },
+        {
+          "h3": "Datele tale rămân ale tale",
+          "p": "Fără cont, fără înregistrare. Articolele tale stau pe dispozitivul tău; cu Premium, se sincronizează doar prin propriul tău iCloud, nicăieri altundeva."
+        }
+      ],
+      "more_sep": " — ",
+      "more": [
+        [
+          "Mementouri de expirare",
+          "câte unul pentru fiecare articol; cu Premium alegi tu când sosesc"
+        ],
+        [
+          "Bonuri și documente",
+          "poze și PDF-uri, câte îi trebuie fiecărui articol"
+        ],
+        [
+          "Export PDF",
+          "un dosar clar pentru magazin, service sau asigurator"
+        ],
+        [
+          "Sincronizare iCloud",
+          "cu Premium, lista ta prin propriul iCloud, și pe următorul iPhone"
+        ],
+        [
+          "Widgeturi",
+          "ce expiră primul, pe ecranul principal și pe cel de blocare"
+        ],
+        [
+          "Căutare Spotlight",
+          "deschizi un produs direct din căutarea iOS"
+        ],
+        [
+          "Categorii, mărci și numere de serie",
+          "organizate cum îți convine"
+        ],
+        [
+          "Mod întunecat și VoiceOver",
+          "o aplicație iOS nativă, gândită să fie accesibilă"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "Cum funcționează",
+      "h2": "Trei pași. Apoi <span class=\"mark\">nu mai e nevoie să te gândești</span>.",
+      "steps": [
+        {
+          "badge": "Adaugă",
+          "h3": "Faci poză bonului, notezi data",
+          "p": "Scrii produsul, magazinul, data achiziției și durata garanției, apoi adaugi o poză a bonului. Duratele obișnuite se aleg dintr-o atingere. Aplicația nu citește bonul în locul tău, așa că știi exact ce e salvat.",
+          "alt": "Formularul „Adaugă articol cu garanție” cu fotografia produsului, numele, marca, magazinul, data achiziției și prețul"
+        },
+        {
+          "badge": "Primești alerta",
+          "h3": "wrnty urmărește data",
+          "p": "Înainte să expire garanția, primești o notificare. Fără mementouri puse de mână în calendar și fără „parcă l-am cumpărat anul trecut, nu?”.",
+          "alt": "Notificare pe ecranul de blocare: o garanție expiră curând"
+        },
+        {
+          "badge": "Folosește garanția",
+          "h3": "Totul pregătit pentru service",
+          "p": "O atingere și ai bonul, seria și datele în față, sau exporți un PDF pentru magazin ori pentru asigurator.",
+          "alt": "Ecranul „Exportă în PDF” cu previzualizarea detaliilor articolului, a fotografiilor produsului și a fotografiilor bonului"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "Dintr-o privire",
+      "h2": "Ce expiră curând, <span class=\"underline-doodle\">fără să deschizi aplicația</span>",
+      "lede": "N-ar trebui să te gândești la garanții. Doar atunci când merită.",
+      "items": [
+        [
+          "Widgeturi pe ecranul principal și pe cel de blocare",
+          "Următoarea garanție care expiră și câte zile mai sunt."
+        ],
+        [
+          "Totalul dintr-o privire",
+          "Cât valorează acum tot ce e încă în garanție, articol cu articol."
+        ],
+        [
+          "Ordonate cum vrei tu",
+          "După nume, expirare, magazin, data achiziției, preț sau marcă. Când le ordonezi după expirare, sus apare ce expiră primul."
+        ]
+      ],
+      "alt_widget": "Widget pe ecranul principal cu următoarele garanții care expiră și timpul rămas",
+      "alt_list": "Lista de garanții cu valoarea totală și starea fiecărui articol"
+    },
+    "privacy": {
+      "eyebrow": "Confidențialitate",
+      "h2": "Privată din start, <span class=\"underline-doodle\">nu dintr-o setare</span>",
+      "lede": "Bonurile tale arată ce ai și cât ai plătit. wrnty le tratează ca atare.",
+      "items": [
+        [
+          "Fără cont, fără înregistrare",
+          "Nimic de creat, nimic de ținut minte, nimic de spart."
+        ],
+        [
+          "Totul rămâne pe dispozitiv",
+          "Stocat local; cu Premium, sincronizat doar prin iCloud-ul tău personal."
+        ],
+        [
+          "Fără reclame, urmărire sau vânzare de date",
+          "Statisticile de utilizare sunt opționale, anonime și pot fi dezactivate. Creată în UE, conformă GDPR."
+        ]
+      ],
+      "note": "Creată în Danemarca de <strong>12F ApS</strong> (CVR 45362957), cu <a href=\"/about.html\" hreflang=\"en\">un om cu nume și prenume care răspunde de fiecare cuvânt de pe acest site (pagină în engleză)</a>. Nu avem reclame, nu vindem date și nu publicăm recenzii pe care nu le-am primit.",
+      "alt": "Ecranul de confidențialitate: fără cont sau înregistrare, datele rămân pe dispozitiv, sincronizare iCloud privată, fără reclame și fără urmărire"
+    },
+    "compare": {
+      "eyebrow": "Diferența",
+      "h2": "Sertarul cu bonuri sau wrnty",
+      "lede": "Bonurile păstrate te ajută doar dacă le găsești și dacă știi data înainte să treacă.",
+      "caption": "Evidența garanțiilor de mână, comparată cu wrnty",
+      "col_manual": "De mână",
+      "col_us": "Cu wrnty",
+      "rows": [
+        [
+          "Găsești bonul după 20 de luni",
+          "Sertar, dosar, căsuța de e-mail",
+          "O atingere pe articol"
+        ],
+        [
+          "Știi când expiră garanția",
+          "Afli abia după ce a expirat",
+          "Un memento înainte de expirare"
+        ],
+        [
+          "Un bon care se mai citește",
+          "Hârtie termică ce se șterge",
+          "O poză din ziua cumpărării"
+        ],
+        [
+          "Actele pentru service",
+          "Speri să fie toate încă acolo",
+          "Un PDF în câteva secunde"
+        ],
+        [
+          "Cât te costă",
+          "Din când în când, o reparație plătită degeaba",
+          "O singură achiziție, o dată pentru totdeauna"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Prețuri",
+      "h2": "Începi gratuit. Plătești o dată dacă vrei mai mult.",
+      "lede": "Fără card la început, fără numărătoare inversă. Treci la Premium doar când două articole nu-ți mai ajung.",
+      "free": {
+        "name": "Gratuit",
+        "price": "Gratuit",
+        "note": "Destul pentru cele două achiziții care contează cel mai mult pentru tine.",
+        "items": [
+          "Până la 2 articole",
+          "Poze cu bonuri și dovezi de cumpărare",
+          "Detaliile produsului, numere de serie și categorii",
+          "Memento de expirare pentru fiecare articol",
+          "Organizare după marcă, categorie și dată"
+        ],
+        "cta": "Începe gratuit"
+      },
+      "premium": {
+        "flag": "Plată unică",
+        "name": "Premium",
+        "price": "Plătești o dată",
+        "note": "Îl cumperi o dată și e al tău. Niciodată abonament.",
+        "items": [
+          "Articole nelimitate",
+          "Alegi când sosește fiecare memento",
+          "Export PDF pentru service",
+          "Sincronizare iCloud, partajare și imprimare"
+        ],
+        "cta": "Descarcă wrnty"
+      },
+      "footnote": "Premium este o achiziție unică în aplicație: App Store îți arată prețul actual. Niciodată abonament."
+    },
+    "faq": {
+      "eyebrow": "Întrebări",
+      "h2": "Întrebări firești",
+      "items": [
+        {
+          "q": "wrnty e gratuit?",
+          "a": "Da, pentru până la două articole, cu poze ale bonurilor, detaliile produsului, categorii și un memento de expirare pentru fiecare articol. Premium e o achiziție unică, fără abonament: articole nelimitate, mementouri când alegi tu, sincronizare iCloud, export PDF, partajare și imprimare."
+        },
+        {
+          "q": "Premium chiar se plătește o singură dată?",
+          "a": "Da. Plătești o dată și Premium e al tău. Fără taxă lunară, fără reînnoire și fără perioadă de probă care devine abonament. Prețul actual îl găsești în App Store."
+        },
+        {
+          "q": "Am nevoie de cont?",
+          "a": "Nu. Nu te înregistrezi și nu te autentifici nicăieri. Articolele tale rămân pe dispozitiv; cu Premium se sincronizează doar prin propriul tău iCloud, dacă activezi asta."
+        },
+        {
+          "q": "wrnty citește bonul automat?",
+          "a": "Nu. Scrii tu produsul, magazinul, data achiziției și durata garanției și atașezi o poză sau un PDF al bonului. Durează sub un minut pe articol și știi exact ce e salvat."
+        },
+        {
+          "q": "Mai trebuie să păstrez bonul de hârtie?",
+          "a": "Da. Poza păstrează data și detaliile lizibile și o ai mereu la tine, dar condițiile de garanție ale unor producători cer dovada de cumpărare în original. Ține originalul într-un dosar; wrnty îți amintește înainte să expire garanția."
+        },
+        {
+          "q": "Pe ce dispozitive merge wrnty?",
+          "a": "Pe iPhone, cu iOS 17 sau o versiune ulterioară. Cu Premium, articolele se sincronizează prin propriul tău iCloud și te urmează, de exemplu când treci pe un iPhone nou. Nu există versiune pentru Android și nici versiune web. Cum tratăm datele găsești în <a href=\"/privacy-policy.html\" hreflang=\"en\">politica de confidențialitate (în engleză)</a>.",
+          "schema": "Pe iPhone, cu iOS 17 sau o versiune ulterioară. Cu Premium, articolele se sincronizează prin propriul tău iCloud și te urmează, de exemplu când treci pe un iPhone nou. Nu există versiune pentru Android și nici versiune web."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "Următorul termen ratat<br>te poate costa scump.",
+      "p": "Sau poate fi reparația în garanție pe care o obții fără să cauți nimic, pentru că wrnty a numărat zilele în locul tău. Adaugă primul produs și vezi singur."
+    }
+  }
+}
