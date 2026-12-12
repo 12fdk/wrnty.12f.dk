@@ -117,13 +117,18 @@ The app itself is localised into 46 languages. Besides English, this site has a 
 - [हिन्दी](https://wrnty.12f.dk/hi/) — `hi`
 - [বাংলা](https://wrnty.12f.dk/bn/) — `bn`
 - [मराठी](https://wrnty.12f.dk/mr/) — `mr`
+- [தமிழ்](https://wrnty.12f.dk/ta/) — `ta`
 - [తెలుగు](https://wrnty.12f.dk/te/) — `te`
 - [ಕನ್ನಡ](https://wrnty.12f.dk/kn/) — `kn`
+- [മലയാളം](https://wrnty.12f.dk/ml/) — `ml`
+- [ไทย](https://wrnty.12f.dk/th/) — `th`
 - [Tiếng Việt](https://wrnty.12f.dk/vi/) — `vi`
 - [Bahasa Indonesia](https://wrnty.12f.dk/id/) — `id`
 - [Bahasa Melayu](https://wrnty.12f.dk/ms/) — `ms`
 - [日本語](https://wrnty.12f.dk/ja/) — `ja`
 - [한국어](https://wrnty.12f.dk/ko/) — `ko`
+- [简体中文](https://wrnty.12f.dk/zh-hans/) — `zh-Hans`
+- [繁體中文](https://wrnty.12f.dk/zh-hant/) — `zh-Hant`
 
 ## Deutsch
 
