@@ -1,7 +1,20 @@
 {
-  "modified": "2026-12-11",
+  "modified": "2026-12-12",
   "date": {
-    "months": ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos", "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"],
+    "months": [
+      "sausio",
+      "vasario",
+      "kovo",
+      "balandžio",
+      "gegužės",
+      "birželio",
+      "liepos",
+      "rugpjūčio",
+      "rugsėjo",
+      "spalio",
+      "lapkričio",
+      "gruodžio"
+    ],
     "pattern": "{y} m. {month} {d} d."
   },
   "strings": {
@@ -71,8 +84,15 @@
     "hero": {
       "h1": "Kai sugenda,<br><span class=\"mark\">čekis jau po ranka.</span>",
       "sub": "wrnty – garantijų programėlė „iPhone“ telefonui: čekis, pirkimo data ir garantijos trukmė vienoje vietoje, priminimas prieš garantijai baigiantis – ir viskas po ranka, kai nešate daiktą atgal į parduotuvę.",
-      "secondary": {"href": "#kodel", "text": "Kodėl tai svarbu ↓"},
-      "trust": ["Vienkartinis pirkimas, jokios prenumeratos", "Be paskyros", "Duomenys lieka jūsų įrenginyje"],
+      "secondary": {
+        "href": "#kodel",
+        "text": "Kodėl tai svarbu ↓"
+      },
+      "trust": [
+        "Vienkartinis pirkimas, jokios prenumeratos",
+        "Be paskyros",
+        "Duomenys lieka jūsų įrenginyje"
+      ],
       "shots_label": "wrnty ekrano nuotraukos (anglų k.)",
       "alt_detail": "„iPhone 15 Pro“ išsamios informacijos ekranas (anglų k.): parduotuvė, kaina, pirkimo data, 24 mėnesių garantija ir likęs laikas",
       "alt_list": "wrnty garantijų sąrašas (anglų k.) su bendra garantinių daiktų verte ir keturiais galiojančiais įrašais",
@@ -81,10 +101,22 @@
     "strip": {
       "label": "Trumpai",
       "items": [
-        ["Vienkartinis", "mokėjimas, niekada prenumerata"],
-        ["Be paskyros", "be registracijos ir prisijungimo"],
-        ["Nulis", "reklamų, sekimo ir duomenų pardavimo"],
-        ["Lietuviškai", "ir dar 45 kalbomis"]
+        [
+          "Vienkartinis",
+          "mokėjimas, niekada prenumerata"
+        ],
+        [
+          "Be paskyros",
+          "be registracijos ir prisijungimo"
+        ],
+        [
+          "Jokių",
+          "reklamų, sekimo ir duomenų pardavimo"
+        ],
+        [
+          "Lietuviškai",
+          "ir dar 45 kalbomis"
+        ]
       ]
     },
     "know": {
@@ -93,41 +125,104 @@
       "h2": "Remontas, už kurį mokate, <span class=\"mark\">nors garantija dar galioja</span>",
       "lede": "Pretenzija retai žlunga dėl pačios garantijos. Ji žlunga dėl datos, kurios niekas neprisimena, ir čekio, kurio niekas neranda.",
       "cards": [
-        {"label": "Kasos čekis", "h3": "Čekis išblunka", "p": "Kasos čekiai dažniausiai spausdinami ant terminio popieriaus, kuris nuo šilumos, šviesos ir laiko blunka. Nufotografavę čekį pirkimo dieną, išsaugosite įskaitomą datą ir sumą. Originalą vis tiek pasilikite: kai kurios garantijos jo reikalauja."},
-        {"label": "Garantinis talonas", "h3": "Talonas lieka dėžėje", "p": "Su daugeliu prietaisų gaunamas garantinis talonas, dažnai su parduotuvės antspaudu ir pardavimo data. Paskui jis lieka dėžėje arba stalčiuje tarp instrukcijų – ir kaip tik tada, kai jo prireikia, niekas neprisimena, kur jis."},
-        {"label": "Pirkiniai internetu", "h3": "Sąskaita paskęsta pašte", "p": "Perkant internetu sąskaita faktūra ir užsakymo patvirtinimas paprastai atkeliauja el. paštu, dažnai PDF formatu. Po dvejų metų juos sunku rasti tarp naujienlaiškių. Išsaugokite PDF iš karto prie prekės."}
+        {
+          "label": "Kasos čekis",
+          "h3": "Čekis išblunka",
+          "p": "Kasos čekiai dažniausiai spausdinami ant terminio popieriaus, kuris nuo šilumos, šviesos ir laiko blunka. Nufotografavę čekį pirkimo dieną, išsaugosite įskaitomą datą ir sumą. Originalą vis tiek pasilikite: kai kurios garantijos jo reikalauja."
+        },
+        {
+          "label": "Garantinis talonas",
+          "h3": "Talonas lieka dėžėje",
+          "p": "Su daugeliu prietaisų gaunamas garantinis talonas, dažnai su parduotuvės antspaudu ir pardavimo data. Paskui jis lieka dėžėje arba stalčiuje tarp instrukcijų – ir kaip tik tada, kai jo prireikia, niekas neprisimena, kur jis."
+        },
+        {
+          "label": "Pirkiniai internetu",
+          "h3": "Sąskaita paskęsta el. pašte",
+          "p": "Perkant internetu sąskaita faktūra ir užsakymo patvirtinimas paprastai atkeliauja el. paštu, dažnai PDF formatu. Po dvejų metų juos sunku rasti tarp naujienlaiškių. Išsaugokite PDF iš karto prie prekės."
+        }
       ],
       "nudge": "Ką sako ES teisė, trumpai ir su šaltiniais: <a href=\"/rights/eu/\" hreflang=\"en\">Jūsų garantinės teisės ES (anglų k.) →</a>"
     },
     "features": {
       "eyebrow": "Funkcijos",
       "h2": "Viskas, ko reikia garantijai, <span class=\"underline-doodle\">ir nieko nereikalingo</span>",
-      "lede": "Segtuvas su čekiais veikia tol, kol jį tvarkote ir laiku į jį pažvelgiate. Antrąją dalį wrnty atlieka už jus.",
+      "lede": "Segtuvas su čekiais padeda tik tol, kol jį tvarkote ir laiku į jį pažvelgiate. Antrąją dalį wrnty atlieka už jus.",
       "cards": [
-        {"h3": "Priminimas prieš pabaigą", "p": "Įveskite garantijos trukmę, ir wrnty laiku jus įspės, kad pretenziją pateiktumėte, kol garantija dar galioja. Valdikliai pradžios ir užrakinimo ekrane rodo, kas baigsis greičiausiai."},
-        {"h3": "Čekis vienu palietimu", "p": "Nufotografuokite čekį, sąskaitą faktūrą, garantinį taloną ir prietaiso duomenų lentelę. Tinka ir PDF, pavyzdžiui, internetinės parduotuvės sąskaita."},
-        {"h3": "Sumokate kartą. Ir viskas.", "p": "Jokio mėnesinio mokesčio, jokio atnaujinimo, jokio bandomojo laikotarpio, kuris tyliai virsta prenumerata. „Premium“ įsigyjate vieną kartą, ir jis lieka jūsų."},
-        {"h3": "Jūsų duomenys lieka jūsų", "p": "Be paskyros, be registracijos. Jūsų įrašai saugomi jūsų įrenginyje ir sinchronizuojami tik per jūsų pačių „iCloud“ – niekur kitur."}
+        {
+          "h3": "Priminimas prieš pabaigą",
+          "p": "Įveskite pirkimo datą ir garantijos trukmę – wrnty apskaičiuos pabaigos datą ir laiku atsiųs pranešimą, kad spėtumėte pateikti pretenziją, kol garantija dar galioja. Valdikliai pradžios ir užrakinimo ekrane rodo, kas baigsis greičiausiai."
+        },
+        {
+          "h3": "Čekis vienu palietimu",
+          "p": "Nufotografuokite čekį, sąskaitą faktūrą, garantinį taloną ir prietaiso duomenų lentelę. Galite pridėti ir PDF, pavyzdžiui, internetinės parduotuvės sąskaitą."
+        },
+        {
+          "h3": "Sumokate kartą. Ir viskas.",
+          "p": "Jokio mėnesinio mokesčio, jokio automatinio pratęsimo, jokio bandomojo laikotarpio, kuris tyliai virsta prenumerata. „Premium“ įsigyjate vieną kartą, ir jis lieka jūsų."
+        },
+        {
+          "h3": "Jūsų duomenys lieka jūsų",
+          "p": "Be paskyros, be registracijos. Jūsų įrašai saugomi jūsų įrenginyje, o su „Premium“ sinchronizuojami tik per jūsų pačių „iCloud“ – niekur kitur."
+        }
       ],
       "more_sep": " – ",
       "more": [
-        ["Priminimai apie pabaigą", "su „Premium“ patys pasirenkate, kada jie ateina"],
-        ["Čekiai ir dokumentai", "nuotraukos ir PDF failai – kiek tik reikia prekei"],
-        ["PDF eksportas", "tvarkinga suvestinė parduotuvei ar draudikui"],
-        ["„iCloud“ sinchronizavimas", "jūsų sąrašas per jūsų „iCloud“, ir kitame „iPhone“ telefone"],
-        ["Valdikliai", "kas baigsis greičiausiai – pradžios ir užrakinimo ekrane"],
-        ["„Spotlight“ paieška", "atidarykite prekę tiesiai iš iOS paieškos"],
-        ["Kategorijos, prekės ženklai ir serijos numeriai", "surūšiuota taip, kaip perkate"],
-        ["Tamsusis režimas ir „VoiceOver“", "tikra iOS programėlė, sukurta galvojant apie prieinamumą"]
+        [
+          "Priminimai apie pabaigą",
+          "su „Premium“ patys pasirenkate, kada jie ateina"
+        ],
+        [
+          "Čekiai ir dokumentai",
+          "nuotraukos ir PDF failai – kiek tik reikia prekei"
+        ],
+        [
+          "PDF eksportas",
+          "tvarkinga suvestinė parduotuvei ar draudikui"
+        ],
+        [
+          "„iCloud“ sinchronizavimas",
+          "su „Premium“ jūsų sąrašas per jūsų „iCloud“ pasiekiamas ir naujame „iPhone“"
+        ],
+        [
+          "Valdikliai",
+          "kas baigsis greičiausiai – pradžios ir užrakinimo ekrane"
+        ],
+        [
+          "„Spotlight“ paieška",
+          "atidarykite prekę tiesiai iš iOS paieškos"
+        ],
+        [
+          "Kategorijos, prekės ženklai ir serijos numeriai",
+          "viskas sutvarkyta taip, kaip jums patogu"
+        ],
+        [
+          "Tamsusis režimas ir „VoiceOver“",
+          "tikra iOS programėlė, sukurta galvojant apie prieinamumą"
+        ]
       ]
     },
     "how": {
       "eyebrow": "Kaip tai veikia",
       "h2": "Trys žingsniai. Tada galite <span class=\"mark\">apie tai pamiršti</span>.",
       "steps": [
-        {"badge": "Pridėkite", "h3": "Nufotografuokite čekį, įveskite datą", "p": "Įveskite prekę, parduotuvę, pirkimo datą ir garantijos trukmę, pridėkite čekio nuotrauką. Įprastą garantijos trukmę pasirinksite vienu palietimu. Programėlė čekio už jus nenuskaito – todėl tiksliai žinote, kas jame įrašyta.", "alt": "Forma „Add Warranty Item“ (anglų k.) su prekės nuotrauka, pavadinimu, prekės ženklu, parduotuve, pirkimo data ir kaina"},
-        {"badge": "Priminimas", "h3": "wrnty seka datą", "p": "Prieš garantijai baigiantis gausite pranešimą. Nereikia patiems kurti įrašų kalendoriuje, ir nebebus to „juk pirkome tik pernai“.", "alt": "Pranešimas užrakinimo ekrane (anglų k.): garantija netrukus baigsis"},
-        {"badge": "Pretenzija", "h3": "Viskas pretenzijai vienoje vietoje", "p": "Vienu palietimu matote čekį, serijos numerį ir datas – arba eksportuojate PDF parduotuvei ar draudikui.", "alt": "Ekranas „Export to PDF“ (anglų k.) su įrašo duomenų, prekės ir čekių nuotraukų peržiūra"}
+        {
+          "badge": "Pridėkite",
+          "h3": "Nufotografuokite čekį, įveskite datą",
+          "p": "Įveskite prekę, parduotuvę, pirkimo datą ir garantijos trukmę, pridėkite čekio nuotrauką. Įprastą garantijos trukmę pasirinksite vienu palietimu. Programėlė čekio nenuskaito – todėl tiksliai žinote, kas išsaugota.",
+          "alt": "Forma „Add Warranty Item“ (anglų k.) su prekės nuotrauka, pavadinimu, prekės ženklu, parduotuve, pirkimo data ir kaina"
+        },
+        {
+          "badge": "Priminimas",
+          "h3": "wrnty seka datą",
+          "p": "Prieš garantijai baigiantis gausite pranešimą. Nereikia patiems kurti įrašų kalendoriuje, ir nebebus to „juk pirkome tik pernai“.",
+          "alt": "Pranešimas užrakinimo ekrane (anglų k.): garantija netrukus baigsis"
+        },
+        {
+          "badge": "Pretenzija",
+          "h3": "Viskas pretenzijai vienoje vietoje",
+          "p": "Vienu palietimu matote čekį, serijos numerį ir datas – arba eksportuojate PDF parduotuvei ar draudikui.",
+          "alt": "Ekranas „Export to PDF“ (anglų k.) su įrašo duomenų, prekės ir čekių nuotraukų peržiūra"
+        }
       ]
     },
     "glance": {
@@ -135,23 +230,41 @@
       "h2": "Matykite, kas baigiasi, <span class=\"underline-doodle\">neatidarę programėlės</span>",
       "lede": "Apie garantijas nereikia galvoti nuolat. Tik tada, kai tai apsimoka.",
       "items": [
-        ["Valdikliai pradžios ir užrakinimo ekrane", "Kas baigsis greičiausiai ir kiek dienų liko."],
-        ["Bendra vertė vienu žvilgsniu", "Kiek vertas viskas, kam šiuo metu galioja garantija, – prekė po prekės."],
-        ["Tokia tvarka, kokios norite", "Pagal pabaigos datą, kainą, pirkimo datą ar pavadinimą – kas baigiasi greitai, atsiduria viršuje."]
+        [
+          "Valdikliai pradžios ir užrakinimo ekrane",
+          "Kas baigsis greičiausiai ir kiek dienų liko."
+        ],
+        [
+          "Bendra vertė vienu žvilgsniu",
+          "Kiek iš viso vertos prekės, kurioms dar galioja garantija, – ir kiekviena atskirai."
+        ],
+        [
+          "Tokia tvarka, kokios norite",
+          "Pagal pabaigos datą, kainą, pirkimo datą ar pavadinimą – kas baigiasi greitai, atsiduria viršuje."
+        ]
       ],
       "alt_widget": "Pradžios ekrano valdiklis (anglų k.) su greičiausiai besibaigiančiomis garantijomis ir likusiu laiku",
       "alt_list": "Garantijų sąrašas (anglų k.) su bendra verte ir kiekvieno įrašo būsena"
     },
     "privacy": {
       "eyebrow": "Privatumas",
-      "h2": "Privatu nuo pradžių, <span class=\"underline-doodle\">o ne dėl nustatymo</span>",
+      "h2": "Privatu iš pat pradžių, <span class=\"underline-doodle\">ne tik nustatymuose</span>",
       "lede": "Iš čekių matyti, ką turite ir kiek tai kainavo. wrnty su jais ir elgiasi atitinkamai.",
       "items": [
-        ["Be paskyros ir registracijos", "Nieko kurti, nieko įsiminti, nieko nulaužti."],
-        ["Lieka įrenginyje", "Saugoma vietoje, sinchronizuojama tik per jūsų asmeninį „iCloud“."],
-        ["Jokių reklamų, sekimo ir pardavimo", "Statistika, jei renkama, yra anoniminė ir išjungiama vienu palietimu. Sukurta ES, atitinka BDAR."]
+        [
+          "Be paskyros ir registracijos",
+          "Nėra ką kurti, nėra ką įsiminti, nėra ką nulaužti."
+        ],
+        [
+          "Lieka įrenginyje",
+          "Duomenys saugomi jūsų įrenginyje, o su „Premium“ sinchronizuojami tik per jūsų asmeninį „iCloud“."
+        ],
+        [
+          "Jokių reklamų, sekimo ir pardavimo",
+          "Statistika, jei renkama, yra anoniminė ir išjungiama vienu palietimu. Sukurta ES, atitinka BDAR."
+        ]
       ],
-      "note": "Kuria <strong>12F ApS</strong> (CVR 45362957) Danijoje, o už kiekvieną šios svetainės žodį atsako <a href=\"/about.html\" hreflang=\"en\">konkretus žmogus (puslapis anglų k.)</a>. Nerodome reklamų, neparduodame duomenų ir neskelbiame atsiliepimų, kurių negavome.",
+      "note": "wrnty kuria danų įmonė <strong>12F ApS</strong> (CVR 45362957), o už kiekvieną šios svetainės žodį atsako <a href=\"/about.html\" hreflang=\"en\">konkretus žmogus (puslapis anglų k.)</a>. Nerodome reklamų, neparduodame duomenų ir neskelbiame išgalvotų atsiliepimų.",
       "alt": "Privatumo ekranas (anglų k.): be paskyros ir registracijos, duomenys lieka įrenginyje, privatus „iCloud“ sinchronizavimas, jokių reklamų ir sekimo"
     },
     "compare": {
@@ -162,22 +275,48 @@
       "col_manual": "Rankiniu būdu",
       "col_us": "Su wrnty",
       "rows": [
-        ["Rasti čekį po 20 mėnesių", "Stalčius, segtuvas, el. paštas", "Vienas palietimas ant įrašo"],
-        ["Žinoti, kada baigiasi garantija", "Sužinote, kai jau per vėlu", "Priminimas prieš pabaigą"],
-        ["Įskaitomas čekis", "Blunkantis terminis popierius", "Nuotrauka iš pirkimo dienos"],
-        ["Dokumentai pretenzijai", "Viltis, kad viskas dar išliko", "PDF per kelias sekundes"],
-        ["Kiek tai kainuoja", "Kartais – praleista pretenzija", "Vienas vienkartinis pirkimas"]
+        [
+          "Rasti čekį po 20 mėnesių",
+          "Stalčius, segtuvas, el. paštas",
+          "Vienas palietimas ant įrašo"
+        ],
+        [
+          "Žinoti, kada baigiasi garantija",
+          "Sužinote, kai jau per vėlu",
+          "Priminimas prieš pabaigą"
+        ],
+        [
+          "Įskaitomas čekis",
+          "Blunkantis terminis popierius",
+          "Nuotrauka iš pirkimo dienos"
+        ],
+        [
+          "Dokumentai pretenzijai",
+          "Viltis, kad viskas dar išliko",
+          "PDF per kelias sekundes"
+        ],
+        [
+          "Kiek tai kainuoja",
+          "Kartais – praleista pretenzija",
+          "Vienas vienkartinis pirkimas"
+        ]
       ]
     },
     "pricing": {
       "eyebrow": "Kainodara",
-      "h2": "Pradėkite nemokamai. Atnaujinkite kartą, jei reikės daugiau.",
-      "lede": "Jokios kortelės pradžiai, jokio atgalinio skaičiavimo. Atnaujinkite tik tada, kai dviejų įrašų nebeužteks.",
+      "h2": "Pradėkite nemokamai. Prireikus daugiau – sumokėkite vieną kartą.",
+      "lede": "Pradžiai nereikia mokėjimo kortelės, nėra jokio atgalinio skaičiavimo. „Premium“ prireiks tik tada, kai dviejų įrašų nebeužteks.",
       "free": {
         "name": "Nemokama",
         "price": "Nemokamai",
         "note": "Užtenka dviem daiktams, kurie jums svarbiausi.",
-        "items": ["Iki 2 įrašų", "Čekių ir pirkimo įrodymų nuotraukos", "Prekės duomenys, serijos numeriai ir kategorijos", "Priminimas apie pabaigą kiekvienam įrašui", "Rūšiavimas pagal prekės ženklą, kategoriją ir datą"],
+        "items": [
+          "Iki 2 įrašų",
+          "Čekių ir pirkimo įrodymų nuotraukos",
+          "Prekės duomenys, serijos numeriai ir kategorijos",
+          "Priminimas apie pabaigą kiekvienam įrašui",
+          "Rūšiavimas pagal prekės ženklą, kategoriją ir datą"
+        ],
         "cta": "Pradėti nemokamai"
       },
       "premium": {
@@ -185,26 +324,50 @@
         "name": "„Premium“",
         "price": "Mokate kartą",
         "note": "Įsigyjate kartą – ir jis jūsų. Niekada ne prenumerata.",
-        "items": ["Neriboti įrašai", "Pasirinkite, kada ateis kiekvienas priminimas", "PDF eksportas pretenzijoms", "„iCloud“ sinchronizavimas, bendrinimas ir spausdinimas"],
+        "items": [
+          "Neriboti įrašai",
+          "Pasirinkite, kada ateis kiekvienas priminimas",
+          "PDF eksportas pretenzijoms",
+          "„iCloud“ sinchronizavimas, bendrinimas ir spausdinimas"
+        ],
         "cta": "Atsisiųsti wrnty"
       },
       "footnote": "„Premium“ – vienkartinis pirkimas programėlėje; dabartinę kainą rodo App Store. Niekada ne prenumerata."
     },
     "faq": {
       "eyebrow": "DUK",
-      "h2": "Pagrįsti klausimai",
+      "h2": "Dažniausi klausimai",
       "items": [
-        {"q": "Ar wrnty nemokama?", "a": "Du įrašai – nemokamai, su čekių nuotraukomis, prekės duomenimis, kategorijomis ir priminimu apie pabaigą. „Premium“ – vienkartinis pirkimas be prenumeratos: neriboti įrašai, galimybė pasirinkti, kada ateis kiekvienas priminimas, „iCloud“ sinchronizavimas, PDF eksportas, bendrinimas ir spausdinimas."},
-        {"q": "Ar „Premium“ tikrai vienkartinis pirkimas?", "a": "Taip. Sumokate vieną kartą, ir „Premium“ – jūsų. Jokio mėnesinio mokesčio, jokio atnaujinimo ir jokio bandomojo laikotarpio, kuris tyliai virsta prenumerata. Dabartinę kainą rodo App Store."},
-        {"q": "Ar reikia paskyros?", "a": "Ne. Nėra nei registracijos, nei prisijungimo. Jūsų įrašai lieka įrenginyje ir sinchronizuojami tik per jūsų pačių „iCloud“, jei tai įjungsite."},
-        {"q": "Ar wrnty automatiškai nuskaito čekį?", "a": "Ne. Prekę, parduotuvę, pirkimo datą ir garantijos trukmę įvedate patys ir pridedate čekio nuotrauką arba PDF. Vienam įrašui reikia mažiau nei minutės, o jūs tiksliai žinote, kas išsaugota."},
-        {"q": "Ar vis tiek verta pasilikti popierinį čekį?", "a": "Taip. Nuotrauka išsaugo įskaitomą datą ir duomenis, ir jie visada po ranka, tačiau kai kurių gamintojų garantijos sąlygose reikalaujama originalaus pirkimo įrodymo. Originalą laikykite segtuve – o wrnty laiku primins, kad garantija baigiasi."},
-        {"q": "Kokiuose įrenginiuose veikia wrnty?", "a": "„iPhone“ telefone su iOS 17 ar naujesne versija. Per jūsų „iCloud“ įrašai keliauja kartu su jumis, pavyzdžiui, kai pereinate prie naujo „iPhone“ telefono. „Android“ ar naršyklės versijos nėra. Kaip tvarkome duomenis, rasite <a href=\"/privacy-policy.html\" hreflang=\"en\">privatumo politikoje (anglų k.)</a>.", "schema": "iPhone telefone su iOS 17 ar naujesne versija. Per jūsų iCloud įrašai keliauja kartu su jumis, pavyzdžiui, kai pereinate prie naujo iPhone telefono. Android ar naršyklės versijos nėra."}
+        {
+          "q": "Ar wrnty nemokama?",
+          "a": "Du įrašai – nemokamai, su čekių nuotraukomis, prekės duomenimis, kategorijomis ir priminimu apie pabaigą. „Premium“ – vienkartinis pirkimas be prenumeratos: neriboti įrašai, galimybė pasirinkti, kada ateis kiekvienas priminimas, „iCloud“ sinchronizavimas, PDF eksportas, bendrinimas ir spausdinimas."
+        },
+        {
+          "q": "Ar „Premium“ tikrai vienkartinis pirkimas?",
+          "a": "Taip. Sumokate vieną kartą, ir „Premium“ – jūsų. Jokio mėnesinio mokesčio, jokio automatinio pratęsimo ir jokio bandomojo laikotarpio, kuris tyliai virsta prenumerata. Dabartinę kainą rodo App Store."
+        },
+        {
+          "q": "Ar reikia paskyros?",
+          "a": "Ne. Nėra nei registracijos, nei prisijungimo. Jūsų įrašai lieka įrenginyje. Su „Premium“ juos galite sinchronizuoti, bet tik per savo „iCloud“."
+        },
+        {
+          "q": "Ar wrnty automatiškai nuskaito čekį?",
+          "a": "Ne. Prekę, parduotuvę, pirkimo datą ir garantijos trukmę įvedate patys ir pridedate čekio nuotrauką arba PDF. Vienam įrašui reikia mažiau nei minutės, o jūs tiksliai žinote, kas išsaugota."
+        },
+        {
+          "q": "Ar vis tiek verta pasilikti popierinį čekį?",
+          "a": "Taip. Nuotrauka išsaugo įskaitomą datą ir duomenis, ir jie visada po ranka, tačiau kai kurių gamintojų garantijos sąlygose reikalaujama originalaus pirkimo įrodymo. Originalą laikykite segtuve – o wrnty laiku primins, kad garantija baigiasi."
+        },
+        {
+          "q": "Kokiuose įrenginiuose veikia wrnty?",
+          "a": "„iPhone“ telefone su iOS 17 ar naujesne versija. Su „Premium“ įrašai per jūsų „iCloud“ keliauja kartu su jumis, pavyzdžiui, kai pereinate prie naujo „iPhone“. „Android“ ar naršyklės versijos nėra. Kaip tvarkome duomenis, rasite <a href=\"/privacy-policy.html\" hreflang=\"en\">privatumo politikoje (anglų k.)</a>.",
+          "schema": "iPhone telefone su iOS 17 ar naujesne versija. Su Premium įrašai per jūsų iCloud keliauja kartu su jumis, pavyzdžiui, kai pereinate prie naujo iPhone. Android ar naršyklės versijos nėra."
+        }
       ]
     },
     "closing": {
       "h2": "Kitas praleistas terminas<br>gali brangiai kainuoti.",
-      "p": "O gal tai bus pretenzija, kuriai nieko nereikės ieškoti, – nes kažkas tyliai skaičiavo dienas už jus. Pridėkite vieną prekę ir įsitikinkite patys."
+      "p": "O gal tai bus pretenzija, dėl kurios nieko nereikės ieškoti, – nes kažkas tyliai skaičiavo dienas už jus. Pridėkite vieną prekę ir įsitikinkite patys."
     }
   }
 }
