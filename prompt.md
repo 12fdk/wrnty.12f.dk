@@ -598,45 +598,59 @@ one is a mistake this blog is specially prone to, and the build catches none of 
 
 ---
 
-## 7b. Writing in another language (German: `posts/de/`)
+## 7b. Writing in another language (`posts/<code>/`)
 
-The site has a German section at `/de/` (landing page, `/de/blog/`, `/de/feed.xml`).
-Languages are configured in `tools/i18n.py`; English stays the default.
+The site has a landing page in every language the app ships in (`/de/`, `/fr/`, `/pt-br/`,
+`/ja/`, `/zh-hans/` … — the codes are the rows of `TABLE` in `tools/i18n.py`). Only German
+has posts so far (`/de/blog/`). Each language's copy and UI strings live in
+`content/landing/<code>.json`; English stays the default.
 
-**When.** A normal run writes **English**. Write German only when the run is
-explicitly asked to (the job prompt or an issue says *German* / `lang=de`). The
-owner turns on a regular German cadence by editing this paragraph.
+**When.** A normal run writes **English**. Write in another language only when the run is
+explicitly asked to (the job prompt or an issue says the language, or `lang=<code>`). The
+owner turns on a regular cadence for a language by editing this paragraph.
 
 **How it differs from an English post:**
 
-- **File:** `posts/de/<slug>.md`, slug in lowercase ASCII German
-  (`kassenbon-verloren`, ue/ae/oe/ss for umlauts). Slugs must be unique across *all*
-  languages, because covers share `images/blog/`. The URL becomes `/de/blog/<slug>/`.
-- **Written for Germany, not translated.** Never translate an English post. The
-  English posts are written for an international reader; a German post is written
-  for German law and German shopping (Kassenbon, Händler, Verbraucherzentrale). Do
-  not port US-specific posts (AppleCare US terms, US state law). Only if a German
-  post genuinely is the same article as an English one, set
-  `translationOf: <english-slug>` — that alone adds hreflang between the two.
-- **Law.** Cite the statute by paragraph (§ 438 BGB …) and link the paragraph's page
-  on `https://www.gesetze-im-internet.de/` in `sources:`, plus the Verbraucherzentrale
-  where it explains the point. Fetch every source and read the paragraph before you
-  rely on it — the BGB changes (e.g. the 12-month extension after a repair, § 475e
-  Abs. 5, applies only to contracts from 31 July 2026, Art. 229 § 72 EGBGB). Say that
-  the post describes German law; Austria and Switzerland differ. Not legal advice.
-- **Language.** Native German, formal **Sie** throughout (never *du*), German
-  typography: „…“ quotes, en dash with spaces ( – ), dates as *11. Dezember 2026*,
-  euro amounts as *300 Euro* and only as clearly illustrative examples.
-- **Links.** Sibling links point at `/de/blog/<slug>/`; linking an English post is
-  allowed but does not replace a German sibling link when one exists.
-- **Frontmatter** is the same schema (§5), in German, except `summary:`, which stays
-  English (it feeds `llms.txt`). `tag:` uses the same three keys; the page shows a
-  German label for them. The `answer:` word count is the same 40–70.
-- **Facts about the app** are the same as §0 — check `llms-full.txt` for the current
-  list rather than translating feature names yourself.
-- **Build** is unchanged: `tools/build.py` renders the German post, `/de/blog/`, the
-  `/de/` teaser, `de/feed.xml`, the sitemap and the `## Deutsch` sections of the llms
-  files. Stage `posts/de/ de/` in addition to the usual paths.
+- **File:** `posts/<code>/<slug>.md`, slug in lowercase ASCII (transliterate: `kassenbon-verloren`,
+  `garantie-ou-garantie-legale`; for non-Latin scripts a short ASCII rendering of the main
+  search phrase). Slugs must be unique across *all* languages, because covers share
+  `images/blog/`. The URL becomes `/<code>/blog/<slug>/`.
+- **Written for that country, not translated.** Never translate an English post. A post in
+  another language is written for that country's law and shopping (its receipt, its
+  retailers, its consumer bodies). Do not port US-specific posts (AppleCare US terms, US state
+  law). A language spoken in several countries (es, pt, ar, zh …) names the country it covers
+  and says the others differ. Only if a post genuinely is the same article as an English one,
+  set `translationOf: <english-slug>` — that alone adds hreflang between the two.
+- **Law.** Cite the statute by its local reference and link the official legal text of that
+  country (e.g. gesetze-im-internet.de, Légifrance, BOE, retsinformation.dk) in `sources:`,
+  plus the national consumer authority or consumer organisation where it explains the point.
+  Fetch every source and read the provision before you rely on it — laws change (e.g. the
+  German 12-month extension after a repair, § 475e Abs. 5 BGB, applies only to contracts from
+  31 July 2026). Say which country's law the post describes. Not legal advice.
+- **Language.** Native, idiomatic, the register of the language's landing page (formal *Sie /
+  vous / usted* where the content file uses it), the language's typography (quotes, spacing,
+  dates as in `content/landing/<code>.json` `date.pattern`). Amounts only as clearly
+  illustrative examples.
+- **Words for the app.** Use the terms the landing page and the app use for warranty, receipt,
+  expiry and Premium (`content/landing/<code>.json`); check `llms-full.txt` for the current app
+  facts rather than translating feature names yourself.
+- **Links.** Sibling links point at `/<code>/blog/<slug>/`; linking an English post is allowed
+  but does not replace a sibling link when one exists.
+- **Frontmatter** is the same schema (§5), in the post's language, except `summary:`, which
+  stays English (it feeds `llms.txt`). `tag:` uses the same three keys; the page shows the
+  language's label for them. The `answer:` word count is the same 40–70.
+- **A language's first post** also switches on its blog: the build then needs, in
+  `content/landing/<code>.json`, `landing.blog` (the teaser section), `blog_index` (the
+  `/<code>/blog/` page) and `llms` (heading + intros), and a `## <Language>` heading in
+  `llms.txt` and `llms-full.txt`. The build names whatever is missing. Copy the shape from
+  `de.json`.
+- **RTL** languages (ar, he, ur) get `dir="rtl"` automatically; write arrows the reading way.
+- **Word count:** the build counts words by spaces, so Japanese, Chinese and Thai posts need the
+  build's script-aware count first (phase 2 of #32) — do not write in those languages until it
+  is in place.
+- **Build** is unchanged: `tools/build.py` renders the post, `/<code>/blog/`, the teaser on
+  `/<code>/`, `<code>/feed.xml`, the sitemap and the llms sections. Stage `posts/<code>/
+  <code>/ content/landing/` in addition to the usual paths.
 
 ---
 

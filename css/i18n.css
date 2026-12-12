@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Language pages (/<code>/): loaded after style.css on every generated language
+   page. style.css is tuned for Latin type; this file adjusts it per script.
+   ========================================================================== */
+
+/* Scripts with stacked vowel signs and tall ascenders (Indic, Thai): the Latin
+   heading line height (1.12) makes lines collide, and negative tracking breaks
+   the shaping of conjuncts. */
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(p, li, .lede) { line-height: 1.75; }
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(.eyebrow, .strip-num, .plan-price, .step-badge,
+        .win-label, .plan-flag) { letter-spacing: 0; }
+
+/* Chinese, Japanese, Korean: no negative tracking on ideographs; break headings at
+   phrase boundaries (Japanese), keep Korean words whole, and balance heading lines
+   so a single character is not left alone on the last line. */
+html:is(:lang(ja), :lang(zh), :lang(ko)) :is(h1, h2, h3, h4) {
+  letter-spacing: 0;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+html:lang(ja) :is(h1, h2, h3, h4) { word-break: auto-phrase; }
+html:lang(ko) :is(h1, h2, h3, h4, p, li) { word-break: keep-all; }
+html:is(:lang(ja), :lang(zh)) :is(p, li) { line-break: strict; }
+
+/* ==========================================================================
+   Right-to-left pages (Arabic, Hebrew, Urdu): <html dir="rtl">.
+   style.css is written with physical left/right;
+   this file flips the few rules where that matters, using logical properties so
+   it stays correct if a rule is ever shared. Keep it small — most layout is flex
+   and grid, which follows `dir` on its own.
+   ========================================================================== */
+
+[dir="rtl"] body { text-align: start; }
+
+/* Arabic script needs more line height and no letter-spacing (tracking breaks
+   the joins between letters). */
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { letter-spacing: 0; line-height: 1.35; }
+[dir="rtl"] .eyebrow, [dir="rtl"] .plan-flag, [dir="rtl"] .vs thead th,
+[dir="rtl"] .win-label, [dir="rtl"] .step-badge { letter-spacing: 0; text-transform: none; }
+[dir="rtl"] p, [dir="rtl"] li { line-height: 1.8; }
+
+[dir="rtl"] .skip-link { left: auto; inset-inline-start: 16px; }
+
+/* Header: the nav and the menu button sit at the inline end. */
+[dir="rtl"] .nav, [dir="rtl"] .nav-toggle { margin-left: 0; margin-inline-start: auto; }
+
+/* The phone mock-ups are a picture, not text: keep their fanned layout as is. */
+[dir="rtl"] .hero-shots, [dir="rtl"] .split-shots { direction: ltr; }
+
+[dir="rtl"] .vs { text-align: start; }
+[dir="rtl"] .plan-flag { right: auto; inset-inline-end: 22px; }
+[dir="rtl"] .promises li { padding-left: 0; padding-inline-start: 26px; }
+[dir="rtl"] .promises li::before { left: auto; inset-inline-start: 0; }
+
+/* Posts (for when an RTL language gets its first post). */
+[dir="rtl"] .prose ul, [dir="rtl"] .prose ol, [dir="rtl"] .legal ul { padding-left: 0; padding-inline-start: 1.3em; }
+[dir="rtl"] .prose blockquote { border-left: 0; border-inline-start: 4px solid var(--amber); }
+/* (Post pages have a few more border-left accents; flip them when the first RTL
+   post ships and can be looked at.) */
+[dir="rtl"] .table-wrap th, [dir="rtl"] .table-wrap td { text-align: start; }
+[dir="rtl"] .post-sources li { padding-left: 0; padding-inline-start: 18px; }
+[dir="rtl"] .post-sources li::before { left: auto; inset-inline-start: 0; }
+[dir="rtl"] .cite { margin-left: 0; margin-inline-start: 2px; }

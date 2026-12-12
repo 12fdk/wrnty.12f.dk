@@ -1,0 +1,377 @@
+{
+  "modified": "2026-12-12",
+  "date": {
+    "months": [
+      "de gener",
+      "de febrer",
+      "de març",
+      "d'abril",
+      "de maig",
+      "de juny",
+      "de juliol",
+      "d'agost",
+      "de setembre",
+      "d'octubre",
+      "de novembre",
+      "de desembre"
+    ],
+    "pattern": "{d} {month} de {y}"
+  },
+  "strings": {
+    "skip": "Ves al contingut",
+    "menu": "Menú",
+    "nav_features": "Funcions",
+    "nav_how": "Com funciona",
+    "nav_pricing": "Preu",
+    "nav_blog": "Blog",
+    "nav_faq": "Preguntes",
+    "nav_get_app": "Descarrega l'app",
+    "nav_cta": "Aconsegueix wrnty",
+    "crumb_home": "Inici",
+    "crumb_blog": "Blog",
+    "min_read": "{n} min de lectura",
+    "read_it": "Llegeix-lo →",
+    "by": "Per",
+    "edited_by": "Revisat per",
+    "all_posts": "← Tots els articles",
+    "cta_title": "Deixa de pagar reparacions que encara tenien garantia",
+    "cta_text": "wrnty guarda totes les garanties i tots els tiquets en un sol lloc i t'avisa abans que caduquin. Pagament únic, sense subscripció.",
+    "badge_aria": "Descarrega wrnty a l'App Store",
+    "badge_alt": "Descarrega-la a l'App Store",
+    "keep_reading": "Continua llegint",
+    "common_questions": "Preguntes freqüents",
+    "sources": "D'on surt tot això",
+    "footer_about": "Totes les garanties, els tiquets i les dates de venciment en un sol lloc — perquè, quan alguna cosa s'espatlli, la puguis reclamar en lloc de pagar-la dues vegades. Pagament únic, sense compte. Fet per 12F ApS, a Dinamarca.",
+    "footer_product": "L'app",
+    "footer_more": "Més",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Canal RSS",
+    "footer_about_link": "Qui som (en anglès)",
+    "footer_warranty": "Garanties per marca (en anglès)",
+    "footer_rights": "Els teus drets (en anglès)",
+    "footer_tools": "Eines gratuïtes (en anglès)",
+    "footer_contact": "Contacte (en anglès)",
+    "footer_privacy": "Política de privadesa (en anglès)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Dinamarca · Compleix el RGPD",
+    "footer_req": "Cal iOS 17 o posterior · iPhone",
+    "lang_switch": "Idioma",
+    "blog_name": "El blog de wrnty",
+    "blog_desc": "Consells pràctics sobre garanties, tiquets i com comprar amb cap.",
+    "feed_desc": "Consells pràctics sobre garanties, tiquets i com comprar amb cap — de l'equip de wrnty.",
+    "redirect_title": "Aquest article s'ha traslladat",
+    "tag_warranty-tips": "Consells de garantia",
+    "tag_organizing": "Posar ordre",
+    "tag_buying-guides": "Guies de compra"
+  },
+  "landing": {
+    "meta_title": "App de garanties i tiquets per a iPhone | wrnty",
+    "description": "Desa les garanties i els tiquets a l'iPhone, rep un avís abans que caduquin i exporta un PDF per reclamar. Pagament únic, sense compte.",
+    "keywords": "app de garanties, tiquet de compra, control de garanties, recordatori de garantia, comprovant de compra, factura, iPhone",
+    "og_title": "wrnty — quan s'espatlla, el tiquet ja hi és.",
+    "og_description": "Garanties, tiquets i dates de venciment en un sol lloc a l'iPhone, un avís abans que caduquin i un PDF per reclamar. Pagament únic, sense subscripció.",
+    "og_image_alt": "wrnty — app de garanties i tiquets per a iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garantia i Rebuts",
+      "description": "Desa les garanties i els tiquets a l'iPhone, rep un avís abans que caduquin i exporta un PDF per fer una reclamació. Pagament únic, sense subscripció. Les teves dades es queden al dispositiu.",
+      "feature_list": "Control de garanties, tiquets i documents, avisos de venciment, widgets a la pantalla d'inici i a la pantalla de bloqueig, exportació a PDF per a reclamacions, sincronització amb l'iCloud, cerca de Spotlight, emmagatzematge al dispositiu",
+      "requirements": "iOS 17 o posterior, iPhone",
+      "currency": "EUR",
+      "offer_description": "Gratis fins a 2 articles, amb un avís de venciment per a cadascun. Premium és un pagament únic: articles il·limitats, avisos quan tu triïs, sincronització amb l'iCloud, exportació a PDF, compartir i imprimir.",
+      "webpage_name": "wrnty — app de garanties per a iPhone"
+    },
+    "nav_label": "Menú principal",
+    "hero": {
+      "h1": "Quan s'espatlla,<br><span class=\"mark\">el tiquet ja hi és.</span>",
+      "sub": "wrnty és l'app de garanties per a l'iPhone: el tiquet, la data de compra i la durada de la garantia en un sol lloc, un avís abans que venci — i tot a mà quan tornes a la botiga a reclamar.",
+      "secondary": {
+        "href": "#per-que",
+        "text": "Per què val la pena ↓"
+      },
+      "trust": [
+        "Pagament únic, sense subscripció",
+        "Sense compte",
+        "Les dades, al teu dispositiu"
+      ],
+      "shots_label": "Captures de pantalla de wrnty",
+      "alt_detail": "Fitxa d'un iPhone 15 Pro amb la botiga, el preu, la data de compra, una garantia de 24 mesos i el temps que queda",
+      "alt_list": "La llista de garanties de wrnty amb el valor total en garantia i quatre articles actius",
+      "alt_reminder": "Notificació a la pantalla de bloqueig: la garantia de l'iPhone 15 Pro caduca aviat i encara ets a temps de reclamar"
+    },
+    "strip": {
+      "label": "D'un cop d'ull",
+      "items": [
+        [
+          "Pagament únic",
+          "mai una subscripció"
+        ],
+        [
+          "Sense compte",
+          "ni registre ni contrasenya"
+        ],
+        [
+          "Zero",
+          "anuncis, seguiment o venda de dades"
+        ],
+        [
+          "Català",
+          "i 45 llengües més"
+        ]
+      ]
+    },
+    "know": {
+      "id": "per-que",
+      "eyebrow": "Per què val la pena",
+      "h2": "La reparació que pagues <span class=\"mark\">quan encara tenies garantia</span>",
+      "lede": "Poques garanties es perden per la cobertura en si. Es perden per una data que ningú no recorda i un tiquet que ningú no troba.",
+      "cards": [
+        {
+          "label": "El tiquet de compra",
+          "h3": "Paper tèrmic que s'esborra",
+          "p": "La majoria de tiquets s'imprimeixen en paper tèrmic: amb la calor i el pas del temps, la tinta s'esvaeix fins que no s'hi llegeix res. Fes-li una foto el mateix dia de la compra i guarda també l'original, perquè algunes garanties el demanen."
+        },
+        {
+          "label": "Compres per internet",
+          "h3": "La factura, perduda al correu",
+          "p": "Quan compres en línia, el comprovant és la factura: en PDF al correu de confirmació o a l'àrea de client de la botiga. Cada cop més botigues físiques també t'envien el tiquet per correu o a la seva app. Afegeix-lo a l'article de wrnty i no l'hauràs de buscar."
+        },
+        {
+          "label": "El certificat de garantia",
+          "h3": "Diu quant dura, no quan s'acaba",
+          "p": "El certificat de garantia que ve a la capsa indica la durada, però gairebé mai la data final: l'has de comptar tu des del dia de la compra. Qui sap quan s'acaba la de la rentadora o la dels auriculars? La pregunta sempre arriba el dia que s'espatllen."
+        }
+      ],
+      "nudge": "El dret de garantia a la UE, resumit i amb fonts: <a href=\"/rights/eu/\" hreflang=\"en\">Els teus drets de garantia a la UE (en anglès) →</a>"
+    },
+    "features": {
+      "eyebrow": "Funcions",
+      "h2": "Tot el que cal per a una garantia, <span class=\"underline-doodle\">res que sobri</span>",
+      "lede": "Una carpeta de tiquets funciona, sempre que la tinguis al dia i la consultis a temps. wrnty s'encarrega de la segona part.",
+      "cards": [
+        {
+          "h3": "Un avís abans que caduqui",
+          "p": "Posa la data de compra i la durada de la garantia: wrnty calcula quan venç i t'envia un avís amb temps. Els widgets et mostren què venç a la pantalla d'inici i a la de bloqueig. Així reclames mentre la garantia encara és vigent."
+        },
+        {
+          "h3": "El tiquet, a un toc",
+          "p": "Fes una foto del tiquet, la factura, el certificat de garantia i la placa de característiques. També accepta PDF, com la factura d'una botiga en línia."
+        },
+        {
+          "h3": "Pagues un cop i ja està",
+          "p": "Sense quotes mensuals, sense renovacions, sense cap prova gratuïta que es converteixi en subscripció sense avisar. Compres Premium una vegada i és teu."
+        },
+        {
+          "h3": "Les teves dades són teves",
+          "p": "Sense compte ni registre. Els teus articles es queden al dispositiu; amb Premium, només se sincronitzen a través del teu iCloud — enlloc més."
+        }
+      ],
+      "more_sep": " — ",
+      "more": [
+        [
+          "Avisos de venciment",
+          "un per a cada article; amb Premium tries quan arriben"
+        ],
+        [
+          "Tiquets i documents",
+          "fotos i PDF, tants com calgui per article"
+        ],
+        [
+          "Exportació a PDF",
+          "un dossier net per a la botiga o l'asseguradora"
+        ],
+        [
+          "Sincronització amb l'iCloud",
+          "amb Premium, la llista a través del teu iCloud, també al pròxim iPhone"
+        ],
+        [
+          "Widgets",
+          "què caduca aviat, a la pantalla d'inici i a la de bloqueig"
+        ],
+        [
+          "Cerca de Spotlight",
+          "obre un producte directament des de la cerca de l'iOS"
+        ],
+        [
+          "Categories, marques i números de sèrie",
+          "ordenats a la teva manera"
+        ],
+        [
+          "Mode fosc i VoiceOver",
+          "una app nativa d'iOS, pensada per ser accessible"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "Com funciona",
+      "h2": "Tres passos. I després, <span class=\"mark\">te'n pots oblidar</span>.",
+      "steps": [
+        {
+          "badge": "Afegeix",
+          "h3": "Foto al tiquet, data a punt",
+          "p": "Escriu el producte, la botiga, la data de compra i la durada de la garantia, i afegeix una foto del tiquet. Les durades habituals les tries amb un toc. L'app no llegeix el tiquet per tu — així saps exactament què hi has desat.",
+          "alt": "El formulari «Afegir article amb garantia» amb la foto del producte, el nom, la marca, la botiga, la data de compra i el preu"
+        },
+        {
+          "badge": "Rep l'avís",
+          "h3": "wrnty vigila la data",
+          "p": "Abans que s'acabi la garantia, et salta una notificació. Res d'apuntar-ho al calendari, i prou de «però no era l'any passat?».",
+          "alt": "Notificació a la pantalla de bloqueig: una garantia està a punt de caducar"
+        },
+        {
+          "badge": "Reclama",
+          "h3": "Tot a punt per reclamar",
+          "p": "Amb un toc veus el tiquet, el número de sèrie i les dates — o exporta un PDF per a la botiga o l'asseguradora.",
+          "alt": "La pantalla «Exportar a PDF» amb una previsualització de les dades de l'article, les fotos del producte i les del tiquet"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "D'un cop d'ull",
+      "h2": "Què caduca, <span class=\"underline-doodle\">sense obrir l'app</span>",
+      "lede": "No hauries d'estar pendent de les garanties. Només quan val la pena.",
+      "items": [
+        [
+          "Widgets a la pantalla d'inici i de bloqueig",
+          "Què caduca primer i quants dies hi queden."
+        ],
+        [
+          "El total d'un cop d'ull",
+          "Quant val tot el que tens en garantia ara mateix, article per article."
+        ],
+        [
+          "Ordenat com vulguis",
+          "Per nom, venciment, botiga, data de compra, preu o marca. Si l'ordenes per venciment, el que caduca abans queda a dalt."
+        ]
+      ],
+      "alt_widget": "Widget de la pantalla d'inici amb les properes garanties que caduquen i el temps que queda",
+      "alt_list": "La llista de garanties amb el valor total i l'estat de cada article"
+    },
+    "privacy": {
+      "eyebrow": "Privadesa",
+      "h2": "Privada de sèrie, <span class=\"underline-doodle\">no com a opció</span>",
+      "lede": "Els teus tiquets diuen què tens i quant t'ha costat. wrnty els tracta com cal.",
+      "items": [
+        [
+          "Sense compte ni registre",
+          "Res per crear, res per recordar, res per piratejar."
+        ],
+        [
+          "Tot es queda al dispositiu",
+          "Desat localment; amb Premium, sincronitzat només a través del teu iCloud personal."
+        ],
+        [
+          "Sense anuncis, seguiment ni venda de dades",
+          "L'analítica és opcional i anònima, i es pot desactivar. Fet a la UE, d'acord amb el RGPD."
+        ]
+      ],
+      "note": "Fet a Dinamarca per <strong>12F ApS</strong> (CVR 45362957), amb <a href=\"/about.html\" hreflang=\"en\">una persona amb nom i cognoms que respon de cada paraula d'aquest web (pàgina en anglès)</a>. No fem publicitat, no venem dades i no publiquem opinions que no hàgim rebut.",
+      "alt": "Pantalla de privadesa: sense compte ni registre, les dades es queden al dispositiu, sincronització privada amb l'iCloud, sense anuncis ni seguiment"
+    },
+    "compare": {
+      "eyebrow": "La diferència",
+      "h2": "Un calaix de tiquets o wrnty",
+      "lede": "Guardar els tiquets només serveix si els trobes — i si saps la data abans que passi.",
+      "caption": "Portar les garanties a mà, comparat amb wrnty",
+      "col_manual": "A mà",
+      "col_us": "Amb wrnty",
+      "rows": [
+        [
+          "Trobar el tiquet 20 mesos després",
+          "Calaix, carpeta, correu",
+          "Un toc a l'article"
+        ],
+        [
+          "Saber quan s'acaba la garantia",
+          "Te n'assabentes quan ja ha passat",
+          "Un avís abans que caduqui"
+        ],
+        [
+          "Un tiquet que es llegeixi",
+          "Paper tèrmic que s'esborra",
+          "Una foto del dia de la compra"
+        ],
+        [
+          "Els papers per reclamar",
+          "Esperar que encara hi siguin tots",
+          "Un PDF en uns segons"
+        ],
+        [
+          "Què et costa",
+          "De tant en tant, una reparació que no calia pagar",
+          "Una sola compra, i prou"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Preu",
+      "h2": "Comença gratis. Paga un cop si en vols més.",
+      "lede": "Sense targeta per començar i sense compte enrere. Passa a Premium només quan dos articles se't quedin curts.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Prou per a les dues compres que més t'importen.",
+        "items": [
+          "Fins a 2 articles",
+          "Fotos de tiquets i comprovants de compra",
+          "Dades del producte, números de sèrie i categories",
+          "Avís de venciment per a cada article",
+          "Ordena per marca, categoria i data"
+        ],
+        "cta": "Comença gratis"
+      },
+      "premium": {
+        "flag": "Pagament únic",
+        "name": "Premium",
+        "price": "Un sol pagament",
+        "note": "El compres un cop i és teu. Mai una subscripció.",
+        "items": [
+          "Articles il·limitats",
+          "Tria quan arriba cada avís",
+          "Exportació a PDF per reclamar",
+          "Sincronització amb l'iCloud, compartir i imprimir"
+        ],
+        "cta": "Aconsegueix wrnty"
+      },
+      "footnote": "Premium és una compra única dins l'app — l'App Store mostra el preu actual en euros. Mai una subscripció."
+    },
+    "faq": {
+      "eyebrow": "Preguntes",
+      "h2": "Preguntes raonables",
+      "items": [
+        {
+          "q": "wrnty és gratis?",
+          "a": "Fins a dos articles, sí, amb fotos dels tiquets, dades del producte, categories i un avís de venciment per a cada article. Premium és un pagament únic, sense subscripció: articles il·limitats, tries quan arriba cada avís, sincronització amb l'iCloud, exportació a PDF, i compartir i imprimir."
+        },
+        {
+          "q": "De debò que Premium es paga un sol cop?",
+          "a": "Sí. Pagues una vegada i Premium és teu. Sense quotes mensuals, sense renovacions i sense cap prova que es converteixi en subscripció. L'App Store et mostra el preu actual."
+        },
+        {
+          "q": "Cal crear un compte?",
+          "a": "No. No t'has de registrar ni iniciar sessió. Els teus articles es queden al dispositiu; amb Premium, només se sincronitzen a través del teu iCloud, si ho actives."
+        },
+        {
+          "q": "wrnty llegeix el tiquet automàticament?",
+          "a": "No. Tu mateix escrius el producte, la botiga, la data de compra i la durada de la garantia, i hi adjuntes una foto o un PDF del tiquet. És menys d'un minut per article, i saps exactament què hi has desat."
+        },
+        {
+          "q": "I si ho he comprat per internet?",
+          "a": "Adjunta la factura en PDF, la del correu de confirmació o la que descarregues de l'àrea de client. wrnty accepta tant fotos com PDF, i en pots afegir diversos al mateix article."
+        },
+        {
+          "q": "He de guardar igualment el tiquet en paper?",
+          "a": "Sí. Amb la foto, la data i les dades sempre es llegeixen bé i les portes a sobre, però les condicions de garantia d'alguns fabricants demanen el comprovant original. Guarda l'original en una carpeta; wrnty t'avisa abans que venci la garantia."
+        },
+        {
+          "q": "En quins dispositius funciona wrnty?",
+          "a": "A l'iPhone, amb iOS 17 o posterior. Amb Premium, els articles se sincronitzen a través del teu iCloud i et segueixen quan canvies d'iPhone. No hi ha versió per a Android ni versió web. Com tractem les dades ho expliquem a la <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privadesa (en anglès)</a>.",
+          "schema": "A l'iPhone, amb iOS 17 o posterior. Amb Premium, els articles se sincronitzen a través del teu iCloud i et segueixen quan canvies d'iPhone. No hi ha versió per a Android ni versió web."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "El pròxim termini que se't passi<br>pot sortir car.",
+      "p": "O pot ser la reclamació que fas sense buscar res — perquè wrnty ja comptava els dies per tu. Afegeix un producte i comprova-ho tu mateix."
+    }
+  }
+}

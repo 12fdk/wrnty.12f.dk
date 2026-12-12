@@ -1,0 +1,372 @@
+{
+  "modified": "2026-12-12",
+  "date": {
+    "months": [
+      "Januari",
+      "Februari",
+      "Maret",
+      "April",
+      "Mei",
+      "Juni",
+      "Juli",
+      "Agustus",
+      "September",
+      "Oktober",
+      "November",
+      "Desember"
+    ],
+    "pattern": "{d} {month} {y}"
+  },
+  "strings": {
+    "skip": "Langsung ke konten",
+    "menu": "Menu",
+    "nav_features": "Fitur",
+    "nav_how": "Cara kerja",
+    "nav_pricing": "Harga",
+    "nav_blog": "Blog",
+    "nav_faq": "Tanya jawab",
+    "nav_get_app": "Unduh aplikasinya",
+    "nav_cta": "Unduh wrnty",
+    "crumb_home": "Beranda",
+    "crumb_blog": "Blog",
+    "min_read": "{n} menit baca",
+    "read_it": "Baca →",
+    "by": "Oleh",
+    "edited_by": "Disunting oleh",
+    "all_posts": "← Semua artikel",
+    "cta_title": "Berhenti bayar servis yang mestinya ditanggung garansi",
+    "cta_text": "wrnty menyimpan semua garansi dan struk di satu tempat dan mengingatkan Anda sebelum masing-masing berakhir. Sekali bayar, tanpa langganan.",
+    "badge_aria": "Unduh wrnty di App Store",
+    "badge_alt": "Unduh di App Store",
+    "keep_reading": "Baca juga",
+    "common_questions": "Pertanyaan yang sering diajukan",
+    "sources": "Sumber",
+    "footer_about": "Semua garansi, struk, dan tanggal berakhirnya di satu tempat — jadi saat barang rusak, Anda tinggal klaim, bukan bayar dua kali. Sekali bayar, tanpa akun. Dibuat oleh 12F ApS di Denmark.",
+    "footer_product": "Aplikasi",
+    "footer_more": "Lainnya",
+    "footer_app_store": "App Store",
+    "footer_blog": "Blog",
+    "footer_rss": "Feed RSS",
+    "footer_about_link": "Tentang kami (bahasa Inggris)",
+    "footer_warranty": "Garansi per merek (bahasa Inggris)",
+    "footer_rights": "Hak Anda (bahasa Inggris)",
+    "footer_tools": "Alat gratis (bahasa Inggris)",
+    "footer_contact": "Kontak (bahasa Inggris)",
+    "footer_privacy": "Kebijakan privasi (bahasa Inggris)",
+    "footer_copy": "&copy; 2026 12F ApS · CVR 45362957 · Denmark · Patuh GDPR",
+    "footer_req": "Memerlukan iOS 17 atau lebih baru · iPhone",
+    "lang_switch": "Bahasa",
+    "blog_name": "Blog wrnty",
+    "blog_desc": "Tips praktis seputar garansi, struk, dan belanja dengan cerdas.",
+    "feed_desc": "Tips praktis seputar garansi, struk, dan belanja dengan cerdas — dari tim di balik wrnty.",
+    "redirect_title": "Artikel ini sudah dipindahkan",
+    "tag_warranty-tips": "Tips garansi",
+    "tag_organizing": "Biar rapi",
+    "tag_buying-guides": "Panduan belanja"
+  },
+  "landing": {
+    "meta_title": "Aplikasi Garansi & Struk untuk iPhone | wrnty",
+    "description": "Simpan semua garansi dan struk di iPhone, dapat pengingat sebelum masa garansi habis, dan ekspor PDF untuk klaim. Sekali bayar, tanpa akun.",
+    "keywords": "aplikasi garansi, simpan struk, kartu garansi, pengingat garansi, bukti pembelian, klaim garansi, iPhone",
+    "og_title": "wrnty — saat barang rusak, struknya sudah siap.",
+    "og_description": "Garansi, struk, dan tanggal berakhir di satu tempat di iPhone, pengingat sebelum masa garansi habis, dan PDF untuk klaim. Sekali bayar, tanpa langganan.",
+    "og_image_alt": "wrnty — aplikasi garansi dan struk untuk iPhone",
+    "schema": {
+      "app_name": "Wrnty: Garansi & Struk",
+      "description": "Simpan garansi dan struk di iPhone, dapatkan pengingat sebelum masing-masing berakhir, dan ekspor PDF untuk klaim. Sekali bayar, tanpa langganan. Data Anda tetap di perangkat.",
+      "feature_list": "Pelacakan garansi, penyimpanan struk dan dokumen, pengingat tanggal berakhir, widget Layar Utama dan Layar Kunci, ekspor PDF untuk klaim, sinkronisasi iCloud, pencarian Spotlight, penyimpanan di perangkat",
+      "requirements": "iOS 17 atau lebih baru, iPhone",
+      "currency": "IDR",
+      "offer_description": "Gratis untuk hingga 2 item, lengkap dengan pengingat tanggal berakhir. Premium adalah pembelian sekali bayar: item tanpa batas, waktu pengingat pilihan sendiri, sinkronisasi iCloud, ekspor PDF, serta bagikan dan cetak.",
+      "webpage_name": "wrnty — aplikasi garansi untuk iPhone"
+    },
+    "nav_label": "Menu utama",
+    "hero": {
+      "h1": "Saat barang rusak,<br><span class=\"mark\">struknya sudah siap.</span>",
+      "sub": "wrnty adalah aplikasi garansi untuk iPhone: struk, tanggal pembelian, dan durasi garansi di satu tempat, pengingat sebelum garansi berakhir — dan semua yang Anda perlukan saat membawa barang ke toko atau service center.",
+      "secondary": {
+        "href": "#how-it-works",
+        "text": "Lihat cara kerjanya ↓"
+      },
+      "trust": [
+        "Sekali bayar, tanpa langganan",
+        "Tanpa akun",
+        "Data tetap di perangkat Anda"
+      ],
+      "shots_label": "Tangkapan layar wrnty",
+      "alt_detail": "Tampilan detail iPhone 15 Pro dengan toko, harga, tanggal pembelian, garansi 24 bulan, dan sisa waktunya",
+      "alt_list": "Daftar garansi wrnty dengan total nilai yang masih bergaransi dan empat item aktif",
+      "alt_reminder": "Notifikasi di Layar Kunci: garansi iPhone 15 Pro segera berakhir, masih ada waktu untuk klaim"
+    },
+    "strip": {
+      "label": "Sekilas",
+      "items": [
+        [
+          "Sekali",
+          "bayar, bukan langganan"
+        ],
+        [
+          "Tanpa akun",
+          "tanpa daftar, tanpa login"
+        ],
+        [
+          "Nol",
+          "iklan, pelacakan, atau jual data"
+        ],
+        [
+          "Bahasa Indonesia",
+          "dan 45 bahasa lainnya"
+        ]
+      ]
+    },
+    "know": {
+      "id": "kenapa",
+      "eyebrow": "Kejadian sehari-hari",
+      "h2": "Bayar servis sendiri <span class=\"mark\">padahal masih bergaransi</span>",
+      "lede": "Klaim garansi jarang gagal karena barangnya. Biasanya gagal karena tanggal yang terlupa dan nota yang entah di mana.",
+      "cards": [
+        {
+          "label": "Kartu garansi",
+          "h3": "Kartu kecil yang gampang hilang",
+          "p": "Beli TV, kulkas, atau HP, biasanya ada kartu garansi yang diisi tanggal beli dan sering diberi cap toko. Garansi resmi, garansi distributor, garansi toko — masing-masing punya masa dan syarat sendiri. Kartunya terselip di dus, dusnya dibuang, dan saat perlu tidak ketemu."
+        },
+        {
+          "label": "Struk",
+          "h3": "Tulisan di struk memudar",
+          "p": "Struk belanja umumnya dicetak di kertas thermal yang memudar kena panas dan waktu. Foto struknya di hari Anda membeli supaya tanggal dan harganya tetap terbaca. Simpan juga aslinya: ada toko dan service center yang memintanya."
+        },
+        {
+          "label": "Belanja online",
+          "h3": "Bukti beli tercecer di mana-mana",
+          "p": "Invoice marketplace ada di riwayat pesanan, nota toko ada di dompet, nomor seri tertempel di bagian bawah barang. Kalau semuanya disimpan bersama, urusan klaim cukup beberapa menit."
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Fitur",
+      "h2": "Semua yang dibutuhkan garansi, <span class=\"underline-doodle\">tanpa yang tidak perlu</span>",
+      "lede": "Map berisi struk memang berguna — asal rajin diisi dan dibuka tepat waktu. Soal membukanya tepat waktu, biar wrnty yang urus.",
+      "cards": [
+        {
+          "h3": "Pengingat sebelum berakhir",
+          "p": "Masukkan tanggal pembelian dan durasi garansi; wrnty menghitung tanggal berakhirnya dan mengirim notifikasi jauh-jauh hari, supaya Anda sempat klaim selagi garansi masih berlaku. Widget di Layar Utama dan Layar Kunci menunjukkan mana yang berakhir lebih dulu."
+        },
+        {
+          "h3": "Struk tinggal sekali ketuk",
+          "p": "Foto struk, nota, kartu garansi, dan label spesifikasi di badan barang. PDF juga bisa, misalnya invoice dari belanja online."
+        },
+        {
+          "h3": "Bayar sekali. Beres.",
+          "p": "Tanpa biaya bulanan, tanpa perpanjangan, tanpa uji coba yang diam-diam jadi langganan. Beli Premium sekali dan jadi milik Anda."
+        },
+        {
+          "h3": "Data Anda tetap milik Anda",
+          "p": "Tanpa akun, tanpa pendaftaran. Item Anda tersimpan di perangkat. Dengan Premium, item disinkronkan hanya lewat iCloud Anda sendiri — tidak ke mana-mana lagi."
+        }
+      ],
+      "more_sep": " — ",
+      "more": [
+        [
+          "Pengingat tanggal berakhir",
+          "dengan Premium, Anda yang menentukan kapan munculnya"
+        ],
+        [
+          "Struk &amp; dokumen",
+          "foto dan PDF, sebanyak yang diperlukan tiap item"
+        ],
+        [
+          "Ekspor PDF",
+          "ringkasan rapi untuk toko atau asuransi"
+        ],
+        [
+          "Sinkronisasi iCloud",
+          "daftar Anda lewat iCloud sendiri, ikut pindah ke iPhone baru"
+        ],
+        [
+          "Widget",
+          "yang segera berakhir, langsung di Layar Utama dan Layar Kunci"
+        ],
+        [
+          "Pencarian Spotlight",
+          "buka produk langsung dari pencarian iOS"
+        ],
+        [
+          "Kategori, merek &amp; nomor seri",
+          "tersusun sesuai cara Anda berbelanja"
+        ],
+        [
+          "Mode gelap &amp; VoiceOver",
+          "aplikasi iOS asli yang mudah diakses"
+        ]
+      ]
+    },
+    "how": {
+      "eyebrow": "Cara kerja",
+      "h2": "Tiga langkah. Setelah itu <span class=\"mark\">tinggal lupakan</span>.",
+      "steps": [
+        {
+          "badge": "Tambahkan",
+          "h3": "Foto struk, isi tanggalnya",
+          "p": "Ketik nama produk, toko, tanggal pembelian, dan durasi garansi, lalu tambahkan foto struk. Durasi garansi yang umum cukup sekali ketuk. Aplikasi ini tidak membaca struk secara otomatis — jadi Anda tahu persis apa yang tersimpan.",
+          "alt": "Formulir Tambahkan Item Garansi dengan foto produk, nama produk, merek, toko, tanggal pembelian, dan harga"
+        },
+        {
+          "badge": "Diingatkan",
+          "h3": "wrnty yang mengawasi tanggalnya",
+          "p": "Sebelum garansi berakhir, muncul notifikasi. Tidak perlu pasang pengingat di kalender sendiri, dan tidak ada lagi “lho, bukannya baru beli tahun lalu?”.",
+          "alt": "Notifikasi di Layar Kunci: sebuah garansi segera berakhir"
+        },
+        {
+          "badge": "Klaim",
+          "h3": "Semua siap untuk klaim",
+          "p": "Sekali ketuk, struk, nomor seri, dan tanggal-tanggalnya langsung tampil — atau ekspor PDF untuk toko maupun asuransi.",
+          "alt": "Layar Ekspor ke PDF dengan pratinjau detail item, foto item, dan foto struk"
+        }
+      ]
+    },
+    "glance": {
+      "eyebrow": "Sekilas",
+      "h2": "Lihat yang segera berakhir <span class=\"underline-doodle\">tanpa membuka aplikasi</span>",
+      "lede": "Anda tidak perlu terus memikirkan garansi. Cukup saat memang ada gunanya.",
+      "items": [
+        [
+          "Widget Layar Utama dan Layar Kunci",
+          "Apa yang berakhir berikutnya dan berapa hari lagi."
+        ],
+        [
+          "Totalnya sekali lihat",
+          "Berapa total nilai barang Anda yang saat ini masih bergaransi."
+        ],
+        [
+          "Urutkan sesuka Anda",
+          "Berdasarkan nama, tanggal berakhir, toko, tanggal pembelian, harga, atau merek."
+        ]
+      ],
+      "alt_widget": "Widget Layar Utama dengan garansi yang akan berakhir berikutnya dan sisa waktunya",
+      "alt_list": "Daftar garansi dengan total nilai dan status setiap item"
+    },
+    "privacy": {
+      "eyebrow": "Privasi",
+      "h2": "Privat sejak awal, <span class=\"underline-doodle\">bukan sekadar pengaturan</span>",
+      "lede": "Struk Anda menunjukkan apa yang Anda miliki dan berapa harganya. wrnty memperlakukannya dengan serius.",
+      "items": [
+        [
+          "Tanpa akun, tanpa pendaftaran",
+          "Tidak ada yang perlu dibuat, diingat, atau bisa dibobol."
+        ],
+        [
+          "Tetap di perangkat Anda",
+          "Disimpan secara lokal. Dengan Premium, disinkronkan hanya lewat iCloud pribadi Anda."
+        ],
+        [
+          "Tanpa iklan, tanpa pelacakan, tanpa jual data",
+          "Analitik bersifat opsional dan anonim, dan bisa dimatikan. Dibuat di Uni Eropa, patuh GDPR."
+        ]
+      ],
+      "note": "Dibuat di Denmark oleh <strong>12F ApS</strong> (CVR 45362957). Setiap kata di situs ini ada <a href=\"/about.html\" hreflang=\"en\">penanggung jawabnya (halaman berbahasa Inggris)</a>. Kami tidak memasang iklan, tidak menjual data, dan tidak mengarang ulasan.",
+      "alt": "Layar privasi: tanpa akun, tanpa pendaftaran, data tetap di perangkat, sinkronisasi iCloud pribadi, tanpa iklan dan tanpa pelacakan"
+    },
+    "compare": {
+      "eyebrow": "Bedanya",
+      "h2": "Laci penuh struk vs. wrnty",
+      "lede": "Struk yang disimpan baru berguna kalau bisa ditemukan — dan tanggalnya diketahui sebelum lewat.",
+      "caption": "Menyimpan garansi secara manual dibandingkan dengan wrnty",
+      "col_manual": "Manual",
+      "col_us": "Dengan wrnty",
+      "rows": [
+        [
+          "Mencari struk setelah 20 bulan",
+          "Laci, map, kotak masuk email",
+          "Sekali ketuk di item"
+        ],
+        [
+          "Tahu kapan garansi berakhir",
+          "Tidak tahu — sampai sudah lewat",
+          "Pengingat sebelum berakhir"
+        ],
+        [
+          "Struk yang masih terbaca",
+          "Kertas thermal yang memudar",
+          "Foto dari hari pembelian"
+        ],
+        [
+          "Dokumen untuk klaim",
+          "Berharap semuanya masih ada",
+          "PDF dalam hitungan detik"
+        ],
+        [
+          "Biayanya",
+          "Sesekali klaim yang terlewat",
+          "Satu kali pembelian"
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Harga",
+      "h2": "Mulai gratis. Upgrade sekali kalau perlu lebih.",
+      "lede": "Tanpa kartu untuk mulai, tanpa hitungan mundur. Upgrade hanya jika dua item sudah tidak cukup.",
+      "free": {
+        "name": "Gratis",
+        "price": "Gratis",
+        "note": "Cukup untuk dua barang yang paling penting bagi Anda.",
+        "items": [
+          "Hingga 2 item",
+          "Foto struk &amp; bukti pembelian",
+          "Detail produk, nomor seri &amp; kategori",
+          "Pengingat tanggal berakhir untuk setiap item",
+          "Urutkan menurut merek, kategori &amp; tanggal"
+        ],
+        "cta": "Mulai gratis"
+      },
+      "premium": {
+        "flag": "Sekali bayar",
+        "name": "Premium",
+        "price": "Bayar sekali",
+        "note": "Beli sekali, milik Anda selamanya. Tidak pernah langganan.",
+        "items": [
+          "Item tanpa batas",
+          "Tentukan kapan setiap pengingat muncul",
+          "Ekspor PDF untuk klaim",
+          "Sinkronisasi iCloud, bagikan &amp; cetak"
+        ],
+        "cta": "Unduh wrnty"
+      },
+      "footnote": "Premium adalah pembelian dalam aplikasi sekali bayar — App Store menampilkan harga terkini dalam mata uang Anda. Tidak pernah langganan."
+    },
+    "faq": {
+      "eyebrow": "Tanya jawab",
+      "h2": "Pertanyaan yang wajar",
+      "items": [
+        {
+          "q": "Apakah wrnty gratis?",
+          "a": "Hingga dua item gratis, lengkap dengan foto struk, detail produk, kategori, dan pengingat tanggal berakhir. Premium adalah pembelian sekali bayar tanpa langganan: item tanpa batas, waktu pengingat pilihan sendiri, sinkronisasi iCloud, ekspor PDF, serta bagikan dan cetak."
+        },
+        {
+          "q": "Apakah Premium benar-benar sekali bayar?",
+          "a": "Ya. Anda bayar sekali dan Premium jadi milik Anda. Tidak ada biaya bulanan, tidak ada perpanjangan, dan tidak ada uji coba yang diam-diam berubah jadi langganan. Harga terkini tercantum di App Store."
+        },
+        {
+          "q": "Apakah saya perlu membuat akun?",
+          "a": "Tidak. Tidak ada pendaftaran dan tidak ada login. Item Anda tetap di perangkat. Dengan Premium, Anda bisa mengaktifkan sinkronisasi lewat iCloud Anda sendiri."
+        },
+        {
+          "q": "Apakah wrnty membaca struk secara otomatis?",
+          "a": "Tidak. Anda mengetik sendiri nama produk, toko, tanggal pembelian, dan durasi garansi, lalu melampirkan foto atau PDF struknya. Kurang dari semenit per item, dan Anda tahu persis apa yang tersimpan."
+        },
+        {
+          "q": "Apakah kartu garansi dan struk aslinya masih perlu disimpan?",
+          "a": "Ya. Fotonya menjaga tanggal dan detail tetap terbaca dan selalu ada di iPhone Anda, tetapi toko atau service center bisa saja meminta kartu garansi dan nota aslinya. Simpan yang asli di satu map; wrnty memastikan Anda tahu kapan map itu perlu dibuka."
+        },
+        {
+          "q": "wrnty bisa dipakai di perangkat apa?",
+          "a": "Di iPhone dengan iOS 17 atau lebih baru. Dengan Premium, daftar item Anda disinkronkan lewat iCloud Anda sendiri, misalnya saat pindah ke iPhone baru. Tidak ada versi Android atau web. Cara kami menangani data ada di <a href=\"/privacy-policy.html\" hreflang=\"en\">kebijakan privasi (bahasa Inggris)</a>.",
+          "schema": "Di iPhone dengan iOS 17 atau lebih baru. Dengan Premium, daftar item Anda disinkronkan lewat iCloud Anda sendiri, misalnya saat pindah ke iPhone baru. Tidak ada versi Android atau web."
+        }
+      ]
+    },
+    "closing": {
+      "h2": "Tenggat berikutnya yang terlewat<br>bisa jadi mahal.",
+      "p": "Atau justru jadi klaim yang Anda ajukan tanpa repot mencari — karena wrnty diam-diam menghitung harinya. Tambahkan item pertama Anda dan rasakan sendiri."
+    }
+  }
+}
