@@ -319,7 +319,7 @@ def render(code: str, L: dict, content: dict, strings: dict, *, site: str, store
         "FEED_LINK": (f'\n  <link rel="alternate" type="application/rss+xml" '
                       f'title="{_esc(strings["blog_name"])}" href="{L["feed"]}">\n'
                       if has_posts else ""),
-        "RTL_CSS": '  <link rel="stylesheet" href="/css/rtl.css">\n' if rtl else "",
+        "RTL_CSS": '  <link rel="stylesheet" href="/css/i18n.css">\n',
         "JSONLD": _jsonld(code, L, land, url, site),
         "NAV_LABEL": _esc(land["nav_label"]),
         "NAV_BLOG": (f'          <li><a href="{prefix}/blog/">{strings["nav_blog"]}</a></li>\n'

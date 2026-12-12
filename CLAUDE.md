@@ -39,7 +39,7 @@ App repo: `12fdk/wrnty` (separate repo — this is the marketing site only).
   never hand-edit, including `/de/`); `tools/templates/blog-index.html` — `/<code>/blog/`
 - `tools/templates/post.html` — the post page; UI text comes from `{{S_*}}` placeholders
 - `posts/<code>/<slug>.md` → `<code>/blog/<slug>/`, `<code>/feed.xml`
-- `css/rtl.css` — loaded only on `dir="rtl"` pages (ar, he, ur)
+- `css/i18n.css` — loaded on every generated language page: script-aware type (`:lang()` line height, no negative tracking for Indic/Thai/CJK, CJK line breaking) and the `dir="rtl"` rules for ar, he, ur
 - `tools/store-assets.py` — localized screenshots (cut from the live App Store set; the app repo
   keeps only the strings) → `images/screenshots/<locale>/`, and Apple's localized badges →
   `images/app-store-badge-<code>.svg`

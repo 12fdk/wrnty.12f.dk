@@ -1,6 +1,37 @@
 /* ==========================================================================
-   Right-to-left pages (Arabic, Hebrew, Urdu): loaded after style.css only on
-   pages with <html dir="rtl">. style.css is written with physical left/right;
+   Language pages (/<code>/): loaded after style.css on every generated language
+   page. style.css is tuned for Latin type; this file adjusts it per script.
+   ========================================================================== */
+
+/* Scripts with stacked vowel signs and tall ascenders (Indic, Thai): the Latin
+   heading line height (1.12) makes lines collide, and negative tracking breaks
+   the shaping of conjuncts. */
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(p, li, .lede) { line-height: 1.75; }
+html:is(:lang(hi), :lang(mr), :lang(bn), :lang(gu), :lang(pa), :lang(or), :lang(ta),
+        :lang(te), :lang(kn), :lang(ml), :lang(th)) :is(.eyebrow, .strip-num, .plan-price, .step-badge,
+        .win-label, .plan-flag) { letter-spacing: 0; }
+
+/* Chinese, Japanese, Korean: no negative tracking on ideographs; break headings at
+   phrase boundaries (Japanese), keep Korean words whole, and balance heading lines
+   so a single character is not left alone on the last line. */
+html:is(:lang(ja), :lang(zh), :lang(ko)) :is(h1, h2, h3, h4) {
+  letter-spacing: 0;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+html:lang(ja) :is(h1, h2, h3, h4) { word-break: auto-phrase; }
+html:lang(ko) :is(h1, h2, h3, h4, p, li) { word-break: keep-all; }
+html:is(:lang(ja), :lang(zh)) :is(p, li) { line-break: strict; }
+
+/* ==========================================================================
+   Right-to-left pages (Arabic, Hebrew, Urdu): <html dir="rtl">.
+   style.css is written with physical left/right;
    this file flips the few rules where that matters, using logical properties so
    it stays correct if a rule is ever shared. Keep it small — most layout is flex
    and grid, which follows `dir` on its own.

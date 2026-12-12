@@ -63,7 +63,7 @@ WORDS_PER_MINUTE = 200
 # nothing in the build catches it because the repo is correct. Stamping a hash
 # of the file's own contents into the URL gives each version its own cache key,
 # so a changed asset is fetched immediately and an unchanged one stays cached.
-ASSETS = ("/css/style.css", "/js/main.js", "/css/tools.css", "/css/rtl.css",
+ASSETS = ("/css/style.css", "/js/main.js", "/css/tools.css", "/css/i18n.css",
           "/js/tools/dates.js", "/js/tools/checker.js", "/js/tools/letter.js")
 
 
@@ -1310,7 +1310,7 @@ def render_blog_index(lang: str, posts: list[Post]) -> str:
         "HOME": f"{L['prefix']}/", "BLOG": f"{L['prefix']}/blog/", "FEED": L["feed"],
         "STORE": attr(L["store"]), "LANG": L["html_lang"], "OG_LOCALE": L["og_locale"],
         "DIR_ATTR": ' dir="rtl"' if L["dir"] == "rtl" else "",
-        "RTL_CSS": '  <link rel="stylesheet" href="/css/rtl.css">\n' if L["dir"] == "rtl" else "",
+        "RTL_CSS": '  <link rel="stylesheet" href="/css/i18n.css">\n',
         "META_TITLE": attr(bi["meta_title"]), "DESCRIPTION": attr(bi["description"]),
         "OG_TITLE": attr(bi["og_title"]), "OG_DESCRIPTION": attr(bi["og_description"]),
         "OG_IMAGE_ALT": attr(land["og_image_alt"]), "NAV_LABEL": attr(land["nav_label"]),
