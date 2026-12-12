@@ -145,31 +145,64 @@ so the one-in-three cadence stays easy to audit.
 
 ### Ranked topic bank (fallback, and a map of angles that fit the app)
 
-
 Each entry names a real reader problem that a warranty-and-receipt tracker is a
-natural — not forced — part of the answer to. Pick the highest one not yet covered
-(struck through = already written; skip those):
+natural — not forced — part of the answer to. Pick the **highest open entry whose
+season fits today's date** (struck through = already written; skip those). An entry
+with a `Season:` window is only picked inside that window; outside it, take the next
+one. Entries without a window fit any week.
 
-1. ~~How to keep track of warranties without a drawer full of receipts~~ *(covered: how-to-keep-track-of-warranties)*
-2. ~~Is an extended warranty worth it?~~ *(covered: is-an-extended-warranty-worth-it)* — what you are actually buying, and when it pays · *"is an extended warranty worth it"*
-3. ~~How to make a warranty claim (and what to do when it's refused)~~ *(covered: how-to-make-a-warranty-claim)*
-4. ~~What counts as proof of purchase — and what to do when you've lost the receipt~~ *(covered: what-counts-as-proof-of-purchase)*
-5. ~~How long is the warranty on \[common things]~~ *(covered: how-long-is-the-warranty-on-common-things)*
-6. ~~Your consumer rights when something breaks~~ *(covered: consumer-rights-when-something-breaks)*
-7. ~~Repair it or replace it? A simple way to decide~~ *(covered: repair-it-or-replace-it)*
-8. ~~How to organise receipts so you can actually find them~~ *(covered: how-to-organise-receipts)*
-9. ~~Do you have to register a product to get the warranty?~~ *(covered: do-you-need-to-register-a-product)*
-10. ~~AppleCare and phone/laptop warranties — what's actually covered~~ *(covered: is-applecare-worth-it)*
-11. **Home contents insurance vs an extended warranty** — which covers what, and the overlap you're paying twice for · *"insurance vs extended warranty"*
-12. ~~How to build a home inventory (and why your insurer wants one)~~ *(covered: how-to-build-a-home-inventory)*
-13. ~~Warranty gotchas — the fine print that voids your cover~~ *(covered: warranty-gotchas-fine-print)*
-14. **What to do the week an appliance dies** — diagnose, check the cover, decide fast · *"appliance stopped working what to do"*
-15. ~~Which brands actually last~~ *(covered: which-brands-actually-last)*
-16. **Keeping warranties and receipts for a small business** — asset records without accounting software · *"track business equipment warranties"*
+Each entry gives: the angle · *the reader's search phrase* · tag · the primary
+source to build on · the internal link targets. Sources marked *(vetted)* are in the
+§3 table; every other URL must pass the §3 `curl` check before you cite it, and if it
+fails, fall back to a vetted one. The link targets exist today: guides at
+`/warranty/<brand>/` and `/rights/<country>/`, free tools at `/tools/<name>/`. Link
+them as plain `[text](/rights/uk/)` links in the body; they do **not** count as the
+required `/blog/<slug>/` sibling link (§4). The refill on 2026-12-12 checked each open
+entry against every post in `posts/`, the guide pages and the tools; still run
+`ls posts/` first, because a post may have landed since.
 
-If everything here is covered, write a sharper, fresher take on the strongest theme
-in the Reddit digest from a new angle — and note in your report that the bank needs
-refreshing. Never repeat an existing post's angle.
+1. **Got a gadget as a gift? Setting up its warranty when you weren't the buyer** — the giver holds the proof; what to ask them for (the order confirmation, not just the gift receipt), which terms say "original purchaser", recording the serial on day one · *"warranty on a gift without receipt"* · organizing · Season: 14 Dec–31 Jan · Source: Apple: Warranty and legal terms *(vetted)*, FTC: Warranties *(vetted)* · Links: `/warranty/apple/`, `/warranty/nintendo/`, `/warranty/sonos/`, `/tools/warranty-log/`, `/blog/gift-receipts-and-holiday-return-windows/`, `/blog/what-counts-as-proof-of-purchase/`. Not a repeat of the gift-receipts post, which is about *returning* gifts.
+2. **Faulty in the first few weeks: return it, reject it or claim the warranty?** — the dead-on-arrival decision: the shop's return policy vs the UK 30-day short-term right to reject vs the EU legal guarantee vs a US maker's warranty, and which route is fastest · *"new item faulty within 30 days refund or repair"* · warranty-tips · Season: 14 Dec–28 Feb · Source: Consumer Rights Act 2015 *(vetted)*, GOV.UK: Accepting returns and giving refunds *(vetted)*, European Commission: Guarantees and returns *(vetted)* · Links: `/rights/uk/`, `/rights/eu/`, `/rights/us/`, `/tools/claim-letter/`, `/blog/consumer-rights-when-something-breaks/`
+3. **Before your warranty expires: what to check in the last month** — test the thing, report a developing fault in writing before the date, decide on an extension with the facts in hand; the new-year audit of what runs out this year · *"warranty about to expire what to do"* · warranty-tips · Season: best in January, fits any week · Source: FTC: Warranties *(vetted)*, European Commission: Guarantees and returns *(vetted)* (the legal guarantee can outlast the maker's warranty) · Links: `/tools/warranty-checker/`, `/tools/warranty-log/`, `/rights/eu/`, `/blog/how-to-make-a-warranty-claim/`, `/blog/is-an-extended-warranty-worth-it/`
+4. **How long should you keep receipts?** — one table: as long as the warranty, as long as your statutory rights (country by country), as long as the tax authority wants, as long as you own the thing for insurance · *"how long to keep receipts"* · organizing · Season: best January–April (tax season), fits any week · Source: IRS: What kind of records should I keep *(vetted)*, IRS: How long should I keep records (`https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records`), Limitation Act 1980 s.5, England and Wales (`https://www.legislation.gov.uk/ukpga/1980/58/section/5`) · Links: `/rights/uk/`, `/rights/eu/`, `/rights/us/`, `/blog/how-to-organise-receipts/`, `/blog/what-counts-as-proof-of-purchase/`. Not a repeat of *how-to-organise-receipts*, which covers *which* receipts and a filing habit, not *how long*.
+5. **Buying refurbished or second-hand: what warranty do you actually get?** — refurbished by the maker vs by a reseller vs a private sale; whether the old warranty transfers; the EU rule that lets countries shorten the legal guarantee for used goods; few or no statutory rights in a private sale in many countries · *"refurbished warranty vs new"* · buying-guides · Season: best January–February (post-holiday resale), fits any week · Source: Directive (EU) 2019/771 *(vetted)*, Consumer Rights Act 2015 *(vetted)*, FTC: Businessperson's Guide to Federal Warranty Law *(vetted)*, Apple refurbished store (`https://www.apple.com/shop/refurbished`) · Links: `/rights/eu/`, `/rights/uk/`, `/warranty/apple/`, `/warranty/philips/` (its refurbished monitors carry a shorter repair warranty), `/blog/warranty-gotchas-fine-print/`
+6. **Home contents insurance vs an extended warranty** — which covers what, and the overlap you're paying twice for · *"insurance vs extended warranty"* · buying-guides · Source: FTC: Extended Warranties and Service Contracts *(vetted)*, Insurance Information Institute *(vetted)* · Links: `/blog/is-an-extended-warranty-worth-it/`, `/blog/how-to-build-a-home-inventory/`. Go deeper on the insurance side than *is-an-extended-warranty-worth-it*, which lists insurance only as one layer.
+7. **Warranty spreadsheet or warranty app? A fair comparison** — comparison post (§1): the columns a warranty spreadsheet needs, a free template, where a spreadsheet breaks down (reminders, receipt photos, finding it on your phone at the service desk) · *"warranty tracker spreadsheet template"* · organizing · Source: FTC: Warranties *(vetted)* (the details a claim needs) · Links: `/tools/warranty-log/`, `/blog/apple-notes-vs-warranty-app/`, `/blog/best-warranty-tracker-apps/`. Not a repeat of the Apple Notes comparison: this one is spreadsheets (Excel, Numbers, Google Sheets).
+8. **What to do the week an appliance dies** — diagnose, check the cover, decide fast · *"appliance stopped working what to do"* · warranty-tips · Source: FTC: Warranties *(vetted)*, the maker's own terms (Bosch, LG) · Links: `/warranty/bosch/`, `/warranty/lg/`, `/warranty/samsung/`, `/tools/warranty-checker/`, `/blog/repair-it-or-replace-it/`
+9. **Dead pixels and burn-in: what a TV or monitor warranty covers** — panel faults vs whole-set cover, separate panel warranties, why the maker's pixel policy matters, what to check when you unbox · *"is burn-in covered by warranty"* · buying-guides · Season: February (big-game TV sales) or October–November · Source: LG UK: Warranty information (`https://www.lg.com/uk/support/warranty-information/`; a separate OLED panel warranty on some ranges), the Philips US warranty policy (monitor terms) — both read for the guide pages on 2026-12-11 · Links: `/warranty/lg/`, `/warranty/philips/`, `/warranty/samsung/`, `/blog/what-your-warranty-actually-covers/`. State brand terms only as the guide pages state them, with their region.
+10. **Section 75 and chargeback: getting your money back on a faulty item (UK)** — when the card company is jointly liable with the seller, the price limits, why an expired maker's warranty does not end a valid claim, chargeback for debit cards · *"section 75 faulty item"* · warranty-tips · UK only; say so in the title · Source: Consumer Credit Act 1974 s.75 (`https://www.legislation.gov.uk/ukpga/1974/39/section/75`), Consumer Rights Act 2015 *(vetted)* · Links: `/rights/uk/`, `/tools/claim-letter/`, `/blog/consumer-rights-when-something-breaks/`
+11. **The EU right to repair: what changed on 31 July 2026** — the maker's new duty to repair some product groups (also for older purchases), repair at a reasonable price, and 12 more months of legal guarantee when you choose repair (only for contracts from 31 July 2026; countries may give more) · *"EU right to repair 2026"* · warranty-tips · EU only · Source: Directive (EU) 2024/1799 (`https://eur-lex.europa.eu/eli/dir/2024/1799/oj`), Directive (EU) 2019/771 *(vetted)* · Links: `/rights/eu/`, `/rights/germany/`, `/rights/denmark/`, `/blog/repair-it-or-replace-it/`. Read the directive's Annex II before naming products.
+12. **Has something you own been recalled? How to check** — where recalls are published (US, UK, EU), why the model and serial number are what you need, what a recall gives you that a warranty does not · *"how to check if a product is recalled"* · organizing · Source: GOV.UK: Product safety alerts, reports and recalls (`https://www.gov.uk/product-safety-alerts-reports-recalls`), EU Safety Gate (`https://ec.europa.eu/safety-gate-alerts/screen/webReport`), US CPSC recalls (`https://www.cpsc.gov/Recalls` returned 403 to curl from the spark on 2026-12-12; cite it only if your check passes) · Links: `/blog/do-you-need-to-register-a-product/`, `/blog/how-to-build-a-home-inventory/`
+13. **Buying a washing machine or fridge: read the warranty before you choose** — whole-unit vs parts-only years, motor and compressor cover, labour vs parts, registration conditions; the questions to ask in the shop · *"washing machine warranty what to look for"* · buying-guides · Season: March–May (spring appliance buying) · Source: Bosch Home Appliances US warranty, LG UK warranty (both read for the guide pages on 2026-12-11) · Links: `/warranty/bosch/`, `/warranty/lg/`, `/warranty/samsung/`, `/blog/how-long-is-the-warranty-on-common-things/`, `/blog/which-brands-actually-last/`. Do not repeat the duration table of *how-long-is-the-warranty-on-common-things*; this is the at-the-shop checklist.
+14. **What a barbecue grill warranty actually covers** — long headline years that apply to single parts, rust-through vs surface rust, paint, the assembly-and-use conditions, keeping the manual's warranty page · *"grill warranty rust"* · warranty-tips · Season: April–June · Source: Weber owner's manuals, Limited Warranty sections (read for the guide page on 2026-12-11) · Links: `/warranty/weber/`, `/blog/warranty-gotchas-fine-print/`
+15. **Moving house: the warranties, manuals and receipts to hand over or take** — appliances that stay with the house and whether their cover transfers, what to ask the seller for, updating your inventory and insurer · *"do appliance warranties transfer with the house"* · organizing · Season: May–August · Source: FTC: Businessperson's Guide to Federal Warranty Law *(vetted)* (full vs limited warranties and later owners, US), Insurance Information Institute *(vetted)* · Links: `/tools/warranty-log/`, `/warranty/bosch/`, `/warranty/weber/`, `/blog/how-to-build-a-home-inventory/`
+16. **Does a warranty work abroad? Buying on holiday or from another country** — maker warranties limited to the country or region of purchase, the EU legal guarantee across EU countries, grey imports and marketplace sellers · *"is warranty valid in another country"* · warranty-tips · Season: June–August (travel) · Source: European Commission: Guarantees and returns *(vetted)*, Apple: Warranty and legal terms *(vetted)*, the Nintendo US/Canada warranty page (valid only in the US and Canada, per the guide page) · Links: `/warranty/nintendo/`, `/warranty/apple/`, `/rights/eu/`, `/rights/us/`
+17. **Keeping warranties and receipts for a small business** — asset records without accounting software · *"track business equipment warranties"* · organizing · Source: IRS: What kind of records should I keep *(vetted)* · Links: `/tools/warranty-log/`, `/blog/how-to-organise-receipts/`. Business purchases can fall outside consumer law; say so.
+18. **A student laptop: the warranty, accident and theft checklist for term time** — what the maker's warranty covers, accident plans vs home insurance away from home, the serial number you need if it is stolen · *"laptop for college warranty or insurance"* · buying-guides · Season: July–September (back to school) · Source: Apple: Warranty and legal terms *(vetted)*, Insurance Information Institute *(vetted)* · Links: `/warranty/apple/`, `/blog/is-applecare-worth-it/`, `/blog/what-your-warranty-actually-covers/`. Keep it brand-neutral; *is-applecare-worth-it* already has the AppleCare angle.
+19. **Black Friday: check the warranty and the seller before you buy** — who the seller really is on a marketplace (your statutory rights are against them), the warranty on a deal-only model, the protection plan at checkout, which receipt to keep · *"black friday warranty marketplace seller"* · buying-guides · Season: 15 Oct–25 Nov · Source: FTC: Warranties *(vetted)*, European Commission: Guarantees and returns *(vetted)*, GOV.UK: Accepting returns and giving refunds *(vetted)* · Links: `/rights/eu/`, `/rights/uk/`, `/rights/us/`, `/tools/warranty-checker/`, `/blog/is-an-extended-warranty-worth-it/`
+
+**Already written** (from the earlier bank; never write these angles again):
+~~How to keep track of warranties without a drawer full of receipts~~ *(covered: how-to-keep-track-of-warranties)* ·
+~~Is an extended warranty worth it?~~ *(covered: is-an-extended-warranty-worth-it)* ·
+~~How to make a warranty claim (and what to do when it's refused)~~ *(covered: how-to-make-a-warranty-claim)* ·
+~~What counts as proof of purchase~~ *(covered: what-counts-as-proof-of-purchase)* ·
+~~How long is the warranty on \[common things]~~ *(covered: how-long-is-the-warranty-on-common-things)* ·
+~~Your consumer rights when something breaks~~ *(covered: consumer-rights-when-something-breaks)* ·
+~~Repair it or replace it?~~ *(covered: repair-it-or-replace-it)* ·
+~~How to organise receipts so you can actually find them~~ *(covered: how-to-organise-receipts)* ·
+~~Do you have to register a product to get the warranty?~~ *(covered: do-you-need-to-register-a-product)* ·
+~~AppleCare and phone/laptop warranties~~ *(covered: is-applecare-worth-it)* ·
+~~How to build a home inventory~~ *(covered: how-to-build-a-home-inventory)* ·
+~~Warranty gotchas: the fine print that voids your cover~~ *(covered: warranty-gotchas-fine-print)* ·
+~~Which brands actually last~~ *(covered: which-brands-actually-last)*.
+Posts written outside the bank count too: *gift-receipts-and-holiday-return-windows*,
+*what-your-warranty-actually-covers*, and the comparisons *best-warranty-tracker-apps*,
+*apple-notes-vs-warranty-app*, *wrnty-vs-warranly* and *wrnty-vs-warranty-keeper*.
+
+If every open entry is covered or out of season, write a sharper, fresher take on the
+strongest theme in the Reddit digest from a new angle, and note in your report that
+the bank needs refreshing. Also say so in the report when four or fewer open entries
+are left. Never repeat an existing post's angle.
 
 ---
 
