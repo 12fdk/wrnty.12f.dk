@@ -77,7 +77,7 @@
       "feature_list": "Suivi des garanties, stockage des reçus et documents, rappels avant expiration, widgets pour l'écran d'accueil et l'écran verrouillé, export PDF pour le SAV, synchronisation iCloud, recherche Spotlight, stockage sur l'appareil",
       "requirements": "iOS 17 ou version ultérieure, iPhone",
       "currency": "EUR",
-      "offer_description": "Gratuit jusqu'à 2 articles, rappels d'expiration compris. Premium est un achat unique : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression.",
+      "offer_description": "Gratuit jusqu'à 2 articles, avec un rappel d'expiration pour chacun. Premium est un achat unique : articles illimités, rappels au moment de votre choix, synchronisation iCloud, export PDF, partage et impression.",
       "webpage_name": "wrnty — l'application de garanties pour iPhone"
     },
     "nav_label": "Menu principal",
@@ -150,7 +150,7 @@
       "cards": [
         {
           "h3": "Un rappel avant l'expiration",
-          "p": "Indiquez la date d'achat et la durée de garantie : wrnty vous prévient à temps, et ses widgets affichent la prochaine échéance sur l'écran d'accueil et l'écran verrouillé. Vous faites jouer la garantie tant qu'elle court."
+          "p": "Indiquez la date d'achat et la durée de garantie : wrnty calcule l'échéance et vous envoie une notification à temps. Ses widgets affichent la prochaine échéance sur l'écran d'accueil et l'écran verrouillé. Vous faites jouer la garantie tant qu'elle court."
         },
         {
           "h3": "Le reçu, à portée de main",
@@ -162,14 +162,14 @@
         },
         {
           "h3": "Vos données restent à vous",
-          "p": "Aucun compte, aucune inscription. Vos articles restent sur votre appareil et ne se synchronisent que via votre propre iCloud — nulle part ailleurs."
+          "p": "Aucun compte, aucune inscription. Vos articles restent sur votre appareil ; avec Premium, ils se synchronisent uniquement via votre propre iCloud — nulle part ailleurs."
         }
       ],
       "more_sep": " — ",
       "more": [
         [
           "Rappels d'expiration",
-          "avec Premium, vous choisissez quand ils arrivent"
+          "inclus pour chaque article ; avec Premium, vous choisissez quand ils arrivent"
         ],
         [
           "Reçus &amp; documents",
@@ -181,7 +181,7 @@
         ],
         [
           "Synchronisation iCloud",
-          "votre liste via votre propre iCloud, y compris sur votre prochain iPhone"
+          "avec Premium, votre liste via votre propre iCloud, y compris sur votre prochain iPhone"
         ],
         [
           "Widgets",
@@ -240,7 +240,7 @@
         ],
         [
           "Trié comme vous voulez",
-          "Par date d'expiration, prix, date d'achat ou nom — ce qui arrive à échéance passe en premier."
+          "Par nom, échéance, magasin, date d'achat, prix ou marque. Triée par échéance, la liste place en premier ce qui expire le plus tôt."
         ]
       ],
       "alt_widget": "Widget de l'écran d'accueil avec les prochaines garanties à expirer et le temps restant",
@@ -257,11 +257,11 @@
         ],
         [
           "Tout reste sur votre appareil",
-          "Stocké en local, synchronisé uniquement via votre iCloud personnel."
+          "Stocké en local ; avec Premium, synchronisé uniquement via votre iCloud personnel."
         ],
         [
           "Ni pub, ni pistage, ni revente",
-          "Les éventuelles statistiques d'utilisation sont anonymes et se désactivent d'un geste. Conçu dans l'UE, conforme au RGPD."
+          "Les statistiques d'utilisation sont facultatives, anonymes et désactivables. Conçu dans l'UE, conforme au RGPD."
         ]
       ],
       "note": "Conçu au Danemark par <strong>12F ApS</strong> (CVR 45362957), avec <a href=\"/about.html\" hreflang=\"en\">une personne nommée qui répond de chaque mot de ce site (page en anglais)</a>. Pas de publicité, pas de revente de données, et nous ne publions aucun avis que nous n'avons pas reçu.",
@@ -360,7 +360,7 @@
         },
         {
           "q": "Faut-il quand même garder le ticket papier ?",
-          "a": "Oui. La photo garde la date et les détails lisibles, toujours sur vous, mais les conditions de garantie de certains fabricants demandent la preuve d'achat originale. Rangez l'original dans une pochette ; avec wrnty, vous savez quand vous en aurez besoin."
+          "a": "Oui. La photo garde la date et les détails lisibles, toujours sur vous, mais les conditions de garantie de certains fabricants demandent la preuve d'achat originale. Rangez l'original dans une pochette ; wrnty vous prévient avant la fin de la garantie."
         },
         {
           "q": "Sur quels appareils wrnty fonctionne-t-il ?",

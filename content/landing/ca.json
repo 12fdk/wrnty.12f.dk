@@ -77,7 +77,7 @@
       "feature_list": "Control de garanties, tiquets i documents, avisos de venciment, widgets a la pantalla d'inici i a la pantalla de bloqueig, exportació a PDF per a reclamacions, sincronització amb l'iCloud, cerca de Spotlight, emmagatzematge al dispositiu",
       "requirements": "iOS 17 o posterior, iPhone",
       "currency": "EUR",
-      "offer_description": "Gratis fins a 2 articles, amb avisos de venciment. Premium és un pagament únic: articles il·limitats, avisos quan tu triïs, sincronització amb l'iCloud, exportació a PDF, compartir i imprimir.",
+      "offer_description": "Gratis fins a 2 articles, amb un avís de venciment per a cadascun. Premium és un pagament únic: articles il·limitats, avisos quan tu triïs, sincronització amb l'iCloud, exportació a PDF, compartir i imprimir.",
       "webpage_name": "wrnty — app de garanties per a iPhone"
     },
     "nav_label": "Menú principal",
@@ -150,7 +150,7 @@
       "cards": [
         {
           "h3": "Un avís abans que caduqui",
-          "p": "Posa la data de compra i la durada de la garantia, i wrnty t'avisa amb temps; els widgets et mostren què venç a la pantalla d'inici i a la de bloqueig. Així reclames mentre la garantia encara és vigent."
+          "p": "Posa la data de compra i la durada de la garantia: wrnty calcula quan venç i t'envia un avís amb temps. Els widgets et mostren què venç a la pantalla d'inici i a la de bloqueig. Així reclames mentre la garantia encara és vigent."
         },
         {
           "h3": "El tiquet, a un toc",
@@ -162,14 +162,14 @@
         },
         {
           "h3": "Les teves dades són teves",
-          "p": "Sense compte ni registre. Els teus articles es queden al dispositiu i només se sincronitzen a través del teu iCloud — enlloc més."
+          "p": "Sense compte ni registre. Els teus articles es queden al dispositiu; amb Premium, només se sincronitzen a través del teu iCloud — enlloc més."
         }
       ],
       "more_sep": " — ",
       "more": [
         [
           "Avisos de venciment",
-          "amb Premium tries quan arriben"
+          "un per a cada article; amb Premium tries quan arriben"
         ],
         [
           "Tiquets i documents",
@@ -181,7 +181,7 @@
         ],
         [
           "Sincronització amb l'iCloud",
-          "la llista a través del teu iCloud, també al pròxim iPhone"
+          "amb Premium, la llista a través del teu iCloud, també al pròxim iPhone"
         ],
         [
           "Widgets",
@@ -240,7 +240,7 @@
         ],
         [
           "Ordenat com vulguis",
-          "Per venciment, preu, data de compra o nom — el que caduca aviat, a dalt de tot."
+          "Per nom, venciment, botiga, data de compra, preu o marca. Si l'ordenes per venciment, el que caduca abans queda a dalt."
         ]
       ],
       "alt_widget": "Widget de la pantalla d'inici amb les properes garanties que caduquen i el temps que queda",
@@ -257,11 +257,11 @@
         ],
         [
           "Tot es queda al dispositiu",
-          "Desat localment i sincronitzat només a través del teu iCloud personal."
+          "Desat localment; amb Premium, sincronitzat només a través del teu iCloud personal."
         ],
         [
           "Sense anuncis, seguiment ni venda de dades",
-          "L'analítica, si n'hi ha, és anònima i es desactiva amb un toc. Fet a la UE, d'acord amb el RGPD."
+          "L'analítica és opcional i anònima, i es pot desactivar. Fet a la UE, d'acord amb el RGPD."
         ]
       ],
       "note": "Fet a Dinamarca per <strong>12F ApS</strong> (CVR 45362957), amb <a href=\"/about.html\" hreflang=\"en\">una persona amb nom i cognoms que respon de cada paraula d'aquest web (pàgina en anglès)</a>. No fem publicitat, no venem dades i no publiquem opinions que no hàgim rebut.",
@@ -360,7 +360,7 @@
         },
         {
           "q": "He de guardar igualment el tiquet en paper?",
-          "a": "Sí. Amb la foto, la data i les dades sempre es llegeixen bé i les portes a sobre, però les condicions de garantia d'alguns fabricants demanen el comprovant original. Guarda l'original en una carpeta; amb wrnty sabràs quan el necessites."
+          "a": "Sí. Amb la foto, la data i les dades sempre es llegeixen bé i les portes a sobre, però les condicions de garantia d'alguns fabricants demanen el comprovant original. Guarda l'original en una carpeta; wrnty t'avisa abans que venci la garantia."
         },
         {
           "q": "En quins dispositius funciona wrnty?",

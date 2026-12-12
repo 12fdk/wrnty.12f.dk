@@ -77,7 +77,7 @@
       "feature_list": "Gestione delle garanzie, archivio di scontrini e documenti, promemoria di scadenza, widget per la schermata Home e la schermata di blocco, esportazione PDF per l'assistenza, sincronizzazione iCloud, ricerca Spotlight, dati salvati sul dispositivo",
       "requirements": "iOS 17 o versioni successive, iPhone",
       "currency": "EUR",
-      "offer_description": "Gratis fino a 2 articoli, promemoria di scadenza inclusi. Premium è un acquisto una tantum: articoli illimitati, promemoria nel momento che scegli tu, sincronizzazione iCloud, esportazione PDF, condivisione e stampa.",
+      "offer_description": "Gratis fino a 2 articoli, con un promemoria di scadenza per ognuno. Premium è un acquisto una tantum: articoli illimitati, promemoria nel momento che scegli tu, sincronizzazione iCloud, esportazione PDF, condivisione e stampa.",
       "webpage_name": "wrnty — l'app per le garanzie su iPhone"
     },
     "nav_label": "Menu principale",
@@ -150,7 +150,7 @@
       "cards": [
         {
           "h3": "Un promemoria prima della scadenza",
-          "p": "Inserisci la data d'acquisto e la durata della garanzia: wrnty ti avvisa per tempo, e i widget mostrano la prossima scadenza sulla schermata Home e sulla schermata di blocco. Così fai valere la garanzia finché è ancora valida."
+          "p": "Inserisci la data d'acquisto e la durata della garanzia: wrnty calcola la scadenza e ti avvisa per tempo con una notifica. I widget mostrano la prossima scadenza sulla schermata Home e sulla schermata di blocco. Così fai valere la garanzia finché è ancora valida."
         },
         {
           "h3": "Lo scontrino sempre a portata di mano",
@@ -162,14 +162,14 @@
         },
         {
           "h3": "I tuoi dati restano tuoi",
-          "p": "Nessun account, nessuna registrazione. I tuoi articoli restano sul tuo dispositivo e si sincronizzano solo tramite il tuo iCloud, da nessun'altra parte."
+          "p": "Nessun account, nessuna registrazione. I tuoi articoli restano sul tuo dispositivo; con Premium si sincronizzano solo tramite il tuo iCloud, da nessun'altra parte."
         }
       ],
       "more_sep": " — ",
       "more": [
         [
           "Promemoria di scadenza",
-          "con Premium scegli tu quando arrivano"
+          "inclusi per ogni articolo; con Premium scegli tu quando arrivano"
         ],
         [
           "Scontrini &amp; documenti",
@@ -181,7 +181,7 @@
         ],
         [
           "Sincronizzazione iCloud",
-          "il tuo elenco tramite il tuo iCloud, anche sul prossimo iPhone"
+          "con Premium, il tuo elenco tramite il tuo iCloud, anche sul prossimo iPhone"
         ],
         [
           "Widget",
@@ -240,7 +240,7 @@
         ],
         [
           "Ordinati come vuoi tu",
-          "Per scadenza, prezzo, data d'acquisto o nome: ciò che scade a breve sta in cima."
+          "Per nome, scadenza, negozio, data d'acquisto, prezzo o marca. Se li ordini per scadenza, in cima trovi quello che scade per primo."
         ]
       ],
       "alt_widget": "Widget della schermata Home con le prossime garanzie in scadenza e il tempo rimanente",
@@ -257,11 +257,11 @@
         ],
         [
           "Tutto resta sul tuo dispositivo",
-          "Salvato in locale, sincronizzato solo tramite il tuo iCloud personale."
+          "Salvato in locale; con Premium, sincronizzato solo tramite il tuo iCloud personale."
         ],
         [
           "Niente pubblicità, tracciamento o vendita di dati",
-          "Le eventuali statistiche d'uso sono anonime e si disattivano con un tocco. Realizzata nell'UE, conforme al GDPR."
+          "Le statistiche d'uso sono facoltative, anonime e si possono disattivare. Realizzata nell'UE, conforme al GDPR."
         ]
       ],
       "note": "Realizzata in Danimarca da <strong>12F ApS</strong> (CVR 45362957), con <a href=\"/about.html\" hreflang=\"en\">una persona con nome e cognome che risponde di ogni parola di questo sito (pagina in inglese)</a>. Niente pubblicità, niente vendita di dati e nessuna recensione pubblicata che non abbiamo ricevuto davvero.",
@@ -356,7 +356,7 @@
         },
         {
           "q": "Devo comunque conservare lo scontrino di carta?",
-          "a": "Sì. La foto tiene leggibili la data e i dettagli e ce l'hai sempre con te, ma le condizioni di garanzia di alcuni produttori chiedono la prova d'acquisto originale. Tieni l'originale in una cartellina; con wrnty sai dove si trova e quando ti serve."
+          "a": "Sì. La foto tiene leggibili la data e i dettagli e ce l'hai sempre con te, ma le condizioni di garanzia di alcuni produttori chiedono la prova d'acquisto originale. Tieni l'originale in una cartellina; wrnty ti avvisa prima che la garanzia scada."
         },
         {
           "q": "Su quali dispositivi funziona wrnty?",

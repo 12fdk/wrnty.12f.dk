@@ -77,7 +77,7 @@
       "feature_list": "Evidența garanțiilor, păstrarea bonurilor și a documentelor, mementouri de expirare, widgeturi pentru ecranul principal și ecranul de blocare, export PDF pentru service, sincronizare iCloud, căutare Spotlight, date stocate pe dispozitiv",
       "requirements": "iOS 17 sau o versiune ulterioară, iPhone",
       "currency": "RON",
-      "offer_description": "Gratuit pentru până la 2 articole, cu mementouri de expirare. Premium este o achiziție unică: articole nelimitate, mementouri când alegi tu, sincronizare iCloud, export PDF, partajare și imprimare.",
+      "offer_description": "Gratuit pentru până la 2 articole, cu un memento de expirare pentru fiecare. Premium este o achiziție unică: articole nelimitate, mementouri când alegi tu, sincronizare iCloud, export PDF, partajare și imprimare.",
       "webpage_name": "wrnty — aplicația pentru garanții pe iPhone"
     },
     "nav_label": "Meniu principal",
@@ -150,7 +150,7 @@
       "cards": [
         {
           "h3": "Un memento înainte de expirare",
-          "p": "Introduci data achiziției și durata garanției, iar wrnty te anunță din timp. Widgeturile îți arată următoarea expirare pe ecranul principal și pe ecranul de blocare. Așa apelezi la garanție cât timp e încă valabilă."
+          "p": "Introduci data achiziției și durata garanției, iar wrnty calculează când expiră și te anunță din timp printr-o notificare. Widgeturile îți arată următoarea expirare pe ecranul principal și pe ecranul de blocare. Așa apelezi la garanție cât timp e încă valabilă."
         },
         {
           "h3": "Bonul, mereu la îndemână",
@@ -162,14 +162,14 @@
         },
         {
           "h3": "Datele tale rămân ale tale",
-          "p": "Fără cont, fără înregistrare. Articolele tale stau pe dispozitivul tău și se sincronizează doar prin propriul tău iCloud, nicăieri altundeva."
+          "p": "Fără cont, fără înregistrare. Articolele tale stau pe dispozitivul tău; cu Premium, se sincronizează doar prin propriul tău iCloud, nicăieri altundeva."
         }
       ],
       "more_sep": " — ",
       "more": [
         [
           "Mementouri de expirare",
-          "cu Premium alegi tu când sosesc"
+          "câte unul pentru fiecare articol; cu Premium alegi tu când sosesc"
         ],
         [
           "Bonuri și documente",
@@ -181,7 +181,7 @@
         ],
         [
           "Sincronizare iCloud",
-          "lista ta prin propriul iCloud, și pe următorul iPhone"
+          "cu Premium, lista ta prin propriul iCloud, și pe următorul iPhone"
         ],
         [
           "Widgeturi",
@@ -240,7 +240,7 @@
         ],
         [
           "Ordonate cum vrei tu",
-          "După expirare, preț, data achiziției sau nume: ce expiră curând e sus."
+          "După nume, expirare, magazin, data achiziției, preț sau marcă. Când le ordonezi după expirare, sus apare ce expiră primul."
         ]
       ],
       "alt_widget": "Widget pe ecranul principal cu următoarele garanții care expiră și timpul rămas",
@@ -257,11 +257,11 @@
         ],
         [
           "Totul rămâne pe dispozitiv",
-          "Stocat local, sincronizat doar prin iCloud-ul tău personal."
+          "Stocat local; cu Premium, sincronizat doar prin iCloud-ul tău personal."
         ],
         [
           "Fără reclame, urmărire sau vânzare de date",
-          "Eventualele statistici de utilizare sunt anonime și se dezactivează dintr-o atingere. Creată în UE, conformă GDPR."
+          "Statisticile de utilizare sunt opționale, anonime și pot fi dezactivate. Creată în UE, conformă GDPR."
         ]
       ],
       "note": "Creată în Danemarca de <strong>12F ApS</strong> (CVR 45362957), cu <a href=\"/about.html\" hreflang=\"en\">un om cu nume și prenume care răspunde de fiecare cuvânt de pe acest site (pagină în engleză)</a>. Nu avem reclame, nu vindem date și nu publicăm recenzii pe care nu le-am primit.",
@@ -356,7 +356,7 @@
         },
         {
           "q": "Mai trebuie să păstrez bonul de hârtie?",
-          "a": "Da. Poza păstrează data și detaliile lizibile și o ai mereu la tine, dar condițiile de garanție ale unor producători cer dovada de cumpărare în original. Ține originalul într-un dosar; cu wrnty știi unde e și când ai nevoie de el."
+          "a": "Da. Poza păstrează data și detaliile lizibile și o ai mereu la tine, dar condițiile de garanție ale unor producători cer dovada de cumpărare în original. Ține originalul într-un dosar; wrnty îți amintește înainte să expire garanția."
         },
         {
           "q": "Pe ce dispozitive merge wrnty?",

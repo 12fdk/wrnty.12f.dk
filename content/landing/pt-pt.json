@@ -1,7 +1,20 @@
 {
   "modified": "2026-12-12",
   "date": {
-    "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+    "months": [
+      "janeiro",
+      "fevereiro",
+      "março",
+      "abril",
+      "maio",
+      "junho",
+      "julho",
+      "agosto",
+      "setembro",
+      "outubro",
+      "novembro",
+      "dezembro"
+    ],
     "pattern": "{d} de {month} de {y}"
   },
   "strings": {
@@ -21,7 +34,7 @@
     "by": "Por",
     "edited_by": "Revisão:",
     "all_posts": "← Todos os artigos",
-    "cta_title": "Não deixe passar mais nenhuma garantia",
+    "cta_title": "Deixe de pagar reparações que a garantia ainda cobria",
     "cta_text": "O wrnty reúne as suas garantias e talões num só sítio e avisa-o antes de cada uma expirar. Pagamento único, sem subscrição.",
     "badge_aria": "Descarregar o wrnty na App Store",
     "badge_alt": "Descarregar na App Store",
@@ -64,15 +77,22 @@
       "feature_list": "Controlo de garantias, talões, faturas e documentos, avisos de expiração, widgets no ecrã principal e no ecrã bloqueado, exportação em PDF para reclamações, sincronização iCloud, pesquisa Spotlight, dados guardados no dispositivo",
       "requirements": "iOS 17 ou posterior, iPhone",
       "currency": "EUR",
-      "offer_description": "Grátis até 2 artigos, com avisos de expiração. O Premium é um pagamento único: artigos ilimitados, escolha de quando chega cada aviso, sincronização iCloud, exportação em PDF, partilhar e imprimir.",
+      "offer_description": "Grátis até 2 artigos, com um aviso de expiração para cada um. O Premium é um pagamento único: artigos ilimitados, escolha de quando chega cada aviso, sincronização iCloud, exportação em PDF, partilhar e imprimir.",
       "webpage_name": "wrnty, a app de garantias para iPhone"
     },
     "nav_label": "Menu principal",
     "hero": {
       "h1": "Quando algo avaria,<br><span class=\"mark\">o talão já lá está.</span>",
       "sub": "O wrnty é a app de garantias para iPhone: o talão ou a fatura, a data de compra e a duração da garantia num só sítio, um aviso antes de a garantia expirar e tudo à mão quando voltar à loja.",
-      "secondary": {"href": "#how-it-works", "text": "Como funciona ↓"},
-      "trust": ["Pagamento único, sem subscrição", "Sem conta", "Os seus dados ficam no seu telemóvel"],
+      "secondary": {
+        "href": "#how-it-works",
+        "text": "Como funciona ↓"
+      },
+      "trust": [
+        "Pagamento único, sem subscrição",
+        "Sem conta",
+        "Os seus dados ficam no seu telemóvel"
+      ],
       "shots_label": "Capturas de ecrã do wrnty",
       "alt_detail": "Ficha de um iPhone 15 Pro com a loja, o preço, a data de compra, 24 meses de garantia e o tempo que falta",
       "alt_list": "A lista de garantias do wrnty com o valor total em garantia e quatro artigos ativos",
@@ -81,10 +101,22 @@
     "strip": {
       "label": "Em resumo",
       "items": [
-        ["Pagamento único", "nunca uma subscrição"],
-        ["Sem conta", "sem registo nem palavras-passe"],
-        ["Zero", "anúncios, rastreio ou venda de dados"],
-        ["Português", "e mais 45 idiomas"]
+        [
+          "Pagamento único",
+          "nunca uma subscrição"
+        ],
+        [
+          "Sem conta",
+          "sem registo nem palavras-passe"
+        ],
+        [
+          "Zero",
+          "anúncios, rastreio ou venda de dados"
+        ],
+        [
+          "Português",
+          "e mais 45 idiomas"
+        ]
       ]
     },
     "know": {
@@ -93,9 +125,21 @@
       "h2": "A reparação que acaba por pagar <span class=\"mark\">com a garantia ainda válida</span>",
       "lede": "Pedir fatura com contribuinte já é hábito. Encontrá-la meses depois é outra história: uma reclamação raramente falha pela garantia em si, mas por uma data esquecida e um talão que ninguém encontra.",
       "cards": [
-        {"label": "A data", "h3": "Ninguém se lembra de quando acaba", "p": "Cada garantia tem o seu prazo, que normalmente começa a contar a partir da compra. Sabe dizer quando termina a do frigorífico, a do telemóvel ou a dos auscultadores? Pouca gente sabe, e a pergunta só surge no dia em que alguma coisa avaria."},
-        {"label": "O talão", "h3": "O talão apaga-se", "p": "O talão que sai da caixa é normalmente impresso em papel térmico, que se apaga com o calor, a luz e o tempo na carteira. Uma fotografia no dia da compra mantém a data e o valor legíveis. Guarde também o original: há garantias que o pedem."},
-        {"label": "A papelada", "h3": "Cada papel para o seu lado", "p": "A fatura da loja online chega por e-mail, o certificado de garantia vem dentro da caixa e o número de série está numa etiqueta na parte de trás do aparelho. Para acionar a garantia é preciso tudo junto. Se já estiver junto, é coisa de minutos."}
+        {
+          "label": "A data",
+          "h3": "Ninguém se lembra de quando acaba",
+          "p": "Cada garantia tem o seu prazo, que normalmente começa a contar a partir da compra. Sabe dizer quando termina a do frigorífico, a do telemóvel ou a dos auscultadores? Pouca gente sabe, e a pergunta só surge no dia em que alguma coisa avaria."
+        },
+        {
+          "label": "O talão",
+          "h3": "O talão apaga-se",
+          "p": "O talão que sai da caixa é normalmente impresso em papel térmico, que se apaga com o calor, a luz e o tempo na carteira. Uma fotografia no dia da compra mantém a data e o valor legíveis. Guarde também o original: há garantias que o pedem."
+        },
+        {
+          "label": "A papelada",
+          "h3": "Cada papel para o seu lado",
+          "p": "A fatura da loja online chega por e-mail, o certificado de garantia vem dentro da caixa e o número de série está numa etiqueta na parte de trás do aparelho. Para acionar a garantia é preciso tudo junto. Se já estiver junto, é coisa de minutos."
+        }
       ],
       "nudge": "O que diz a lei na UE, em resumo e com fontes (em inglês): <a href=\"/rights/eu/\" hreflang=\"en\">Os seus direitos de garantia na UE (em inglês) →</a>"
     },
@@ -104,30 +148,81 @@
       "h2": "Tudo o que uma garantia pede, <span class=\"underline-doodle\">nada a mais</span>",
       "lede": "Uma pasta de talões funciona enquanto a mantiver em dia e se lembrar de a abrir a tempo. Dessa segunda parte trata o wrnty.",
       "cards": [
-        {"h3": "Um aviso antes de expirar", "p": "Indique a duração da garantia e o wrnty avisa-o com antecedência, para que reclame enquanto ainda está válida. E os widgets mostram o que expira a seguir."},
-        {"h3": "O talão à distância de um toque", "p": "Fotografe o talão, a fatura, o certificado de garantia e a placa de características do aparelho. Também aceita PDF, como a fatura de uma compra online."},
-        {"h3": "Paga uma vez e pronto", "p": "Sem mensalidades, sem renovações e sem períodos experimentais que se transformam em subscrição. Compra o Premium uma vez e fica seu."},
-        {"h3": "Os seus dados são seus", "p": "Sem conta nem registo. Os seus artigos ficam no seu dispositivo e só sincronizam através do seu próprio iCloud, em mais lado nenhum."}
+        {
+          "h3": "Um aviso antes de expirar",
+          "p": "Indique a data de compra e a duração da garantia: o wrnty calcula quando expira e avisa-o com antecedência, para que reclame enquanto ainda está válida. E os widgets mostram o que expira a seguir no ecrã principal e no ecrã bloqueado."
+        },
+        {
+          "h3": "O talão à distância de um toque",
+          "p": "Fotografe o talão, a fatura, o certificado de garantia e a placa de características do aparelho. Também aceita PDF, como a fatura de uma compra online."
+        },
+        {
+          "h3": "Paga uma vez e pronto",
+          "p": "Sem mensalidades, sem renovações e sem períodos experimentais que se transformam em subscrição. Compra o Premium uma vez e fica seu."
+        },
+        {
+          "h3": "Os seus dados são seus",
+          "p": "Sem conta nem registo. Os seus artigos ficam no seu dispositivo e, com o Premium, só sincronizam através do seu próprio iCloud, em mais lado nenhum."
+        }
       ],
       "more_sep": " — ",
       "more": [
-        ["Avisos de expiração", "com o Premium escolhe quando chegam"],
-        ["Talões e documentos", "fotografias e PDF, tantos quantos cada artigo precisar"],
-        ["Exportar para PDF", "um resumo arrumado para a loja ou para a seguradora"],
-        ["Sincronização iCloud", "a sua lista no seu próprio iCloud, também no próximo iPhone"],
-        ["Widgets", "o que expira a seguir, no ecrã principal e no ecrã bloqueado"],
-        ["Pesquisa Spotlight", "abra um produto diretamente a partir da pesquisa do iOS"],
-        ["Categorias, marcas e números de série", "arrumados como lhe der mais jeito"],
-        ["Modo escuro e VoiceOver", "uma app nativa de iOS, pensada para ser acessível"]
+        [
+          "Avisos de expiração",
+          "um para cada artigo; com o Premium escolhe quando chegam"
+        ],
+        [
+          "Talões e documentos",
+          "fotografias e PDF, tantos quantos cada artigo precisar"
+        ],
+        [
+          "Exportar para PDF",
+          "um resumo arrumado para a loja ou para a seguradora"
+        ],
+        [
+          "Sincronização iCloud",
+          "com o Premium, a sua lista no seu próprio iCloud, também no próximo iPhone"
+        ],
+        [
+          "Widgets",
+          "o que expira a seguir, no ecrã principal e no ecrã bloqueado"
+        ],
+        [
+          "Pesquisa Spotlight",
+          "abra um produto diretamente a partir da pesquisa do iOS"
+        ],
+        [
+          "Categorias, marcas e números de série",
+          "arrumados como lhe der mais jeito"
+        ],
+        [
+          "Modo escuro e VoiceOver",
+          "uma app nativa de iOS, pensada para ser acessível"
+        ]
       ]
     },
     "how": {
       "eyebrow": "Como funciona",
       "h2": "Três passos. Depois pode <span class=\"mark\">esquecer o assunto</span>.",
       "steps": [
-        {"badge": "Adicionar", "h3": "Talão fotografado, data registada", "p": "Escreva o produto, a loja, a data de compra e a duração da garantia, e junte uma fotografia do talão. As durações mais comuns ficam a um toque. A app não lê o talão por si: assim sabe exatamente o que ficou guardado.", "alt": "O formulário «Adicionar artigo de garantia» com fotografia do produto, nome, marca, loja, data de compra e preço"},
-        {"badge": "Receber o aviso", "h3": "O wrnty vigia a data", "p": "Antes de uma garantia expirar, recebe uma notificação. Sem lembretes para marcar no calendário e sem o famoso «então isto não foi no ano passado?».", "alt": "Notificação no ecrã bloqueado: uma garantia está quase a expirar"},
-        {"badge": "Reclamar", "h3": "Tudo junto para a reclamação", "p": "Com um toque vê o talão, o número de série e as datas. Ou exporta um PDF para a loja ou para a seguradora.", "alt": "O ecrã «Exportar para PDF» com a pré-visualização dos dados do artigo, das fotografias do artigo e das do talão"}
+        {
+          "badge": "Adicionar",
+          "h3": "Talão fotografado, data registada",
+          "p": "Escreva o produto, a loja, a data de compra e a duração da garantia, e junte uma fotografia do talão. As durações mais comuns ficam a um toque. A app não lê o talão por si: assim sabe exatamente o que ficou guardado.",
+          "alt": "O formulário «Adicionar artigo de garantia» com fotografia do produto, nome, marca, loja, data de compra e preço"
+        },
+        {
+          "badge": "Receber o aviso",
+          "h3": "O wrnty vigia a data",
+          "p": "Antes de uma garantia expirar, recebe uma notificação. Sem lembretes para marcar no calendário e sem o famoso «então isto não foi no ano passado?».",
+          "alt": "Notificação no ecrã bloqueado: uma garantia está quase a expirar"
+        },
+        {
+          "badge": "Reclamar",
+          "h3": "Tudo junto para a reclamação",
+          "p": "Com um toque vê o talão, o número de série e as datas. Ou exporta um PDF para a loja ou para a seguradora.",
+          "alt": "O ecrã «Exportar para PDF» com a pré-visualização dos dados do artigo, das fotografias do artigo e das do talão"
+        }
       ]
     },
     "glance": {
@@ -135,9 +230,18 @@
       "h2": "Veja o que está a expirar <span class=\"underline-doodle\">sem abrir a app</span>",
       "lede": "Não devia ter de pensar em garantias. Só quando compensa.",
       "items": [
-        ["Widgets no ecrã principal e no ecrã bloqueado", "O que expira a seguir e quantos dias faltam."],
-        ["O total num relance", "Quanto do que comprou está neste momento na garantia, artigo a artigo."],
-        ["Ordenado à sua maneira", "Por expiração, preço, data de compra ou nome: o que está para breve aparece primeiro."]
+        [
+          "Widgets no ecrã principal e no ecrã bloqueado",
+          "O que expira a seguir e quantos dias faltam."
+        ],
+        [
+          "O total num relance",
+          "Quanto do que comprou está neste momento na garantia, artigo a artigo."
+        ],
+        [
+          "Ordenado à sua maneira",
+          "Por nome, expiração, loja, data de compra, preço ou marca. Ordenado por expiração, o que expira primeiro aparece no topo."
+        ]
       ],
       "alt_widget": "Um widget no ecrã principal com as próximas garantias a expirar e o tempo que falta",
       "alt_list": "A lista de garantias com o valor total e o estado de cada artigo"
@@ -147,9 +251,18 @@
       "h2": "Privada de raiz, <span class=\"underline-doodle\">não escondida nas definições</span>",
       "lede": "Os seus talões mostram o que tem e quanto pagou. O wrnty trata-os com esse cuidado.",
       "items": [
-        ["Sem conta nem registo", "Nada para criar, nada para esquecer, nada para ser pirateado."],
-        ["Fica no seu dispositivo", "Guardado localmente e sincronizado apenas através do seu iCloud pessoal."],
-        ["Sem anúncios, sem rastreio, sem venda de dados", "As estatísticas de utilização são anónimas e desativam-se com um toque. Feita na UE, em conformidade com o RGPD."]
+        [
+          "Sem conta nem registo",
+          "Nada para criar, nada para esquecer, nada para ser pirateado."
+        ],
+        [
+          "Fica no seu dispositivo",
+          "Guardado localmente; com o Premium, sincronizado apenas através do seu iCloud pessoal."
+        ],
+        [
+          "Sem anúncios, sem rastreio, sem venda de dados",
+          "As estatísticas de utilização são opcionais, anónimas e podem ser desativadas. Feita na UE, em conformidade com o RGPD."
+        ]
       ],
       "note": "Feita na Dinamarca pela <strong>12F ApS</strong> (CVR 45362957). Por trás de cada palavra deste site está <a href=\"/about.html\" hreflang=\"en\">uma pessoa identificada, com nome e apelido (página em inglês)</a>. Não mostramos anúncios, não vendemos dados e não inventamos opiniões.",
       "alt": "Ecrã de privacidade: sem conta nem registo, dados no dispositivo, sincronização privada com o iCloud, sem anúncios e sem rastreio"
@@ -162,11 +275,31 @@
       "col_manual": "À mão",
       "col_us": "Com o wrnty",
       "rows": [
-        ["Encontrar o talão 20 meses depois", "Gaveta, dossier, e-mail", "Um toque no artigo"],
-        ["Saber quando acaba a garantia", "Não sabe, até já ter acabado", "Um aviso antes de expirar"],
-        ["Um talão legível", "Papel térmico que se apaga", "Uma fotografia do dia da compra"],
-        ["A papelada para reclamar", "Esperar que esteja tudo lá", "Um PDF em segundos"],
-        ["Quanto custa", "De vez em quando, uma reclamação perdida", "Um único pagamento"]
+        [
+          "Encontrar o talão 20 meses depois",
+          "Gaveta, dossier, e-mail",
+          "Um toque no artigo"
+        ],
+        [
+          "Saber quando acaba a garantia",
+          "Não sabe, até já ter acabado",
+          "Um aviso antes de expirar"
+        ],
+        [
+          "Um talão legível",
+          "Papel térmico que se apaga",
+          "Uma fotografia do dia da compra"
+        ],
+        [
+          "A papelada para reclamar",
+          "Esperar que esteja tudo lá",
+          "Um PDF em segundos"
+        ],
+        [
+          "Quanto custa",
+          "De vez em quando, uma reclamação perdida",
+          "Um único pagamento"
+        ]
       ]
     },
     "pricing": {
@@ -177,7 +310,13 @@
         "name": "Grátis",
         "price": "Grátis",
         "note": "Chega para as duas coisas que mais lhe importam.",
-        "items": ["Até 2 artigos", "Fotografias de talões e comprovativos de compra", "Dados do produto, números de série e categorias", "Aviso de expiração para cada artigo", "Organize por marca, categoria e data"],
+        "items": [
+          "Até 2 artigos",
+          "Fotografias de talões e comprovativos de compra",
+          "Dados do produto, números de série e categorias",
+          "Aviso de expiração para cada artigo",
+          "Organize por marca, categoria e data"
+        ],
         "cta": "Começar grátis"
       },
       "premium": {
@@ -185,7 +324,12 @@
         "name": "Premium",
         "price": "Paga uma vez",
         "note": "Compra uma vez e fica seu. Nunca uma subscrição.",
-        "items": ["Artigos ilimitados", "Escolha quando chega cada aviso", "Exportar para PDF para reclamar", "Sincronização iCloud, partilhar e imprimir"],
+        "items": [
+          "Artigos ilimitados",
+          "Escolha quando chega cada aviso",
+          "Exportar para PDF para reclamar",
+          "Sincronização iCloud, partilhar e imprimir"
+        ],
         "cta": "Descarregar o wrnty"
       },
       "footnote": "O Premium é uma compra única dentro da app: a App Store mostra o preço atual na sua moeda. Nunca uma subscrição."
@@ -194,12 +338,31 @@
       "eyebrow": "Perguntas",
       "h2": "As perguntas que nos fazem",
       "items": [
-        {"q": "O wrnty é gratuito?", "a": "Até dois artigos, sim, com fotografias do talão, dados do produto, categorias e o aviso de expiração. O Premium é um pagamento único, sem subscrição: artigos ilimitados, escolha de quando chega cada aviso, sincronização iCloud, exportação em PDF e a opção de partilhar e imprimir."},
-        {"q": "O Premium é mesmo um pagamento único?", "a": "Sim. Paga uma vez e o Premium fica seu. Não há mensalidade, nem renovação, nem período experimental que se transforme em subscrição sem dar por isso. O preço atual aparece na App Store."},
-        {"q": "Preciso de criar uma conta?", "a": "Não. Não há registo nem início de sessão. Os seus artigos ficam no seu dispositivo e, se ativar a sincronização, passam apenas pelo seu próprio iCloud."},
-        {"q": "O wrnty lê o talão automaticamente?", "a": "Não. Escreve o produto, a loja, a data de compra e a duração da garantia, e junta uma fotografia do talão ou o PDF da fatura, por exemplo a que recebeu por e-mail. Demora menos de um minuto por artigo e sabe exatamente o que ficou guardado."},
-        {"q": "Continuo a ter de guardar o talão em papel?", "a": "Sim. A fotografia mantém a data e os dados legíveis e sempre consigo, mas as condições de garantia de alguns fabricantes pedem o comprovativo original. Guarde o original numa pasta; o wrnty garante que sabe onde está e quando vai precisar dele."},
-        {"q": "Em que dispositivos funciona o wrnty?", "a": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web. A forma como tratamos os dados está na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.", "schema": "No iPhone com iOS 17 ou posterior. Através do seu próprio iCloud, os seus artigos acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web."}
+        {
+          "q": "O wrnty é gratuito?",
+          "a": "Até dois artigos, sim, com fotografias do talão, dados do produto, categorias e um aviso de expiração para cada artigo. O Premium é um pagamento único, sem subscrição: artigos ilimitados, escolha de quando chega cada aviso, sincronização iCloud, exportação em PDF e a opção de partilhar e imprimir."
+        },
+        {
+          "q": "O Premium é mesmo um pagamento único?",
+          "a": "Sim. Paga uma vez e o Premium fica seu. Não há mensalidade, nem renovação, nem período experimental que se transforme em subscrição sem dar por isso. O preço atual aparece na App Store."
+        },
+        {
+          "q": "Preciso de criar uma conta?",
+          "a": "Não. Não há registo nem início de sessão. Os seus artigos ficam no seu dispositivo; com o Premium, e se ativar a sincronização, passam apenas pelo seu próprio iCloud."
+        },
+        {
+          "q": "O wrnty lê o talão automaticamente?",
+          "a": "Não. Escreve o produto, a loja, a data de compra e a duração da garantia, e junta uma fotografia do talão ou o PDF da fatura, por exemplo a que recebeu por e-mail. Demora menos de um minuto por artigo e sabe exatamente o que ficou guardado."
+        },
+        {
+          "q": "Continuo a ter de guardar o talão em papel?",
+          "a": "Sim. A fotografia mantém a data e os dados legíveis e sempre consigo, mas as condições de garantia de alguns fabricantes pedem o comprovativo original. Guarde o original numa pasta; o wrnty avisa-o antes de a garantia expirar."
+        },
+        {
+          "q": "Em que dispositivos funciona o wrnty?",
+          "a": "No iPhone com iOS 17 ou posterior. Com o Premium, os seus artigos sincronizam através do seu próprio iCloud e acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web. A forma como tratamos os dados está na nossa <a href=\"/privacy-policy.html\" hreflang=\"en\">política de privacidade (em inglês)</a>.",
+          "schema": "No iPhone com iOS 17 ou posterior. Com o Premium, os seus artigos sincronizam através do seu próprio iCloud e acompanham-no quando muda de iPhone. Não existe versão para Android nem para a web."
+        }
       ]
     },
     "closing": {
