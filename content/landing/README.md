@@ -67,7 +67,7 @@ Copy `fr.json` (or the English reference in the PR for #32) and replace every va
 | Field | What |
 |---|---|
 | `modified` | ISO date the copy last changed (the sitemap's `lastmod`) |
-| `date.months`, `date.pattern` | 12 month names and e.g. `"{d}. {month} {y}"` or `"{y}年{m}月{d}日"` (post dates) |
+| `date.months`, `date.pattern` | 12 month names and e.g. `"{d}. {month} {y}"`, `"{y}年{m}月{d}日"`, or Thai `"{d} {month} {by}"` ({by} = Buddhist-era year) — post dates |
 | `strings` | UI strings, same keys as English in `tools/i18n.py` (nav, footer, post template, tag labels) |
 | `landing.meta_title` … `og_image_alt` | `<title>`, meta description, keywords, Open Graph |
 | `landing.schema` | SoftwareApplication / WebPage JSON-LD: store name, description, features, currency code |

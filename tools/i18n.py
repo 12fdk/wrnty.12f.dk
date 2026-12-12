@@ -197,7 +197,8 @@ for _code, _c in CONTENT.items():
 
 
 def date_long(lang: str, d) -> str:
-    return DATE_PATTERN[lang].format(d=d.day, m=d.month, y=d.year,
+    # {by}: the Buddhist-era year (Thai dates: 2026 → 2569).
+    return DATE_PATTERN[lang].format(d=d.day, m=d.month, y=d.year, by=d.year + 543,
                                      month=MONTHS[lang][d.month - 1])
 
 

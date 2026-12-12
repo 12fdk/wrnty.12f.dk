@@ -229,7 +229,7 @@
         "name": "アカウントは必要ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "いいえ。登録もログインもありません。アイテムは端末に保存され、同期をオンにした場合にのみ、ご自身のiCloudを通じて同期されます。"
+          "text": "いいえ。登録もログインもありません。アイテムは端末に保存されます。プレミアムなら、ご自身のiCloudを通じた同期をオンにすることもできます。"
         }
       },
       {
@@ -245,7 +245,7 @@
         "name": "紙の保証書やレシートは捨ててもいいですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "いいえ、原本は保管しておいてください。写真があれば日付や内容はいつでも読めますが、修理の際に保証書やレシートの原本を求められることがあります。原本は取扱説明書と一緒にファイルへ。いつ必要になるかは、wrntyが知らせてくれます。"
+          "text": "いいえ、原本は保管しておいてください。写真があれば日付や内容はいつでも読めますが、修理の際に保証書やレシートの原本を求められることがあります。原本は取扱説明書と一緒にファイルへ。保証が切れる前には、wrntyがお知らせします。"
         }
       },
       {
@@ -253,7 +253,7 @@
         "name": "どの端末で使えますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "iOS 17以降のiPhoneで使えます。ご自身のiCloudを通じて、新しいiPhoneに機種変更してもアイテムはそのまま引き継がれます。Android版やWeb版はありません。"
+          "text": "iOS 17以降のiPhoneで使えます。プレミアムなら、ご自身のiCloudを通じて同期されるので、新しいiPhoneに機種変更してもアイテムはそのまま引き継がれます。Android版やWeb版はありません。"
         }
       }
     ]
@@ -360,7 +360,7 @@
           <article class="win fade-in">
             <span class="win-label">保証書</span>
             <h3>販売店印と購入日、そろっていますか</h3>
-            <p>家電の保証書には、販売店印と購入日の記入欄があるのが一般的です。記入がないと無効になると書かれた保証書も少なくありません。通販などで印のない場合は、レシートや納品書をあわせて求められることがあります。</p>
+            <p>家電の保証書には、販売店印と購入日の記入欄があるのが一般的です。「記入がない場合は無効」と書かれた保証書も少なくありません。通販などで印がない場合は、レシートや納品書の提示を求められることがあります。</p>
           </article>
 
           <article class="win fade-in">
@@ -394,7 +394,7 @@
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
             </div>
             <h3>期限が切れる前にお知らせ</h3>
-            <p>保証期限を入力しておけば、早めに通知でお知らせします。ホーム画面やロック画面でも確認できるので、保証期間内に余裕をもって修理に出せます。</p>
+            <p>購入日と保証期間を入力すれば、wrntyが保証期限を計算し、切れる前に通知でお知らせします。保証期間内に余裕をもって修理に出せます。次に期限が来るものは、ホーム画面とロック画面のウィジェットでも確認できます。</p>
           </article>
 
           <article class="feature fade-in">
@@ -418,7 +418,7 @@
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
             <h3>データはあなたのもの</h3>
-            <p>アカウントも登録も不要。アイテムはお使いの端末に保存され、同期はご自身のiCloudを通じてのみ行われます。それ以外の場所には送られません。</p>
+            <p>アカウントも登録も不要。アイテムはお使いの端末に保存されます。プレミアムなら、ご自身のiCloudを通じてのみ同期され、それ以外の場所には送られません。</p>
           </article>
         </div>
 
@@ -489,11 +489,11 @@
               </li>
               <li>
                 <span class="bullet" aria-hidden="true">💚</span>
-                <span><strong>合計金額をひと目で</strong><span class="txt">買ったもののうち、いま保証期間内にあるものの合計を、アイテムごとに。</span></span>
+                <span><strong>合計金額をひと目で</strong><span class="txt">いま保証期間内にあるものの合計金額がわかります。</span></span>
               </li>
               <li>
                 <span class="bullet" aria-hidden="true">🗂️</span>
-                <span><strong>好きな順に並べ替え</strong><span class="txt">期限、価格、購入日、名前の順で。期限が近いものがいちばん上に来ます。</span></span>
+                <span><strong>好きな順に並べ替え</strong><span class="txt">名前、期限、購入店、購入日、価格、ブランドの順に並べ替えられます。期限順なら、次に切れるものがいちばん上に。</span></span>
               </li>
             </ul>
           </div>
@@ -530,14 +530,14 @@
               </li>
               <li>
                 <span class="bullet" aria-hidden="true">📱</span>
-                <span><strong>データは端末の中に</strong><span class="txt">端末に保存し、同期はご自身のiCloudを通じてのみ。</span></span>
+                <span><strong>データは端末の中に</strong><span class="txt">端末に保存します。プレミアムなら、同期はご自身のiCloudを通じてのみ。</span></span>
               </li>
               <li>
                 <span class="bullet" aria-hidden="true">🛡️</span>
-                <span><strong>広告なし、トラッキングなし、データ販売なし</strong><span class="txt">分析はすべて匿名で、ワンタップでオフにできます。EUで開発、GDPR準拠。</span></span>
+                <span><strong>広告なし、トラッキングなし、データ販売なし</strong><span class="txt">分析は任意かつ匿名で、オフにすることもできます。EUで開発、GDPR準拠。</span></span>
               </li>
             </ul>
-            <p class="trust-note">デンマークの<strong>12F ApS</strong>（CVR 45362957）が開発し、このサイトのすべての文章に<a href="/about.html" hreflang="en">責任者を明記しています（英語ページ）</a>。広告は出さず、データは売らず、受け取っていないレビューを載せることもありません。</p>
+            <p class="trust-note">デンマークの<strong>12F ApS</strong>（CVR 45362957）が開発しています。このサイトの文章には、すべて<a href="/about.html" hreflang="en">責任者がいます（英語ページ）</a>。広告は出さず、データは売らず、架空のレビューを載せることもありません。</p>
           </div>
         </div>
       </div>
@@ -658,7 +658,7 @@
 
           <details class="faq-item">
             <summary>アカウントは必要ですか？</summary>
-            <div class="faq-answer">いいえ。登録もログインもありません。アイテムは端末に保存され、同期をオンにした場合にのみ、ご自身のiCloudを通じて同期されます。</div>
+            <div class="faq-answer">いいえ。登録もログインもありません。アイテムは端末に保存されます。プレミアムなら、ご自身のiCloudを通じた同期をオンにすることもできます。</div>
           </details>
 
           <details class="faq-item">
@@ -668,12 +668,12 @@
 
           <details class="faq-item">
             <summary>紙の保証書やレシートは捨ててもいいですか？</summary>
-            <div class="faq-answer">いいえ、原本は保管しておいてください。写真があれば日付や内容はいつでも読めますが、修理の際に保証書やレシートの原本を求められることがあります。原本は取扱説明書と一緒にファイルへ。いつ必要になるかは、wrntyが知らせてくれます。</div>
+            <div class="faq-answer">いいえ、原本は保管しておいてください。写真があれば日付や内容はいつでも読めますが、修理の際に保証書やレシートの原本を求められることがあります。原本は取扱説明書と一緒にファイルへ。保証が切れる前には、wrntyがお知らせします。</div>
           </details>
 
           <details class="faq-item">
             <summary>どの端末で使えますか？</summary>
-            <div class="faq-answer">iOS 17以降のiPhoneで使えます。ご自身のiCloudを通じて、新しいiPhoneに機種変更してもアイテムはそのまま引き継がれます。Android版やWeb版はありません。データの取り扱いについては<a href="/privacy-policy.html" hreflang="en">プライバシーポリシー（英語）</a>をご覧ください。</div>
+            <div class="faq-answer">iOS 17以降のiPhoneで使えます。プレミアムなら、ご自身のiCloudを通じて同期されるので、新しいiPhoneに機種変更してもアイテムはそのまま引き継がれます。Android版やWeb版はありません。データの取り扱いについては<a href="/privacy-policy.html" hreflang="en">プライバシーポリシー（英語）</a>をご覧ください。</div>
           </details>
         </div>
       </div>
@@ -684,7 +684,7 @@
       <div class="wrap">
         <div class="closing-cta fade-in">
           <h2>次に見逃す期限は、<br>高くつくかもしれません。</h2>
-          <p>それとも、探し回らずに保証で直せる日になるか。日数を代わりに数えてくれるアプリがあれば、そうなります。まずはひとつ登録して、試してみてください。</p>
+          <p>それとも、探し回らずに保証で直せる日になるか。wrntyが代わりに日数を数えていれば、そちらになります。まずはひとつ登録して、試してみてください。</p>
           <div class="cta-row">
             <a data-umami-event="appstore-click" data-umami-event-placement="cta" href="https://apps.apple.com/jp/app/id6747742961?ct=site-wrnty-ja&amp;mt=8" class="app-badge" aria-label="App Storeでwrntyをダウンロード">
               <img src="/images/app-store-badge-ja.svg" alt="App Storeからダウンロード" width="147" height="54" loading="lazy">
