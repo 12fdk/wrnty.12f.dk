@@ -6,8 +6,16 @@
     <description>Practical advice on warranties, receipts and buying smart — from the team behind wrnty.</description>
     <language>en</language>
     <atom:link href="https://wrnty.12f.dk/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>Warranty on a gift without receipt: what to ask and what to record</title>
+      <link>https://wrnty.12f.dk/blog/warranty-on-a-gift-without-receipt/</link>
+      <guid isPermaLink="true">https://wrnty.12f.dk/blog/warranty-on-a-gift-without-receipt/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <category>organizing</category>
+      <description>A gift receipt rarely starts a warranty claim. What to ask the giver for, what the original purchaser clause means, and how to record the gift on day one.</description>
+    </item>
     <item>
       <title>wrnty vs Warranty Keeper: cloud account or on-device tracker?</title>
       <link>https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/</link>

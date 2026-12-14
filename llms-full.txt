@@ -41,6 +41,10 @@ Most people lose money not because a product fails, but because it fails just af
 
 The wrnty blog publishes practical advice on tracking warranties, organising receipts and buying smart at https://wrnty.12f.dk/blog/ (RSS feed: https://wrnty.12f.dk/feed.xml). Posts are tagged `warranty-tips`, `organizing` or `buying-guides`.
 
+### Warranty on a gift without receipt: what to ask and what to record (2026-12-14, organizing)
+https://wrnty.12f.dk/blog/warranty-on-a-gift-without-receipt/
+Explains what happens to a warranty when the item was bought as a gift and the recipient holds no receipt. It separates the maker's warranty, which keys off the product and the purchase date, from the seller's statutory guarantee, which in the EU and UK belongs to the person who bought the goods. It lists the documents to ask the giver for, explains what the original purchaser clause in a maker's terms means in practice, and gives a day-one routine for recording the serial number and the real purchase date.
+
 ### wrnty vs Warranty Keeper: cloud account or on-device tracker? (2026-12-11, buying-guides)
 https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/
 A side-by-side comparison of two iPhone warranty trackers, wrnty and Warranty Keeper, built only from each app's App Store listing as checked on 11 December 2026: pricing model, account requirement, where data is stored, privacy labels, reminders, export and platforms. It says where each one is the better choice.
