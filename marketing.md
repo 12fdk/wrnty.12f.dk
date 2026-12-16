@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-15 (wrnty social: Dec 21 #2 built, postiz:cmxp05kz0000nuw99ut103vsq, 20:00Z, FB only)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-16 (wrnty social: Dec 21 #3 built, postiz:cmxqg3usx000wuw99bd5jod4p, 20:00Z, FB only)
 
 ## 1. What this is & how it's updated
 
@@ -581,6 +581,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-09 | NO-OP run: §7 window (published 7–13d ago, 2026-11-26 → 12-02) — the two already-judged posts (6b08787a 11-26, 6b09c61f 11-27) re-read by id today: FB reach still null, reactions/comments/shares 0, collect-metrics last run 2026-12-07T18:00Z (>24h) — still NO-DATA, no new rows |
 | 2026-12-11 | NO-OP run: no row due — first open row is Dec 21 #1 (week of Dec 21 not started; §4 has no due-date gate) · §7: 0 posts with 7-day results (cmxf3z9ge day 1) · pruned Dec 14 #5 row (cmxhvwjir001uuw7rye9yw9al, published in Postiz 2026-12-10T20:00Z) · fixed plan_prune.py Postiz query: the image since 2026-12-07 takes startDate/endDate and answers 400 to the old display=month views, so published postiz: rows were never pruned |
 | 2026-12-15 | cmxp05kz0000nuw99ut103vsq "Got a gift with no receipt? It may still be provable." (carousel, The proof kit) | created 2026-12-15, scheduled 2026-12-15T20:00Z (≥18:00Z; 12-20 held) · FB only (SKIPPED instagram — no IG channel) · 8 slides P T T T P T T T, slides 1757/2048 · funnel 0/0/0 | — | fairy-light-glow evening, pale ash table + bottle-green wool, one mustard note; shoot wr-social-20261215 (S1 00003, S5 00004); deviations: S1 re-render (Sylvan ribbon label), S5 re-render (champagne ribbon → green, low camera), hook rides as first caption line |
+| 2026-12-16 | cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till." (reel, Before the counter) | created 2026-12-16, scheduled 20:00Z (≥18:00Z; 12-20 held) · FB only (SKIPPED instagram — no IG channel) · 20.0 s, 6.7 MB, -14.1 LUFS, true peak -0.6 dBTP (Dec 14 precedent) · music v5 (c-min; last 6 reels v2/v1/v3/v0/v4) · funnel 0/0/0 | — | bold reel; fresh shoot wr-social-20261216 (snowy high street at blue dusk, passer-by from behind, mustard scarf; then cool indoor daylight; one amber object per frame); s2→s2b (brand+price), s5→s5b (label), s6→s6c (CHANG/Creston); sub-line "iPhone · iOS 17+" per §2; IG closing question; motion 5e19db6 |
 
 
 ## 9. Open questions & watch items
