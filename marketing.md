@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-16 (wrnty social: Dec 21 #3 built, postiz:cmxqg3usx000wuw99bd5jod4p, 20:00Z, FB only)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-17 (wrnty social: Dec 21 #4 built, postiz:cmxruyw8v0017uw99aod9nnhj, 20:00Z, FB only)
 
 ## 1. What this is & how it's updated
 
@@ -582,6 +582,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-15 | cmxp05kz0000nuw99ut103vsq "Got a gift with no receipt? It may still be provable." (carousel, The proof kit) | created 2026-12-15, scheduled 2026-12-15T20:00Z (≥18:00Z; 12-20 held) · FB only (SKIPPED instagram — no IG channel) · 8 slides P T T T P T T T, slides 1757/2048 · funnel 0/0/0 | — | fairy-light-glow evening, pale ash table + bottle-green wool, one mustard note; shoot wr-social-20261215 (S1 00003, S5 00004); deviations: S1 re-render (Sylvan ribbon label), S5 re-render (champagne ribbon → green, low camera), hook rides as first caption line |
 | 2026-12-16 | cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till." (reel, Before the counter) | created 2026-12-16, scheduled 20:00Z (≥18:00Z; 12-20 held) · FB only (SKIPPED instagram — no IG channel) · 20.0 s, 6.7 MB, -14.1 LUFS, true peak -0.6 dBTP (Dec 14 precedent) · music v5 (c-min; last 6 reels v2/v1/v3/v0/v4) · funnel 0/0/0 | — | bold reel; fresh shoot wr-social-20261216 (snowy high street at blue dusk, passer-by from behind, mustard scarf; then cool indoor daylight; one amber object per frame); s2→s2b (brand+price), s5→s5b (label), s6→s6c (CHANG/Creston); sub-line "iPhone · iOS 17+" per §2; IG closing question; motion 5e19db6 |
 | 2026-12-17 | cmxf3z9ge000yuw7ryenhbg65 "Vacuum working overtime before guests arrive? Empty it, check the filter." (carousel, Make it last) | IG none (FB-only app) · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | FAIL | no row rewrite — the hook already carries a concrete product + problem; FB-only reach 0 on a young account |
+| 2026-12-17 | postiz:cmxruyw8v0017uw99aod9nnhj "Blender dead at month fourteen. The warranty ended at twelve." (carousel, Still covered?) | scheduled 2026-12-17T20:00Z, Facebook-only (SKIPPED instagram); 7 slides P T P T P T T, 1106/2048, IG 918 / FB 1209; funnel 0/0/0 -> reminder + widgets pivot; Claude 2 rounds (FAIL bookkeeping, PASS) | — | Dec 21 #4 (warranty vs statutory rights, blog 2026-08-20). Look: home-office desk, north window, flat white-grey overcast, blue-grey wall, felt mat, one amber per frame, sage folder, paperwork face-down (shoot wr-social-20261217d/e/f). Deviations: S1 x2 (angle, 2 ambers, receipt text), S3 x1 (lit lamp), S5 x1 (lamp); FB closes Link in bio, no inline URL (line 243).
 
 
 ## 9. Open questions & watch items
