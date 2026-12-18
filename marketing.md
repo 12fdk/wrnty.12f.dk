@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-17 (wrnty social: Dec 21 #4 built, postiz:cmxruyw8v0017uw99aod9nnhj, 20:00Z, FB only)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-18 (NO-OP social: no row build — first allowed feed slot ~2026-12-21, rolling 7-day cap with the held Dec 20 post; pruned Dec 21 #4 (published cmxruyw8v), §7 FAIL logged for cmxhvwjir)
 
 ## 1. What this is & how it's updated
 
@@ -341,7 +341,6 @@ November).
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Dec 14 | 4 | Reel | Still covered? | Expiry reminders (Premium) | "The dishwasher has run every night this month. When does its cover end?" | `editorial` · kitchen after dinner, dishwasher open with steam, low warm light | built 2026-12-09 postiz:cmxggja3l001juw7rpef2rpbt |
-| Dec 21 | 4 | Carousel | Still covered? | Warranty vs statutory rights (blog: consumer rights) | "The warranty ended. In many countries the seller may still owe you something." | quiet desk with paperwork face-down, flat between-holidays light, blue-grey | built 2026-12-17 postiz:cmxruyw8v0017uw99aod9nnhj |
 | Dec 21 | 5 | Carousel | Make it last | Food processor care (generic) | "Christmas week is the food processor's busiest. Three habits that help it last." | kitchen the morning after, food-processor parts drying on a rack, grey winter daylight, white tile and a sage tea towel, one brass tap | queued |
 | Dec 28 | 1 | Carousel | The proof kit | Clear the receipt drawer | "The receipt drawer: 15 minutes before New Year's Eve." | overhead: a drawer stuffed with paper, then the same items sorted (knolling), crisp daylight | queued |
 | Dec 28 | 2 | Reel | Three weeks too late | Expiry reminders (Premium) | "Last Christmas's stand mixer. One year on, it's making a noise." | `editorial` · pantry, flour dust, cold early light, mixer bowl, amber spatula | queued |
@@ -583,6 +582,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-16 | cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till." (reel, Before the counter) | created 2026-12-16, scheduled 20:00Z (≥18:00Z; 12-20 held) · FB only (SKIPPED instagram — no IG channel) · 20.0 s, 6.7 MB, -14.1 LUFS, true peak -0.6 dBTP (Dec 14 precedent) · music v5 (c-min; last 6 reels v2/v1/v3/v0/v4) · funnel 0/0/0 | — | bold reel; fresh shoot wr-social-20261216 (snowy high street at blue dusk, passer-by from behind, mustard scarf; then cool indoor daylight; one amber object per frame); s2→s2b (brand+price), s5→s5b (label), s6→s6c (CHANG/Creston); sub-line "iPhone · iOS 17+" per §2; IG closing question; motion 5e19db6 |
 | 2026-12-17 | cmxf3z9ge000yuw7ryenhbg65 "Vacuum working overtime before guests arrive? Empty it, check the filter." (carousel, Make it last) | IG none (FB-only app) · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | FAIL | no row rewrite — the hook already carries a concrete product + problem; FB-only reach 0 on a young account |
 | 2026-12-17 | postiz:cmxruyw8v0017uw99aod9nnhj "Blender dead at month fourteen. The warranty ended at twelve." (carousel, Still covered?) | scheduled 2026-12-17T20:00Z, Facebook-only (SKIPPED instagram); 7 slides P T P T P T T, 1106/2048, IG 918 / FB 1209; funnel 0/0/0 -> reminder + widgets pivot; Claude 2 rounds (FAIL bookkeeping, PASS) | — | Dec 21 #4 (warranty vs statutory rights, blog 2026-08-20). Look: home-office desk, north window, flat white-grey overcast, blue-grey wall, felt mat, one amber per frame, sage folder, paperwork face-down (shoot wr-social-20261217d/e/f). Deviations: S1 x2 (angle, 2 ambers, receipt text), S3 x1 (lit lamp), S5 x1 (lamp); FB closes Link in bio, no inline URL (line 243).
+| 2026-12-18 | §7 review: cmxhvwjir001uuw7rye9yw9al "Six gifts bought. Where are the six receipts?" (carousel, The proof kit, published 2026-12-10, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 | FAIL | none — next row Dec 21 #5 already a product+problem hook (food processor) |
 
 
 ## 9. Open questions & watch items
