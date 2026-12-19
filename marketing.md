@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-18 (NO-OP social: no row build — first allowed feed slot ~2026-12-21, rolling 7-day cap with the held Dec 20 post; pruned Dec 21 #4 (published cmxruyw8v), §7 FAIL logged for cmxhvwjir)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-19 (Dec 21 #5 food-processor-care carousel built, postiz cmxuq58m8 scheduled 12-21T20:00Z — create-time 7-day cap refused the Dec 19 slot; r2 PASS)
 
 ## 1. What this is & how it's updated
 
@@ -583,6 +583,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-17 | cmxf3z9ge000yuw7ryenhbg65 "Vacuum working overtime before guests arrive? Empty it, check the filter." (carousel, Make it last) | IG none (FB-only app) · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | FAIL | no row rewrite — the hook already carries a concrete product + problem; FB-only reach 0 on a young account |
 | 2026-12-17 | postiz:cmxruyw8v0017uw99aod9nnhj "Blender dead at month fourteen. The warranty ended at twelve." (carousel, Still covered?) | scheduled 2026-12-17T20:00Z, Facebook-only (SKIPPED instagram); 7 slides P T P T P T T, 1106/2048, IG 918 / FB 1209; funnel 0/0/0 -> reminder + widgets pivot; Claude 2 rounds (FAIL bookkeeping, PASS) | — | Dec 21 #4 (warranty vs statutory rights, blog 2026-08-20). Look: home-office desk, north window, flat white-grey overcast, blue-grey wall, felt mat, one amber per frame, sage folder, paperwork face-down (shoot wr-social-20261217d/e/f). Deviations: S1 x2 (angle, 2 ambers, receipt text), S3 x1 (lit lamp), S5 x1 (lamp); FB closes Link in bio, no inline URL (line 243).
 | 2026-12-18 | §7 review: cmxhvwjir001uuw7rye9yw9al "Six gifts bought. Where are the six receipts?" (carousel, The proof kit, published 2026-12-10, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 | FAIL | none — next row Dec 21 #5 already a product+problem hook (food processor) |
+| 2026-12-19 | postiz:cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last) | created 2026-12-19, scheduled 2026-12-21T20:00Z (create-time 7-day cap: 12-14..17 + held 12-20 = 5; Dec 19 refused) · FB only (SKIPPED instagram) · P T P T P T T, poster, h+b 561, IG 677/FB 1148 · funnel 0/0/0 product-led | — | look: morning-after kitchen, white metro-tile, processor parts on steel rack, cold grey 8am window light, sage towel, one brass tap, overhead Exhibit + eye/low 3/4 Moments (shoot wr-social-20261219, no re-renders). Claude r1 FAIL (wording), r2 PASS |
 
 
 ## 9. Open questions & watch items
