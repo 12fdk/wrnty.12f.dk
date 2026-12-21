@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: <2026-12-21> (<Dec 28 #1 receipt-drawer text-only carousel experiment built, postiz cmxxkmkc6 scheduled 12-23T16:00Z — 7-day cap moved it off Dec 22; r1 FAIL bookkeeping>)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-21 (Dec 28 #1 receipt-drawer text-only carousel experiment built, postiz cmxxkmkc6 scheduled 12-23T16:00Z — 7-day cap moved it off Dec 22; r1 FAIL bookkeeping)
 
 ## 1. What this is & how it's updated
 
