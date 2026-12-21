@@ -31,6 +31,7 @@ wrnty is an iPhone app that keeps your product warranties and receipts organised
 
 Practical advice on warranties, receipts and buying smart, published at https://wrnty.12f.dk/blog/ (RSS: https://wrnty.12f.dk/feed.xml).
 
+- [New Item Faulty Within 30 Days: Refund or Repair?](https://wrnty.12f.dk/blog/new-item-faulty-within-30-days/) — warranty-tips, 2026-12-21. What the first 30 days give you when a new item is faulty, in the UK, the EU and the US.
 - [Warranty on a gift without receipt: what to ask and what to record](https://wrnty.12f.dk/blog/warranty-on-a-gift-without-receipt/) — organizing, 2026-12-14. Explains what happens to a warranty when the item was bought as a gift and the recipient holds no receipt.
 - [wrnty vs Warranty Keeper: cloud account or on-device tracker?](https://wrnty.12f.dk/blog/wrnty-vs-warranty-keeper/) — buying-guides, 2026-12-11. A side-by-side comparison of two iPhone warranty trackers, wrnty and Warranty Keeper, built only from each app's App Store listing as checked on 11 December 2026: pricing model, account requirement, where data is stored, privacy labels, reminders, export and platforms.
 - [wrnty vs Warranly: two private, pay-once warranty apps compared](https://wrnty.12f.dk/blog/wrnty-vs-warranly/) — buying-guides, 2026-12-11. Compares two on-device iPhone warranty trackers, wrnty and Warranly, using only each app's App Store listing as checked on 11 December 2026.
