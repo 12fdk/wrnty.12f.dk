@@ -341,7 +341,7 @@ November).
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Dec 21 | 5 | Carousel | Make it last | Food processor care (generic) | "Christmas week is the food processor's busiest. Three habits that help it last." | kitchen the morning after, food-processor parts drying on a rack, grey winter daylight, white tile and a sage tea towel, one brass tap | built 2026-12-19 postiz:cmxuq58m80002uw8t4kfpgrhr |
-| Dec 28 | 1 | Carousel | The proof kit | Clear the receipt drawer | "The receipt drawer: 15 minutes before New Year's Eve." | overhead: a drawer stuffed with paper, then the same items sorted (knolling), crisp daylight | queued |
+| Dec 28 | 1 | Carousel | The proof kit | Clear the receipt drawer | "The receipt drawer: 15 minutes before New Year's Eve." | overhead: a drawer stuffed with paper, then the same items sorted (knolling), crisp daylight | built 2026-12-21 postiz:cmxxkmkc6000huw8t8lz6g296 |
 | Dec 28 | 2 | Reel | Three weeks too late | Expiry reminders (Premium) | "Last Christmas's stand mixer. One year on, it's making a noise." | `editorial` · pantry, flour dust, cold early light, mixer bowl, amber spatula | queued |
 | Dec 28 | 3 | Carousel | Pay once | One-time purchase (new-year budgets) | "New year, fewer subscriptions. Start with the receipts app." | calm desk, blank paper budget notebook, green pen, low sun | queued |
 | Dec 28 | 4 | Reel | Still covered? | Widgets: what's expiring next | "Which of your things runs out of warranty in 2027?" | `clean` · loft with boxes, a skylight, dust in the light | queued |
