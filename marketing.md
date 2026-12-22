@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-21 (Dec 28 #1 receipt-drawer text-only carousel experiment built, postiz cmxxkmkc6 scheduled 12-23T16:00Z — 7-day cap moved it off Dec 22; r1 FAIL bookkeeping)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-22 (Dec 28 #2 receipt-voice mixer reel built, postiz cmxz0hk45 scheduled 12-24T16:00Z — create refused Dec 22 slots on the 7-day cap; r1 FAIL FB second ask, r2 PASS)
 
 ## 1. What this is & how it's updated
 
@@ -584,6 +584,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-19 | postiz:cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last) | created 2026-12-19, scheduled 2026-12-21T20:00Z (create-time 7-day cap: 12-14..17 + held 12-20 = 5; Dec 19 refused) · FB only (SKIPPED instagram) · P T P T P T T, poster, h+b 561, IG 677/FB 1148 · funnel 0/0/0 product-led | — | look: morning-after kitchen, white metro-tile, processor parts on steel rack, cold grey 8am window light, sage towel, one brass tap, overhead Exhibit + eye/low 3/4 Moments (shoot wr-social-20261219, no re-renders). Claude r1 FAIL (wording), r2 PASS |
 | 2026-12-21 | postiz:cmxxkmkc6000huw8t8lz6g296 "Your receipt drawer won't tell you what's covered." (carousel, The proof kit) | created 2026-12-21, scheduled 2026-12-23T16:00Z (7-day cap: the Dec 21 20:00Z ready post counts, so Dec 22 16:00Z was refused) · FB only (SKIPPED instagram) · 8 text slides T×8 (EXPLORE text-only experiment) · funnel 0/0/0 | — | experiment: text-only type-led carousel (no photography) — the account normally ships photo carousels and reels; look: pure typography, sans headlines on flat brand green, amber accent; hook tightened; r1 FAIL (bookkeeping only) |
 | 2026-12-22 | cmxnm6pii000cuw997qfs6pll "Unwrapping day: log it before the box goes in the recycling." (reel, proof kit) | IG no channel · FB plays 0 reactions 0 · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | FAIL | tried: clean reel, Christmas-morning living-room floor; 0 reach, no comparison (median 0) |
+| 2026-12-22 | postiz:cmxz0hk45000uuw8tx7nvana8 "The stand mixer is making a noise. I'm its receipt. I saw this coming." (reel, Three weeks too late) | created 2026-12-22, scheduled 2026-12-24T16:00Z (create refused 12-22 slots — >5 feed posts in 7d; schedule print looser than cap check; 12-23 taken) · FB only (SKIPPED instagram) · 22.0 s, 9.7 MB, -13.9 LUFS · music v3 (e-min; all six variants inside the 6-reel window, EXPLORE frees music) · funnel 0/0/0 | — | experiment: receipt's first-person voice — object POV, dry tone; editorial pantry sunrise; Claude r1 FAIL (FB second ask) → r2 PASS |
 
 
 ## 9. Open questions & watch items
