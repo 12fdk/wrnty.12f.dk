@@ -340,8 +340,7 @@ November).
 
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 28 | 2 | Reel | Three weeks too late | Expiry reminders (Premium) | "Last Christmas's stand mixer. One year on, it's making a noise." | `editorial` · pantry, flour dust, cold early light, mixer bowl, amber spatula | built 2026-12-22 postiz:cmxz0hk45000uuw8tx7nvana8 |
-| Dec 28 | 3 | Carousel | Pay once | One-time purchase (new-year budgets) | "New year, fewer subscriptions. Start with the receipts app." | calm desk, blank paper budget notebook, green pen, low sun | queued |
+| Dec 28 | 3 | Carousel | Pay once | One-time purchase (new-year budgets) | "New year, fewer subscriptions. Start with the receipts app." | calm desk, blank paper budget notebook, green pen, low sun | built 2026-12-24 postiz:cmy1uocm50004uwafgoux0ybb |
 | Dec 28 | 4 | Reel | Still covered? | Widgets: what's expiring next | "Which of your things runs out of warranty in 2027?" | `clean` · loft with boxes, a skylight, dust in the light | queued |
 | Dec 28 | 5 | Carousel | Fine print | Cover starts at purchase, not at unwrapping (blog: warranty gotchas) | "The electric toothbrush was bought in October, unwrapped on the 25th. When did its cover start?" | bathroom shelf, opened toothbrush box, cold steamy morning light, white tile and eucalyptus, amber soap bar | queued |
 | Jan 4 | 1 | Carousel | The proof kit | Home inventory, one room at a time (blog: home inventory) | "A home inventory, one room at a time. Start with the kitchen." | kitchen counters cleared, appliances in a row, bright January daylight, white and sage | queued |
@@ -446,6 +445,18 @@ month); carousels 46, reels 35.
    ```
 
 ## 8. Learnings log
+
+<!-- what-works: 2026-12-24 -->
+- Data caveat: 5 posts have 7-day Postiz results (FB only, no IG channel). All five: reach 0, eng 0, saves 0, shares 0; funnel 0 (no ig/fb referrers, 0 appstore-click). No metric separates any post from another; nothing has reached n=8, so every claim below is "tried, result" or "early sign (n=…)".
+- Format: reel n=2 (median reach 0); carousel n=1 by format field, n=3 by content type (2 posts have no format recorded; counts do not reconcile). Saves are the carousel signal, reach the reel signal (§7); both are 0. Early sign (n=5): none.
+- Tried, looks: bold reel, snowy high street at blue dusk (cmxqg3usx, reach 0); clean reel, Christmas-morning living room (cmxnm6pii, reach 0); dim fairy-light living-room carousel (cmxp05kz0, reach 0); earlier reviewed carousels cmxf3z9ge (back hall, reach 0) and cmxhvwjir (bed wrapping station, reach 0).
+- Tried, not yet measured: text-only type-led carousel (cmxxkmkc6) and first-person receipt-voice reel (cmxz0hk45) — no 7-day result yet; re-check at the next review.
+- Breakout: none. The median reach is 0, so the 3x rule has nothing to measure; nothing qualifies for a one-time variation.
+- Timing: all 5 posts went out at 21h Copenhagen (Tue 2, Mon/Wed/Thu 1 each) — one hour only, no comparison possible; weekday n≤2 is too small to read.
+- Funnel: 0 social landings and 0 store taps in every read. The funnel outweighs likes; no post has moved it.
+- Platform limit: FB only; reach is FB plays/views, so IG and FB behaviour cannot be separated.
+- Next week, try: a question-led carousel whose hook asks viewers to compare two things; a morning or weekend posting slot instead of 21h; a single-shot reel under 10 s.
+<!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
 
@@ -585,6 +596,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-22 | cmxnm6pii000cuw997qfs6pll "Unwrapping day: log it before the box goes in the recycling." (reel, proof kit) | IG no channel · FB plays 0 reactions 0 · Umami 7d 0 ig / 0 fb referrers, 0 appstore-click | FAIL | tried: clean reel, Christmas-morning living-room floor; 0 reach, no comparison (median 0) |
 | 2026-12-22 | postiz:cmxz0hk45000uuw8tx7nvana8 "The stand mixer is making a noise. I'm its receipt. I saw this coming." (reel, Three weeks too late) | created 2026-12-22, scheduled 2026-12-24T16:00Z (create refused 12-22 slots — >5 feed posts in 7d; schedule print looser than cap check; 12-23 taken) · FB only (SKIPPED instagram) · 22.0 s, 9.7 MB, -13.9 LUFS · music v3 (e-min; all six variants inside the 6-reel window, EXPLORE frees music) · funnel 0/0/0 | — | experiment: receipt's first-person voice — object POV, dry tone; editorial pantry sunrise; Claude r1 FAIL (FB second ask) → r2 PASS |
 | 2026-12-23 | §7 review: cmxp05kz0000nuw99ut103vsq "Got a gift with no receipt? It may still be provable." (carousel, dec21-2, published 2026-12-15, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · only 3 earlier results, no comparison | FAIL | EXPLORE: tried dim fairy-light living-room look; did not beat the median (median reach 0) |
+| 2026-12-24 | §7 review: cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till. Decide now." (reel, video, dec21-3, published 2026-12-16, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · baseline: only 4 earlier results | FAIL | EXPLORE: tried a bold reel, snowy high street at blue dusk; did not beat the median (median reach 0) |
 
 
 ## 9. Open questions & watch items
