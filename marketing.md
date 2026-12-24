@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-22 (Dec 28 #2 receipt-voice mixer reel built, postiz cmxz0hk45 scheduled 12-24T16:00Z — create refused Dec 22 slots on the 7-day cap; r1 FAIL FB second ask, r2 PASS)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-24 (dec28-3 meme-layout B&W carousel built, postiz:cmy1uocm50004 scheduled 12-25T16:00Z; what-works block written; dec21-3 FAIL logged and pruned)
 
 ## 1. What this is & how it's updated
 
@@ -597,6 +597,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-22 | postiz:cmxz0hk45000uuw8tx7nvana8 "The stand mixer is making a noise. I'm its receipt. I saw this coming." (reel, Three weeks too late) | created 2026-12-22, scheduled 2026-12-24T16:00Z (create refused 12-22 slots — >5 feed posts in 7d; schedule print looser than cap check; 12-23 taken) · FB only (SKIPPED instagram) · 22.0 s, 9.7 MB, -13.9 LUFS · music v3 (e-min; all six variants inside the 6-reel window, EXPLORE frees music) · funnel 0/0/0 | — | experiment: receipt's first-person voice — object POV, dry tone; editorial pantry sunrise; Claude r1 FAIL (FB second ask) → r2 PASS |
 | 2026-12-23 | §7 review: cmxp05kz0000nuw99ut103vsq "Got a gift with no receipt? It may still be provable." (carousel, dec21-2, published 2026-12-15, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · only 3 earlier results, no comparison | FAIL | EXPLORE: tried dim fairy-light living-room look; did not beat the median (median reach 0) |
 | 2026-12-24 | §7 review: cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till. Decide now." (reel, video, dec21-3, published 2026-12-16, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · baseline: only 4 earlier results | FAIL | EXPLORE: tried a bold reel, snowy high street at blue dusk; did not beat the median (median reach 0) |
+| 2026-12-24 | postiz:cmy1uocm50004uwafgoux0ybb "The cast-iron pan has never sent a renewal notice." (carousel, Pay once topic, dec28-3) | created 2026-12-24, scheduled 2026-12-25T16:00Z (first window time >= next-allowed 12:00Z) · FB only (SKIPPED instagram) · 7 slides: 3 B&W flash-snapshot photos with PIL-drawn caption bars + 4 brand-green text slides · funnel 0/0/0 | — | experiment: deadpan meme-layout B&W flash-snapshot carousel — the account usually ships warm documentary photos and reels; Claude review r1 PASS |
 
 
 ## 9. Open questions & watch items
