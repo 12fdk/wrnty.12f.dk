@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-24 (dec28-3 meme-layout B&W carousel built, postiz:cmy1uocm50004 scheduled 12-25T16:00Z; what-works block written; dec21-3 FAIL logged and pruned)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-25 (dec28-4 sub-10 s single-shot reel built, postiz:cmy3anmlr000duwaf73mry8vk scheduled 12-27T16:00Z; dec21-4 FAIL logged; plan pruned)
 
 ## 1. What this is & how it's updated
 
@@ -598,6 +598,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-24 | §7 review: cmxqg3usx000wuw99bd5jod4p "Boxing Day sale, a big TV, and the plan at the till. Decide now." (reel, video, dec21-3, published 2026-12-16, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · baseline: only 4 earlier results | FAIL | EXPLORE: tried a bold reel, snowy high street at blue dusk; did not beat the median (median reach 0) |
 | 2026-12-24 | postiz:cmy1uocm50004uwafgoux0ybb "The cast-iron pan has never sent a renewal notice." (carousel, Pay once topic, dec28-3) | created 2026-12-24, scheduled 2026-12-25T16:00Z (first window time >= next-allowed 12:00Z) · FB only (SKIPPED instagram) · 7 slides: 3 B&W flash-snapshot photos with PIL-drawn caption bars + 4 brand-green text slides · funnel 0/0/0 | — | experiment: deadpan meme-layout B&W flash-snapshot carousel — the account usually ships warm documentary photos and reels; Claude review r1 PASS |
 | 2026-12-25 | §7 review: cmxruyw8v0017uw99aod9nnhj "Blender dead at month fourteen. The warranty ended at twelve." (carousel, dec21-4, published 2026-12-17, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · funnel 0 ig/fb referrers, appstore-click 0 | FAIL | EXPLORE: tried north-window home-office desk look; did not beat the median (median reach 0) |
+| 2026-12-25 | postiz:cmy3anmlr000duwaf73mry8vk "Which of your things runs out of warranty in 2027?" (reel, dec28-4) | scheduled 2026-12-27T16:00Z (create refused 12-26 — >5 posts/7d) · FB only (SKIPPED instagram) · 9.0 s single-shot reel, fresh LTX clip + still (wr-social-20261225), music v4 · funnel 0/0/0 | — | experiment: first sub-10 s single-shot reel vs usual 15–30 s reels; steel-blue skylight shaft, dust, blank boxes, one amber blanket; Claude r1 PASS; end-card sub-line §5 verbatim but §2 says no iPad — flag for Robert |
 
 
 ## 9. Open questions & watch items
