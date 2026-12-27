@@ -340,7 +340,6 @@ November).
 
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 28 | 4 | Reel | Still covered? | Widgets: what's expiring next | "Which of your things runs out of warranty in 2027?" | `clean` · loft with boxes, a skylight, dust in the light | built 2026-12-25 postiz:cmy3anmlr000duwaf73mry8vk |
 | Dec 28 | 5 | Carousel | Fine print | Cover starts at purchase, not at unwrapping (blog: warranty gotchas) | "The electric toothbrush was bought in October, unwrapped on the 25th. When did its cover start?" | bathroom shelf, opened toothbrush box, cold steamy morning light, white tile and eucalyptus, amber soap bar | built 2026-12-26 postiz:cmy4pzg65000iuwafxi5mkpnb |
 | Jan 4 | 1 | Carousel | The proof kit | Home inventory, one room at a time (blog: home inventory) | "A home inventory, one room at a time. Start with the kitchen." | kitchen counters cleared, appliances in a row, bright January daylight, white and sage | queued |
 | Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | queued |
