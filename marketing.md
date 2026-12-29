@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-28 (Jan 4 #1 proof kit built: cut-paper kitchen map carousel, postiz:cmy7lfahe000vuwafjviahriq, publishes Dec 30 16:00Z)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (§7 review: cmxuq58m8 FAIL logged; pruned dec28-5)
 
 ## 1. What this is & how it's updated
 
@@ -340,7 +340,6 @@ November).
 
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 28 | 5 | Carousel | Fine print | Cover starts at purchase, not at unwrapping (blog: warranty gotchas) | "The electric toothbrush was bought in October, unwrapped on the 25th. When did its cover start?" | bathroom shelf, opened toothbrush box, cold steamy morning light, white tile and eucalyptus, amber soap bar | built 2026-12-26 postiz:cmy4pzg65000iuwafxi5mkpnb |
 | Jan 4 | 1 | Carousel | The proof kit | Home inventory, one room at a time (blog: home inventory) | "A home inventory, one room at a time. Start with the kitchen." | kitchen counters cleared, appliances in a row, bright January daylight, white and sage | built 2026-12-28 postiz:cmy7lfahe000vuwafjviahriq |
 | Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | queued |
 | Jan 4 | 3 | Carousel | Fine print | Why the serial number matters (blog: proof of purchase / claims) | "Why the serial number matters more than the box." | macro: the edge of a serial plate on the back of an appliance (unreadable), steel, cold light | queued |
@@ -600,6 +599,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-25 | postiz:cmy3anmlr000duwaf73mry8vk "Which of your things runs out of warranty in 2027?" (reel, dec28-4) | scheduled 2026-12-27T16:00Z (create refused 12-26 — >5 posts/7d) · FB only (SKIPPED instagram) · 9.0 s single-shot reel, fresh LTX clip + still (wr-social-20261225), music v4 · funnel 0/0/0 | — | experiment: first sub-10 s single-shot reel vs usual 15–30 s reels; steel-blue skylight shaft, dust, blank boxes, one amber blanket; Claude r1 PASS; end-card sub-line §5 verbatim but §2 says no iPad — flag for Robert |
 | 2026-12-26 | postiz:cmy4pzg65000iuwafxi5mkpnb "One toothbrush, two dates: which one counts?" (carousel, dec28-5) | created 2026-12-26, scheduled 2026-12-29T16:00Z (12-28 refused by the 5-in-7 cap) · FB only (SKIPPED instagram) · 7 slides: 3 screen-print-style illustrations + 4 green text slides · funnel 0/0/0 | — | experiment: flat illustration + myth-vs-fact compare hook vs usual documentary photos/typography; Claude r1 FAIL (garbled receipt marks), r2 FAIL (3D look), r3 PASS; I1 re-rendered 3x |
 | 2026-12-28 | §7 review: cmxggja3l001juw7rpef2rpbt "The dishwasher has run every night this month. When does its cover end?" (reel, Still covered?, published 2026-12-20, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 6 posts is 0 | FAIL | tried: editorial Still-covered? reel, kitchen after dinner under-cabinet glow; did not beat the median (median reach 0) |
+| 2026-12-29 | §7 review: cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last, dec21-5, published 2026-12-21, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 7 posts is 0 | FAIL | EXPLORE: tried kitchen-the-morning-after metro-tile care carousel; did not beat the median (median reach 0) |
 
 (carousel, cut-paper kitchen map, jan4-1) — EXPLORE experiment: handmade cut-paper diorama of a kitchen as a board-game map, 3 photos + 4 text slides, every product claim on a text slide; the account's first tactile handmade look. IG hook: "Which of your kitchen appliances is still under warranty?". CTA: Download free today. Ready on Facebook for 2026-12-30T16:00Z (wrnty has no Postiz Instagram channel). Verdict to be logged after publication.
 
