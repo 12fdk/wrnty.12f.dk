@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (§7 review: cmxuq58m8 FAIL logged; pruned dec28-5)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-30 (jan4-2 built: mock-contract carousel cmyafntki, FB-only, scheduled 2026-12-31T16:00Z)
 
 ## 1. What this is & how it's updated
 
@@ -599,6 +599,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-26 | postiz:cmy4pzg65000iuwafxi5mkpnb "One toothbrush, two dates: which one counts?" (carousel, dec28-5) | created 2026-12-26, scheduled 2026-12-29T16:00Z (12-28 refused by the 5-in-7 cap) · FB only (SKIPPED instagram) · 7 slides: 3 screen-print-style illustrations + 4 green text slides · funnel 0/0/0 | — | experiment: flat illustration + myth-vs-fact compare hook vs usual documentary photos/typography; Claude r1 FAIL (garbled receipt marks), r2 FAIL (3D look), r3 PASS; I1 re-rendered 3x |
 | 2026-12-28 | §7 review: cmxggja3l001juw7rpef2rpbt "The dishwasher has run every night this month. When does its cover end?" (reel, Still covered?, published 2026-12-20, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 6 posts is 0 | FAIL | tried: editorial Still-covered? reel, kitchen after dinner under-cabinet glow; did not beat the median (median reach 0) |
 | 2026-12-29 | §7 review: cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last, dec21-5, published 2026-12-21, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 7 posts is 0 | FAIL | EXPLORE: tried kitchen-the-morning-after metro-tile care carousel; did not beat the median (median reach 0) |
+| 2026-12-30 | postiz:cmyafntki001guwafas8qicq7 "Sorting the receipt drawer this January? Read these terms first." (carousel, Pay once, jan4-2) | scheduled 2026-12-31T16:00Z · FB only (SKIPPED instagram) · 7 slides: 3 chiaroscuro still-life photos + 4 mock-contract clause slides · funnel 0/0/0 | — | experiment: first deadpan mock-contract ("terms in full") carousel, chiaroscuro still-life photos vs recent documentary/illustrated looks; Claude rejected pixel-art RPG (too close to dec28); review r1 PASS |
 
 (carousel, cut-paper kitchen map, jan4-1) — EXPLORE experiment: handmade cut-paper diorama of a kitchen as a board-game map, 3 photos + 4 text slides, every product claim on a text slide; the account's first tactile handmade look. IG hook: "Which of your kitchen appliances is still under warranty?". CTA: Download free today. Ready on Facebook for 2026-12-30T16:00Z (wrnty has no Postiz Instagram channel). Verdict to be logged after publication.
 
