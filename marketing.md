@@ -340,8 +340,7 @@ November).
 
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Jan 4 | 1 | Carousel | The proof kit | Home inventory, one room at a time (blog: home inventory) | "A home inventory, one room at a time. Start with the kitchen." | kitchen counters cleared, appliances in a row, bright January daylight, white and sage | built 2026-12-28 postiz:cmy7lfahe000vuwafjviahriq |
-| Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | queued |
+| Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | built 2026-12-30 postiz:cmyafntki001guwafas8qicq7 |
 | Jan 4 | 3 | Carousel | Fine print | Why the serial number matters (blog: proof of purchase / claims) | "Why the serial number matters more than the box." | macro: the edge of a serial plate on the back of an appliance (unreadable), steel, cold light | queued |
 | Jan 4 | 4 | Reel | Three weeks too late | Receipts attached | "The new-year treadmill stopped on day nine. The receipt is in last year's inbox." | `editorial` · home gym in a garage, rubber floor, cold LED + amber heater glow | queued |
 | Jan 4 | 5 | Carousel | Make it last | Air fryer care (generic) | "The air fryer ran every day of the holidays. Clean it the way the manual says." | small-flat kitchen, air-fryer basket drying on a concrete counter, flat white January overcast, eucalyptus sprig, mustard oven glove | queued |
