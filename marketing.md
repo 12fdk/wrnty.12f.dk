@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-30 (jan4-2 built: mock-contract carousel cmyafntki, FB-only, scheduled 2026-12-31T16:00Z)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (jan4-3 built: blueprint carousel cmybv3igr, FB-only, scheduled 2027-01-01T16:00Z)
 
 ## 1. What this is & how it's updated
 
@@ -601,6 +601,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-29 | §7 review: cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last, dec21-5, published 2026-12-21, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 7 posts is 0 | FAIL | EXPLORE: tried kitchen-the-morning-after metro-tile care carousel; did not beat the median (median reach 0) |
 | 2026-12-30 | postiz:cmyafntki001guwafas8qicq7 "Sorting the receipt drawer this January? Read these terms first." (carousel, Pay once, jan4-2) | scheduled 2026-12-31T16:00Z · FB only (SKIPPED instagram) · 7 slides: 3 chiaroscuro still-life photos + 4 mock-contract clause slides · funnel 0/0/0 | — | experiment: first deadpan mock-contract ("terms in full") carousel, chiaroscuro still-life photos vs recent documentary/illustrated looks; Claude rejected pixel-art RPG (too close to dec28); review r1 PASS |
 | 2026-12-31 | cmxxkmkc6000huw8t8lz6g296 "Your receipt drawer won't tell you what's covered." (text-led carousel, carousel, dec28-1) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · funnel 0 ig/fb referrers, appstore-click 0 | FAIL | EXPLORE: tried text-only type-led carousel (no photography); did not beat the median (median reach 0); NOT TESTED — reach 0 says nothing about the idea |
+| 2026-12-31 | postiz:cmybv3igr000auwesamz8m1c4 "The washer died. They want the serial number." (carousel, Fine print, jan4-3) | FB only (SKIPPED instagram) · 7 slides T P T P T P T, poster layout · slot 2027-01-01T16:00Z — first §4 window time at/after the next allowed 12:00Z, 24h from the 12-31 slot · funnel 0/0/0 | — | experiment: first blueprint line-art carousel (cobalt ground, amber rings) + text-first frame 1 + save-able "where is the plate" guide vs the zero-reach photo-led carousels; washer slide took 4 attempts (front view / two rings), simplified to a box rear panel; Claude r1 PASS, minor caption alignment applied |
 
 (carousel, cut-paper kitchen map, jan4-1) — EXPLORE experiment: handmade cut-paper diorama of a kitchen as a board-game map, 3 photos + 4 text slides, every product claim on a text slide; the account's first tactile handmade look. IG hook: "Which of your kitchen appliances is still under warranty?". CTA: Download free today. Ready on Facebook for 2026-12-30T16:00Z (wrnty has no Postiz Instagram channel). Verdict to be logged after publication.
 
