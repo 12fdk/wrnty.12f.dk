@@ -341,7 +341,7 @@ November).
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Jan 4 | 2 | Reel | Pay once | Private by design | "Organising everything this January? Keep your receipts off someone else's server." | `clean` · clean desk, fresh plant, frost on the window, cool white | built 2026-12-30 postiz:cmyafntki001guwafas8qicq7 |
-| Jan 4 | 3 | Carousel | Fine print | Why the serial number matters (blog: proof of purchase / claims) | "Why the serial number matters more than the box." | macro: the edge of a serial plate on the back of an appliance (unreadable), steel, cold light | queued |
+| Jan 4 | 3 | Carousel | Fine print | Why the serial number matters (blog: proof of purchase / claims) | "Why the serial number matters more than the box." | macro: the edge of a serial plate on the back of an appliance (unreadable), steel, cold light | built 2026-12-31 postiz:cmybv3igr000auwesamz8m1c4 |
 | Jan 4 | 4 | Reel | Three weeks too late | Receipts attached | "The new-year treadmill stopped on day nine. The receipt is in last year's inbox." | `editorial` · home gym in a garage, rubber floor, cold LED + amber heater glow | queued |
 | Jan 4 | 5 | Carousel | Make it last | Air fryer care (generic) | "The air fryer ran every day of the holidays. Clean it the way the manual says." | small-flat kitchen, air-fryer basket drying on a concrete counter, flat white January overcast, eucalyptus sprig, mustard oven glove | queued |
 | Jan 11 | 1 | Carousel | Still covered? | Repair, replace or claim (blog: repair or replace) | "The dryer needs a repair. Fix it, replace it, or claim it?" | laundry, dryer drum open, overcast, white and green | queued |
@@ -442,16 +442,16 @@ month); carousels 46, reels 35.
 
 ## 8. Learnings log
 
-<!-- what-works: 2026-12-24 -->
-- Data caveat: 5 posts have 7-day Postiz results (FB only, no IG channel). All five: reach 0, eng 0, saves 0, shares 0; funnel 0 (no ig/fb referrers, 0 appstore-click). No metric separates any post from another; nothing has reached n=8, so every claim below is "tried, result" or "early sign (n=…)".
-- Format: reel n=2 (median reach 0); carousel n=1 by format field, n=3 by content type (2 posts have no format recorded; counts do not reconcile). Saves are the carousel signal, reach the reel signal (§7); both are 0. Early sign (n=5): none.
-- Tried, looks: bold reel, snowy high street at blue dusk (cmxqg3usx, reach 0); clean reel, Christmas-morning living room (cmxnm6pii, reach 0); dim fairy-light living-room carousel (cmxp05kz0, reach 0); earlier reviewed carousels cmxf3z9ge (back hall, reach 0) and cmxhvwjir (bed wrapping station, reach 0).
-- Tried, not yet measured: text-only type-led carousel (cmxxkmkc6) and first-person receipt-voice reel (cmxz0hk45) — no 7-day result yet; re-check at the next review.
-- Breakout: none. The median reach is 0, so the 3x rule has nothing to measure; nothing qualifies for a one-time variation.
-- Timing: all 5 posts went out at 21h Copenhagen (Tue 2, Mon/Wed/Thu 1 each) — one hour only, no comparison possible; weekday n≤2 is too small to read.
-- Funnel: 0 social landings and 0 store taps in every read. The funnel outweighs likes; no post has moved it.
-- Platform limit: FB only; reach is FB plays/views, so IG and FB behaviour cannot be separated.
-- Next week, try: a question-led carousel whose hook asks viewers to compare two things; a morning or weekend posting slot instead of 21h; a single-shot reel under 10 s.
+<!-- what-works: 2026-12-31 -->
+```
+- Data (n=9 with 7-day results, all FB only: wrnty has no Postiz IG channel): reach 0, eng 0, saves 0, shares 0, funnel 0 social landings / 0 App Store taps. Every reading is NO READING; median reach 0, so nothing separates any post and no claim is a pattern (needs 8+ per cell).
+- Where posts stop: before step 1. Nobody is shown them, so reach 0 says nothing about any idea (NOT TESTED). The next posts must change format and frame 1, not polish copy; the missing IG channel goes to §9.
+- Format: carousel n=6, video n=3 (content type), all reach 0, saves 0. The format field is unrecorded for 3 posts, so the counts do not reconcile. The guide's 2026-12-30 Reel-vs-image gap is not wrnty data: a hypothesis, so make the next save idea a reel.
+- Looks tried, all reach 0: fairy-light living room, snowy dusk bold reel, north-window office, morning-after kitchen, back hall, bed wrapping station, Christmas-morning clean reel, editorial dishwasher reel.
+- [experiment] tried: text-only type-led carousel (n=1, reach 0, NOT TESTED). Built, no 7-day result yet: receipt first-person voice reel, B&W flash meme carousel, sub-10 s single-shot reel, flat-illustration myth-vs-fact carousel, mock-contract chiaroscuro carousel, cut-paper kitchen-map carousel.
+- Breakout: none (3x a median of 0 is not measurable). Nothing to vary once.
+- Timing: 21h n=7, 17h n=2; Mon/Tue/Wed/Thu n=2 each, Sun n=1. All 0, no signal. Mechanic is unrecorded on 9 of 9: tag save / stance / proof / other on every post from now.
+- Funnel outweighs likes and is 0 in every read. Early sign (n=9): none.
 <!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
@@ -600,6 +600,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-28 | §7 review: cmxggja3l001juw7rpef2rpbt "The dishwasher has run every night this month. When does its cover end?" (reel, Still covered?, published 2026-12-20, FB-only) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 6 posts is 0 | FAIL | tried: editorial Still-covered? reel, kitchen after dinner under-cabinet glow; did not beat the median (median reach 0) |
 | 2026-12-29 | §7 review: cmxuq58m80002uw8t4kfpgrhr "Christmas week is the food processor's busiest. Three habits that help it last." (carousel, Make it last, dec21-5, published 2026-12-21, FB-only) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · Umami 7d: no ig/fb referrers, appstore-click 0 · median reach of last 7 posts is 0 | FAIL | EXPLORE: tried kitchen-the-morning-after metro-tile care carousel; did not beat the median (median reach 0) |
 | 2026-12-30 | postiz:cmyafntki001guwafas8qicq7 "Sorting the receipt drawer this January? Read these terms first." (carousel, Pay once, jan4-2) | scheduled 2026-12-31T16:00Z · FB only (SKIPPED instagram) · 7 slides: 3 chiaroscuro still-life photos + 4 mock-contract clause slides · funnel 0/0/0 | — | experiment: first deadpan mock-contract ("terms in full") carousel, chiaroscuro still-life photos vs recent documentary/illustrated looks; Claude rejected pixel-art RPG (too close to dec28); review r1 PASS |
+| 2026-12-31 | cmxxkmkc6000huw8t8lz6g296 "Your receipt drawer won't tell you what's covered." (text-led carousel, carousel, dec28-1) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · funnel 0 ig/fb referrers, appstore-click 0 | FAIL | EXPLORE: tried text-only type-led carousel (no photography); did not beat the median (median reach 0); NOT TESTED — reach 0 says nothing about the idea |
 
 (carousel, cut-paper kitchen map, jan4-1) — EXPLORE experiment: handmade cut-paper diorama of a kitchen as a board-game map, 3 photos + 4 text slides, every product claim on a text slide; the account's first tactile handmade look. IG hook: "Which of your kitchen appliances is still under warranty?". CTA: Download free today. Ready on Facebook for 2026-12-30T16:00Z (wrnty has no Postiz Instagram channel). Verdict to be logged after publication.
 
