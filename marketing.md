@@ -1,6 +1,6 @@
 # wrnty — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (jan4-3 built: blueprint carousel cmybv3igr, FB-only, scheduled 2027-01-01T16:00Z)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2027-01-01 (jan4-4 built: claymation reel postiz:cmydaytkq0000p2b5b3z1jm8f, FB-only, scheduled 2027-01-03T16:00Z)
 
 ## 1. What this is & how it's updated
 
@@ -601,6 +601,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-31 | cmxxkmkc6000huw8t8lz6g296 "Your receipt drawer won't tell you what's covered." (text-led carousel, carousel, dec28-1) | IG no channel · FB impressions 0 reactions 0 clicks 0 · reach 0, eng 0, saves 0, shares 0 · funnel 0 ig/fb referrers, appstore-click 0 | FAIL | EXPLORE: tried text-only type-led carousel (no photography); did not beat the median (median reach 0); NOT TESTED — reach 0 says nothing about the idea |
 | 2026-12-31 | postiz:cmybv3igr000auwesamz8m1c4 "The washer died. They want the serial number." (carousel, Fine print, jan4-3) | FB only (SKIPPED instagram) · 7 slides T P T P T P T, poster layout · slot 2027-01-01T16:00Z — first §4 window time at/after the next allowed 12:00Z, 24h from the 12-31 slot · funnel 0/0/0 | — | experiment: first blueprint line-art carousel (cobalt ground, amber rings) + text-first frame 1 + save-able "where is the plate" guide vs the zero-reach photo-led carousels; washer slide took 4 attempts (front view / two rings), simplified to a box rear panel; Claude r1 PASS, minor caption alignment applied |
 | 2027-01-01 | cmxz0hk45000uuw8tx7nvana8 "The stand mixer is making a noise. / I am its receipt. I saw this coming." (Reel, video, dec28-2) | IG no channel · FB plays 0 reactions 0 engagement 0 · reach 0, eng 0, saves 0, shares 0 · funnel 0 ig/fb referrers, appstore-click 0 · median reach of last 9 posts is 0 | NO READING (no Instagram numbers) | EXPLORE: tried object-POV first-person receipt narration reel; did not beat the median (median reach 0); NOT TESTED — reach 0 says nothing about the idea |
+| 2027-01-01 | postiz:cmydaytkq0000p2b5b3z1jm8f "The treadmill stopped on day nine." (claymation deadpan reel, jan4-4) | FB only (SKIPPED instagram) · 6 plasticine stills, snap cuts, editorial skin, music v0 c-major · scheduled 2027-01-03T16:00Z (Jan 2 refused by the 5-in-7 cap) · funnel 0/0/0 | — | experiment: first plasticine stop-motion reel, deadpan major-key score vs the usual documentary reels/carousels; Claude design + review r1 PASS; S5/S6 re-rendered once each |
 
 (carousel, cut-paper kitchen map, jan4-1) — EXPLORE experiment: handmade cut-paper diorama of a kitchen as a board-game map, 3 photos + 4 text slides, every product claim on a text slide; the account's first tactile handmade look. IG hook: "Which of your kitchen appliances is still under warranty?". CTA: Download free today. Ready on Facebook for 2026-12-30T16:00Z (wrnty has no Postiz Instagram channel). Verdict to be logged after publication.
 
