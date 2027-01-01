@@ -340,7 +340,7 @@ November).
 
 | Week of | # | Format | Series | Feature / message | Hook (first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Jan 4 | 4 | Reel | Three weeks too late | Receipts attached | "The new-year treadmill stopped on day nine. The receipt is in last year's inbox." | `editorial` · home gym in a garage, rubber floor, cold LED + amber heater glow | queued |
+| Jan 4 | 4 | Reel | Three weeks too late | Receipts attached | "The new-year treadmill stopped on day nine. The receipt is in last year's inbox." | `editorial` · home gym in a garage, rubber floor, cold LED + amber heater glow | built 2027-01-01 postiz:cmydaytkq0000p2b5b3z1jm8f |
 | Jan 4 | 5 | Carousel | Make it last | Air fryer care (generic) | "The air fryer ran every day of the holidays. Clean it the way the manual says." | small-flat kitchen, air-fryer basket drying on a concrete counter, flat white January overcast, eucalyptus sprig, mustard oven glove | queued |
 | Jan 11 | 1 | Carousel | Still covered? | Repair, replace or claim (blog: repair or replace) | "The dryer needs a repair. Fix it, replace it, or claim it?" | laundry, dryer drum open, overcast, white and green | queued |
 | Jan 11 | 2 | Reel | The proof kit | PDF export (Premium) for insurance | "The insurer wants a list of what you own. Hand them one PDF." | `clean` · home office, blank printer paper, an envelope, morning light | queued |
